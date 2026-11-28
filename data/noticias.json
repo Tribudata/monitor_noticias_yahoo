@@ -1,9 +1,41 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-11-27T22:06:44-05:00",
+  "actualizado": "2026-11-28T07:09:53-05:00",
   "nuevos_en_esta_corrida": 4,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Estrategia francesa para asegurar sus tierras raras ante una posible guerra con Rusia",
+        "url": "https://es.finance.yahoo.com/noticias/francia-crea-reservas-tierras-raras-080428102.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "El plan de Francia para garantizar su suministro de tierras raras en caso de guerra con Rusia",
+        "capturado": "2026-11-28T07:09:53-05:00"
+      },
+      {
+        "titulo": "Treinta de noviembre: a la espera de los nuevos individuos de influencia",
+        "url": "https://es.finance.yahoo.com/noticias/30-n-espera-personas-impacto-060000126.html",
+        "resumen": "",
+        "medio": "Estrategias de inversión",
+        "titulo_fuente": "30-N: en espera de las nuevas personas de impacto",
+        "capturado": "2026-11-28T07:09:53-05:00"
+      },
+      {
+        "titulo": "Tasas de interés en Japón vigiladas: un aumento nipón impactaría la deuda europea",
+        "url": "https://es.finance.yahoo.com/noticias/tipos-japoneses-vuelven-vigilancia-subida-060000667.html",
+        "resumen": "",
+        "medio": "Estrategias de inversión",
+        "titulo_fuente": "Los tipos japoneses vuelven a estar bajo vigilancia: por qué una subida en Japón puede afectar a los bonos europeos",
+        "capturado": "2026-11-28T07:09:53-05:00"
+      },
+      {
+        "titulo": "Tres motores que impulsan las materias primas y ninguno es la Reserva Federal",
+        "url": "https://es.finance.yahoo.com/noticias/fuerzas-sostienen-materias-primas-fed-050000481.html",
+        "resumen": "",
+        "medio": "Estrategias de inversión",
+        "titulo_fuente": "Tres fuerzas que sostienen las materias primas... y ninguna es la FED",
+        "capturado": "2026-11-28T07:09:53-05:00"
+      },
       {
         "titulo": "Tekever impulsa a Portugal al top 10 europeo de inversión tecnológica",
         "url": "https://es.finance.yahoo.com/noticias/portugal-entra-top-10-europeo-020021557.html",
@@ -451,38 +483,6 @@
         "medio": "Reuters",
         "titulo_fuente": "Las ventas de viviendas nuevas en EEUU alcanzan en octubre su máximo en 10 meses",
         "capturado": "2026-11-25T13:06:12-05:00"
-      },
-      {
-        "titulo": "Bolsa de Nueva York retrocede fuertemente por incertidumbre en inteligencia artificial y va a deuda pública",
-        "url": "https://es.finance.yahoo.com/noticias/wall-street-cae-fuerza-dudas-114400314.html",
-        "resumen": "",
-        "medio": "Bloomberg",
-        "titulo_fuente": "Wall Street cae con fuerza por dudas sobre la IA y busca refugio en bonos",
-        "capturado": "2026-11-25T13:06:12-05:00"
-      },
-      {
-        "titulo": "Remuneraciones promedio de jornada completa en Europa: naciones con mayores y menores pagos",
-        "url": "https://es.finance.yahoo.com/noticias/salarios-medios-tiempo-completo-europa-055953356.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Salarios medios a tiempo completo en Europa: qué países pagan más y menos",
-        "capturado": "2026-11-25T02:14:29-05:00"
-      },
-      {
-        "titulo": "Berenberg anticipa inversión de Enagás en hidrógeno desde 2029 y ratifica concepto de retener",
-        "url": "https://es.finance.yahoo.com/noticias/berenberg-prev%C3%A9-enag%C3%A1s-invierta-hidr%C3%B3geno-041149660.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Berenberg prevé que Enagás invierta en hidrógeno a partir de 2029; se confirma la recomendación de \"mantener\".",
-        "capturado": "2026-11-25T02:14:29-05:00"
-      },
-      {
-        "titulo": "Creadores de xAI presentan Epochal para crear IA con capacidad de anticipar eventos futuros",
-        "url": "https://es.finance.yahoo.com/noticias/fundadores-xai-lanzan-epochal-desarrollar-191103224.html",
-        "resumen": "",
-        "medio": "Bloomberg",
-        "titulo_fuente": "Fundadores de xAI lanzan Epochal para desarrollar IA capaz de predecir el futuro",
-        "capturado": "2026-11-25T02:14:29-05:00"
       }
     ]
   }
