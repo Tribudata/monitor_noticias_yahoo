@@ -1,9 +1,25 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-11-28T07:09:53-05:00",
-  "nuevos_en_esta_corrida": 4,
+  "actualizado": "2026-11-28T15:27:48-05:00",
+  "nuevos_en_esta_corrida": 2,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "S&P desmejora la perspectiva de deuda de Francia y advierte sobre sus cuentas estatales",
+        "url": "https://es.finance.yahoo.com/noticias/s-p-rebaja-perspectiva-nota-132432254.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "S&P rebaja la perspectiva crediticia de Francia y lanza una advertencia sobre sus finanzas públicas",
+        "capturado": "2026-11-28T15:27:48-05:00"
+      },
+      {
+        "titulo": "Bolsas y economía verían con buenos ojos un gobierno PP-VOX sin afectar la inmigración",
+        "url": "https://es.finance.yahoo.com/noticias/mercados-econom%C3%ADa-aplaudir%C3%ADan-gobierno-pp-080000865.html",
+        "resumen": "",
+        "medio": "Estrategias de inversión",
+        "titulo_fuente": "Mercados y economía aplaudirían un Gobierno PP-VOX, pero sin deteriorar el motor de la inmigración",
+        "capturado": "2026-11-28T15:27:48-05:00"
+      },
       {
         "titulo": "Estrategia francesa para asegurar sus tierras raras ante una posible guerra con Rusia",
         "url": "https://es.finance.yahoo.com/noticias/francia-crea-reservas-tierras-raras-080428102.html",
@@ -466,22 +482,6 @@
         "resumen": "",
         "medio": "Bloomberg",
         "titulo_fuente": "EE.UU. prepara nuevos aranceles para China y eleva gravámenes a Brasil",
-        "capturado": "2026-11-25T13:06:12-05:00"
-      },
-      {
-        "titulo": "El consumo en Estados Unidos se frena al tiempo que avanza el costo de vida",
-        "url": "https://es.finance.yahoo.com/noticias/gasto-consumidor-ee-uu-estanca-155657671.html",
-        "resumen": "",
-        "medio": "Bloomberg",
-        "titulo_fuente": "Gasto del consumidor en EE.UU. se estanca mientras inflación sube",
-        "capturado": "2026-11-25T13:06:12-05:00"
-      },
-      {
-        "titulo": "Octubre registra el punto más alto en diez meses para la venta de casas nuevas en EE.UU.",
-        "url": "https://es.finance.yahoo.com/noticias/ventas-viviendas-eeuu-alcanzan-octubre-155221512.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Las ventas de viviendas nuevas en EEUU alcanzan en octubre su máximo en 10 meses",
         "capturado": "2026-11-25T13:06:12-05:00"
       }
     ]
