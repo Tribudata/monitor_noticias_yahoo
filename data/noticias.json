@@ -1,9 +1,57 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-11-28T15:27:48-05:00",
-  "nuevos_en_esta_corrida": 2,
+  "actualizado": "2026-11-28T20:31:31-05:00",
+  "nuevos_en_esta_corrida": 6,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Argentina sanciona a cinco firmas por estar en petrolera de Malvinas",
+        "url": "https://es.finance.yahoo.com/noticias/argentina-impone-sanci%C3%B3n-empresas-participaci%C3%B3n-214527894.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Argentina impone sanción a otras cinco empresas por participación en compañía petrolera en Malvinas",
+        "capturado": "2026-11-28T20:31:31-05:00"
+      },
+      {
+        "titulo": "La inversión de Berkshire en Alphabet que no agradó a Bill Ackman",
+        "url": "https://es.finance.yahoo.com/noticias/apuesta-berkshire-alphabet-convenci%C3%B3-bill-203446882.html",
+        "resumen": "",
+        "medio": "Benzinga Espana",
+        "titulo_fuente": "La apuesta de Berkshire por Alphabet que no convenció a Bill Ackman",
+        "capturado": "2026-11-28T20:31:31-05:00"
+      },
+      {
+        "titulo": "Ran Neuner: Bitcoin fallará en ser el activo más rentable del alza",
+        "url": "https://es.finance.yahoo.com/noticias/ran-neuner-bitcoin-inversi%C3%B3n-rentable-203445781.html",
+        "resumen": "",
+        "medio": "Benzinga Espana",
+        "titulo_fuente": "Ran Neuner: Bitcoin no será la inversión más rentable del próximo ciclo alcista",
+        "capturado": "2026-11-28T20:31:31-05:00"
+      },
+      {
+        "titulo": "Los centros de datos pasan a ser blanco militar al igual que el crudo",
+        "url": "https://es.finance.yahoo.com/noticias/centros-datos-suman-petr%C3%B3leo-objetivo-203427697.html",
+        "resumen": "",
+        "medio": "Benzinga Espana",
+        "titulo_fuente": "Los centros de datos se suman al petróleo como objetivo militar",
+        "capturado": "2026-11-28T20:31:31-05:00"
+      },
+      {
+        "titulo": "GTA 6 para PC incluirá emulador de Xbox Series para equipos estándar",
+        "url": "https://es-us.noticias.yahoo.com/gta-6-pc-emulador-gratuito-132106974.html",
+        "resumen": "",
+        "medio": "Tarreo",
+        "titulo_fuente": "GTA 6 en PC tendrá un emulador gratuito de Xbox Series pensado para computadores normales con tarjetas de 6 a 8 GB",
+        "capturado": "2026-11-28T20:31:31-05:00"
+      },
+      {
+        "titulo": "Creador de PlayStation alerta sobre grave riesgo para las consolas y prevé su fin por IA y precios",
+        "url": "https://es-us.noticias.yahoo.com/padre-playstation-advierte-consolas-corren-123956208.html",
+        "resumen": "",
+        "medio": "Tarreo",
+        "titulo_fuente": "El padre de PlayStation advierte que las consolas corren un peligro real y que se acerca la era en la que ya no las necesitaremos por la IA y los altos precios",
+        "capturado": "2026-11-28T20:31:31-05:00"
+      },
       {
         "titulo": "S&P desmejora la perspectiva de deuda de Francia y advierte sobre sus cuentas estatales",
         "url": "https://es.finance.yahoo.com/noticias/s-p-rebaja-perspectiva-nota-132432254.html",
@@ -435,54 +483,6 @@
         "medio": "Reuters",
         "titulo_fuente": "EEUU autoriza a SpaceX a poner en órbita un millón de satélites para centros de datos en el espacio",
         "capturado": "2026-11-25T20:53:55-05:00"
-      },
-      {
-        "titulo": "ETF retroceden a la par de la caída en la bolsa estadounidense tras el mediodía",
-        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-bajan-medida-181148697.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Los fondos cotizados en bolsa bajan a medida que las acciones estadounidenses caen después del mediodía.",
-        "capturado": "2026-11-25T20:53:55-05:00"
-      },
-      {
-        "titulo": "Indra busca liderar Defensa y espacio en Europa apuntando a 12.000 millones en facturación para 2030",
-        "url": "https://es.finance.yahoo.com/noticias/indra-lanza-liderar-defensa-espacio-170915830.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Indra se lanza a liderar la Defensa y el espacio en Europa con un plan para facturar 12.000 millones en 2030",
-        "capturado": "2026-11-25T13:06:12-05:00"
-      },
-      {
-        "titulo": "EE.UU. plantea nuevos aranceles a 14 socios comerciales, entre ellos la UE",
-        "url": "https://es.finance.yahoo.com/noticias/ee-uu-propone-aranceles-14-144324977.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "EE.UU. propone nuevos aranceles a 14 socios comerciales, incluida la UE",
-        "capturado": "2026-11-25T13:06:12-05:00"
-      },
-      {
-        "titulo": "Entidades bancarias detienen créditos para centros de datos tras limitaciones de EE.UU.",
-        "url": "https://es.finance.yahoo.com/noticias/bancos-frenan-pr%C3%A9stamos-centros-datos-163917057.html",
-        "resumen": "",
-        "medio": "Bloomberg",
-        "titulo_fuente": "Bancos frenan préstamos para centros de datos tras restricciones de EE.UU.",
-        "capturado": "2026-11-25T13:06:12-05:00"
-      },
-      {
-        "titulo": "Trump establece nuevos y amplios aranceles a pesar de la derrota en las elecciones",
-        "url": "https://es.finance.yahoo.com/noticias/trump-dispone-imponer-aranceles-alcance-120848444.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Trump impone nuevos aranceles de gran alcance, pese a la derrota electoral",
-        "capturado": "2026-11-25T13:06:12-05:00"
-      },
-      {
-        "titulo": "EE.UU. alista nuevos aranceles a China y aumenta gravámenes a Brasil",
-        "url": "https://es.finance.yahoo.com/noticias/ee-uu-prepara-aranceles-china-161837928.html",
-        "resumen": "",
-        "medio": "Bloomberg",
-        "titulo_fuente": "EE.UU. prepara nuevos aranceles para China y eleva gravámenes a Brasil",
-        "capturado": "2026-11-25T13:06:12-05:00"
       }
     ]
   }
