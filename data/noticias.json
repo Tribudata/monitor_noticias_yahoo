@@ -1,9 +1,65 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-11-29T04:53:50-05:00",
-  "nuevos_en_esta_corrida": 3,
+  "actualizado": "2026-11-29T13:32:03-05:00",
+  "nuevos_en_esta_corrida": 7,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "OPEP+ pospone revisión del potencial petrolero",
+        "url": "https://es.finance.yahoo.com/noticias/opep-acuerda-aplazar-evaluaci%C3%B3n-capacidad-165627791.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "La OPEP+ acuerda aplazar la evaluación de la capacidad petrolera",
+        "capturado": "2026-11-29T13:32:03-05:00"
+      },
+      {
+        "titulo": "Rige la norma Euro 7: UE controla por primera vez partículas de frenos, llantas y pilas",
+        "url": "https://es.finance.yahoo.com/noticias/entra-vigor-norma-euro-7-152748554.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Entra en vigor la norma Euro 7: la UE regula por primera vez las partículas de frenos, neumáticos y baterías",
+        "capturado": "2026-11-29T13:32:03-05:00"
+      },
+      {
+        "titulo": "La IA, el gran vendedor del capitalismo",
+        "url": "https://es.finance.yahoo.com/noticias/ia-comercial-capitalismo-061000533.html",
+        "resumen": "",
+        "medio": "Estrategias de inversión",
+        "titulo_fuente": "La IA, el gran comercial del capitalismo",
+        "capturado": "2026-11-29T13:32:03-05:00"
+      },
+      {
+        "titulo": "Gonzalo Recarte (Cobas AM): En las caídas es donde realmente generamos el alfa",
+        "url": "https://es.finance.yahoo.com/noticias/gonzalo-recarte-cobas-am-ca%C3%ADdas-055000058.html",
+        "resumen": "",
+        "medio": "Estrategias de inversión",
+        "titulo_fuente": "Gonzalo Recarte (Cobas AM): \"En las caídas es donde realmente generamos el alfa\"",
+        "capturado": "2026-11-29T13:32:03-05:00"
+      },
+      {
+        "titulo": "El oro baja tras tocar 5.600 dólares y discuten si sigue siendo el gran activo refugio",
+        "url": "https://es.finance.yahoo.com/noticias/oro-pierde-brillo-rozar-5-051000292.html",
+        "resumen": "",
+        "medio": "Estrategias de inversión",
+        "titulo_fuente": "El oro pierde su brillo tras rozar los 5.600 dólares y abre el debate sobre si sigue siendo el gran activo refugio",
+        "capturado": "2026-11-29T13:32:03-05:00"
+      },
+      {
+        "titulo": "Energía, industria y competitividad",
+        "url": "https://es.finance.yahoo.com/noticias/energ%C3%ADa-industria-competitividad-050000050.html",
+        "resumen": "",
+        "medio": "Estrategias de inversión",
+        "titulo_fuente": "Energía, industria y competitividad",
+        "capturado": "2026-11-29T13:32:03-05:00"
+      },
+      {
+        "titulo": "Advierten que PS5 desbloqueadas que corren GTA 6 a 40 FPS pueden dañarse porque no están preparadas para temperaturas de 90 °C",
+        "url": "https://es-us.noticias.yahoo.com/advierten-ps5-desbloqueadas-corren-gta-224550152.html",
+        "resumen": "",
+        "medio": "Tarreo",
+        "titulo_fuente": "Advierten que PS5 desbloqueadas que corren GTA 6 a 40 FPS pueden dañarse porque no están preparadas para temperaturas de 90 °C",
+        "capturado": "2026-11-29T13:32:03-05:00"
+      },
       {
         "titulo": "Doce juegos de Nintendo Switch 2 tienen versión para PC sin emulador con Mario Kart World, Donkey Kong y Zelda",
         "url": "https://es-us.noticias.yahoo.com/doce-juegos-nintendo-switch-2-170623747.html",
@@ -427,62 +483,6 @@
         "medio": "Euronews",
         "titulo_fuente": "Madrid, Lisboa y Barcelona figuran entre las diez ciudades europeas más buscadas por los inversores para 2027",
         "capturado": "2026-11-26T05:30:05-05:00"
-      },
-      {
-        "titulo": "La inequidad en la riqueza influye fuertemente en las elecciones de España",
-        "url": "https://es.finance.yahoo.com/noticias/reparto-desigual-prosperidad-econ%C3%B3mica-factor-074947109.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "El reparto desigual de la prosperidad económica, un factor de peso en las elecciones en España",
-        "capturado": "2026-11-26T05:30:05-05:00"
-      },
-      {
-        "titulo": "UniCredit recibe la aprobación final polaca para ir por Commerzbank",
-        "url": "https://es.finance.yahoo.com/noticias/unicredit-logra-visto-polonia-oferta-073539877.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "UniCredit logra el último visto bueno de Polonia para su oferta por Commerzbank",
-        "capturado": "2026-11-26T05:30:05-05:00"
-      },
-      {
-        "titulo": "Mandatarios europeos discuten presupuesto al 2034 y fondos para Ucrania",
-        "url": "https://es.finance.yahoo.com/noticias/l%C3%ADderes-ue-debaten-presupuesto-2034-070643295.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Los líderes de la UE debaten el presupuesto a 2034 y la financiación para Ucrania",
-        "capturado": "2026-11-26T05:30:05-05:00"
-      },
-      {
-        "titulo": "Colombia rechaza su entrada al bloque BRICS y al Nuevo Banco de Desarrollo",
-        "url": "https://es.finance.yahoo.com/noticias/colombia-descarta-ingreso-grupo-brics-000756843.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Colombia descarta ingreso al Grupo de los BRICS y al Nuevo Banco de Desarrollo",
-        "capturado": "2026-11-25T20:53:55-05:00"
-      },
-      {
-        "titulo": "Venezuela sella alianza estratégica de energía eléctrica junto a Omterra",
-        "url": "https://es.finance.yahoo.com/noticias/venezuela-firma-alianza-estrat%C3%A9gica-materia-225841316.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Venezuela firma \"alianza estratégica\" en materia eléctrica con Omterra",
-        "capturado": "2026-11-25T20:53:55-05:00"
-      },
-      {
-        "titulo": "Bolsas de EE UU con datos mixtos y bonos a la baja por salida de inversores de firmas de chips ante aranceles",
-        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-presentan-213222824.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses presentan resultados mixtos, los rendimientos de los bonos del Tesoro caen a medida que los inversores retiran sus inversiones de los fabricantes de chips mientras evalúan los aranceles comerciales.",
-        "capturado": "2026-11-25T20:53:55-05:00"
-      },
-      {
-        "titulo": "Inversionista Michael Burry adopta postura casi 100 por ciento alcista tras caída de acciones tecnológicas",
-        "url": "https://es.finance.yahoo.com/noticias/inversor-michael-burry-queda-totalmente-190815082.html",
-        "resumen": "",
-        "medio": "Bloomberg",
-        "titulo_fuente": "Inversor Michael Burry queda casi totalmente alcista tras desplome de acciones tecnológicas",
-        "capturado": "2026-11-25T20:53:55-05:00"
       }
     ]
   }
