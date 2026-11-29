@@ -1,9 +1,33 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-11-28T20:31:31-05:00",
-  "nuevos_en_esta_corrida": 6,
+  "actualizado": "2026-11-29T04:53:50-05:00",
+  "nuevos_en_esta_corrida": 3,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Doce juegos de Nintendo Switch 2 tienen versión para PC sin emulador con Mario Kart World, Donkey Kong y Zelda",
+        "url": "https://es-us.noticias.yahoo.com/doce-juegos-nintendo-switch-2-170623747.html",
+        "resumen": "",
+        "medio": "Tarreo",
+        "titulo_fuente": "Doce juegos de Nintendo Switch 2 tienen port para PC sin emulador, entre ellos Mario Kart World, Donkey Kong Bananza y Zelda Ocarina of Time",
+        "capturado": "2026-11-29T04:53:50-05:00"
+      },
+      {
+        "titulo": "Descarga gratis la versión de GTA 6 para PC que supera 170 FPS con DLSS y Frame Generation en NVIDIA",
+        "url": "https://es-us.noticias.yahoo.com/descarga-gratis-port-gta-6-161943310.html",
+        "resumen": "",
+        "medio": "Tarreo",
+        "titulo_fuente": "Descarga gratis el port de GTA 6 para PC que supera los 170 FPS con DLSS y Frame Generation en tarjetas gráficas NVIDIA",
+        "capturado": "2026-11-29T04:53:50-05:00"
+      },
+      {
+        "titulo": "GTA 6 en PC se queda sin Belobug, el port sobre 60 FPS, tras borrar GitHub su código y cuenta del creador",
+        "url": "https://es-us.noticias.yahoo.com/gta-6-pc-queda-belobug-133417988.html",
+        "resumen": "",
+        "medio": "Tarreo",
+        "titulo_fuente": "GTA 6 en PC se queda sin Belobug, el port que superó los 60 FPS, después de que GitHub borrara su código y la cuenta de su creador",
+        "capturado": "2026-11-29T04:53:50-05:00"
+      },
       {
         "titulo": "Argentina sanciona a cinco firmas por estar en petrolera de Malvinas",
         "url": "https://es.finance.yahoo.com/noticias/argentina-impone-sanci%C3%B3n-empresas-participaci%C3%B3n-214527894.html",
@@ -458,30 +482,6 @@
         "resumen": "",
         "medio": "Bloomberg",
         "titulo_fuente": "Inversor Michael Burry queda casi totalmente alcista tras desplome de acciones tecnológicas",
-        "capturado": "2026-11-25T20:53:55-05:00"
-      },
-      {
-        "titulo": "SpaceX continúa con su proyecto de un millón de satélites destinados a centros de datos de inteligencia artificial",
-        "url": "https://es.finance.yahoo.com/noticias/spacex-avanza-plan-mill%C3%B3n-sat%C3%A9lites-190507952.html",
-        "resumen": "",
-        "medio": "Bloomberg",
-        "titulo_fuente": "SpaceX avanza con su plan de un millón de satélites para centros de datos de IA",
-        "capturado": "2026-11-25T20:53:55-05:00"
-      },
-      {
-        "titulo": "Bolsas de EE. UU. con comportamiento variado y baja en tasas del Tesoro tras venta masiva de chips",
-        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-presentan-184032781.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses presentan resultados mixtos, mientras que los rendimientos de los bonos del Tesoro caen en medio de una fuerte venta masiva en el sector de los fabricantes de chips.",
-        "capturado": "2026-11-25T20:53:55-05:00"
-      },
-      {
-        "titulo": "EE. UU. da vía libre a SpaceX para lanzar un millón de satélites para centros de datos espaciales",
-        "url": "https://es.finance.yahoo.com/noticias/eeuu-autoriza-spacex-%C3%B3rbita-mill%C3%B3n-181450644.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "EEUU autoriza a SpaceX a poner en órbita un millón de satélites para centros de datos en el espacio",
         "capturado": "2026-11-25T20:53:55-05:00"
       }
     ]
