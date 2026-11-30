@@ -1,9 +1,41 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-11-29T13:32:03-05:00",
-  "nuevos_en_esta_corrida": 7,
+  "actualizado": "2026-11-29T20:07:21-05:00",
+  "nuevos_en_esta_corrida": 4,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Grecia alcanza cerca de 22.000 millones de euros en turismo gracias a más visitantes y mayor consumo",
+        "url": "https://es.finance.yahoo.com/noticias/turistas-gasto-grecia-roza-22-225055873.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Más turistas y más gasto: Grecia roza los 22.000 millones de euros en ingresos turísticos",
+        "capturado": "2026-11-29T20:07:21-05:00"
+      },
+      {
+        "titulo": "Motivos por los cuales Anthropic y OpenAI optarían por retener sus modelos de IA avanzados",
+        "url": "https://es.finance.yahoo.com/noticias/openai-anthropic-guardarse-modelos-ia-170009612.html",
+        "resumen": "",
+        "medio": "Benzinga Espana",
+        "titulo_fuente": "Por qué OpenAI y Anthropic podrían guardarse sus modelos de IA más potentes",
+        "capturado": "2026-11-29T20:07:21-05:00"
+      },
+      {
+        "titulo": "Jay Woods pronostica la salida de Nike del índice Dow Jones para el año 2027",
+        "url": "https://es.finance.yahoo.com/noticias/jay-woods-prev%C3%A9-nike-salga-150008979.html",
+        "resumen": "",
+        "medio": "Benzinga Espana",
+        "titulo_fuente": "Jay Woods prevé que Nike salga del Dow Jones en 2027",
+        "capturado": "2026-11-29T20:07:21-05:00"
+      },
+      {
+        "titulo": "Sin la participación de Musk, cinco directivos discuten la integración de 3,5 billones entre Tesla y SpaceX",
+        "url": "https://es.finance.yahoo.com/noticias/consejeros-negocian-musk-fusi%C3%B3n-3-130007338.html",
+        "resumen": "",
+        "medio": "Benzinga Espana",
+        "titulo_fuente": "Cinco consejeros negocian sin Musk la fusión de 3,5 billones entre SpaceX y Tesla",
+        "capturado": "2026-11-29T20:07:21-05:00"
+      },
       {
         "titulo": "OPEP+ pospone revisión del potencial petrolero",
         "url": "https://es.finance.yahoo.com/noticias/opep-acuerda-aplazar-evaluaci%C3%B3n-capacidad-165627791.html",
@@ -450,38 +482,6 @@
         "resumen": "",
         "medio": "Reuters",
         "titulo_fuente": "Elecciones anticipadas en España: cinco preguntas clave para los mercados financieros",
-        "capturado": "2026-11-26T05:30:05-05:00"
-      },
-      {
-        "titulo": "El costo de las normas sociales de Sánchez: el reto fiscal que deja el 29N",
-        "url": "https://es.finance.yahoo.com/noticias/factura-decretos-sociales-s%C3%A1nchez-desaf%C3%ADo-101239018.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "La factura de los decretos sociales de Sánchez: el desafío fiscal que deja el 29N",
-        "capturado": "2026-11-26T05:30:05-05:00"
-      },
-      {
-        "titulo": "La aerolínea Norse Atlantic avisa peligro de quiebra tras frenar sus viajes",
-        "url": "https://es.finance.yahoo.com/noticias/aerol%C3%ADnea-norse-atlantic-advierte-riesgo-100452250.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "La aerolínea Norse Atlantic advierte del riesgo de quiebra tras suspender sus vuelos",
-        "capturado": "2026-11-26T05:30:05-05:00"
-      },
-      {
-        "titulo": "Costa busca arrimar a los jefes de la UE a un pacto de presupuesto, a pesar de reparos",
-        "url": "https://es.finance.yahoo.com/noticias/costa-pretende-acercar-l%C3%ADderes-ue-094731103.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Costa pretende acercar a los líderes de la UE a un acuerdo presupuestario, pese a las objeciones",
-        "capturado": "2026-11-26T05:30:05-05:00"
-      },
-      {
-        "titulo": "Madrid, Lisboa y Barcelona están entre las diez urbes de Europa más apetecidas por capitales para 2027",
-        "url": "https://es.finance.yahoo.com/noticias/madrid-lisboa-barcelona-destacan-10-070649211.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Madrid, Lisboa y Barcelona figuran entre las diez ciudades europeas más buscadas por los inversores para 2027",
         "capturado": "2026-11-26T05:30:05-05:00"
       }
     ]
