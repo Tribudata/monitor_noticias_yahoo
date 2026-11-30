@@ -1,9 +1,73 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-11-30T05:18:05-05:00",
-  "nuevos_en_esta_corrida": 7,
+  "actualizado": "2026-11-30T18:32:09-05:00",
+  "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Títulos de Rubrik retroceden pese a superar expectativas financieras",
+        "url": "https://es.finance.yahoo.com/noticias/acciones-rubrik-caen-cuentas-superan-225643455.html",
+        "resumen": "",
+        "medio": "Benzinga Espana",
+        "titulo_fuente": "Las acciones de Rubrik caen tras unas cuentas que superan al consenso",
+        "capturado": "2026-11-30T18:32:09-05:00"
+      },
+      {
+        "titulo": "Bolsas de EE UU suben impulsadas por tecnología y servicios de comunicación",
+        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-avanzan-222126753.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses avanzan en medio de ganancias en los sectores de servicios de comunicación y tecnología.",
+        "capturado": "2026-11-30T18:32:09-05:00"
+      },
+      {
+        "titulo": "Morgan Stanley prefiere a Broadcom sobre Nvidia por encima de la memoria",
+        "url": "https://es.finance.yahoo.com/noticias/computaci%C3%B3n-memoria-broadcom-desplaza-nvidia-210441960.html",
+        "resumen": "",
+        "medio": "Benzinga Espana",
+        "titulo_fuente": "Computación antes que memoria: Broadcom desplaza a Nvidia como favorita de Morgan Stanley",
+        "capturado": "2026-11-30T18:32:09-05:00"
+      },
+      {
+        "titulo": "Precio del trigo desciende por posible reactivación naviera en mar Negro",
+        "url": "https://es.finance.yahoo.com/noticias/trigo-baja-esperanza-reanude-transporte-195444919.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "El trigo baja ante la esperanza de que se reanude el transporte en el mar Negro",
+        "capturado": "2026-11-30T18:32:09-05:00"
+      },
+      {
+        "titulo": "Rusia extiende por tres años envío de gas a Turquía mientras UE recorta compras",
+        "url": "https://es.finance.yahoo.com/noticias/rusia-ampl%C3%ADa-3-a%C3%B1os-suministro-142008747.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Rusia amplía otros 3 años el suministro de gas a Turquía mientras la UE reduce sus importaciones",
+        "capturado": "2026-11-30T18:32:09-05:00"
+      },
+      {
+        "titulo": "El bitcoin registra su peor mes en cuatro años y agentes prevén más caídas",
+        "url": "https://es.finance.yahoo.com/noticias/bitcoin-sufre-peor-mes-cuatro-183711643.html",
+        "resumen": "",
+        "medio": "Bloomberg",
+        "titulo_fuente": "El bitcoin sufre su peor mes en cuatro años y operadores temen nuevas pérdidas",
+        "capturado": "2026-11-30T18:32:09-05:00"
+      },
+      {
+        "titulo": "Títulos de Amazon trepan por el Cyber Monday y sus apuestas frente a Nvidia",
+        "url": "https://es.finance.yahoo.com/noticias/acciones-amazon-suben-impulso-cyber-183011766.html",
+        "resumen": "",
+        "medio": "Benzinga Espana",
+        "titulo_fuente": "Las acciones de Amazon suben con el impulso del Cyber Monday y sus planes para competir con Nvidia",
+        "capturado": "2026-11-30T18:32:09-05:00"
+      },
+      {
+        "titulo": "Acciones de EE UU y fondos cotizados avanzan pasada la medianoche",
+        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-acciones-estadounidenses-182717349.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Los fondos cotizados en bolsa y las acciones estadounidenses suben después del mediodía.",
+        "capturado": "2026-11-30T18:32:09-05:00"
+      },
       {
         "titulo": "Reacción de los mercados a la victoria de PP y Vox: Ibex 35 inicia al alza y se estabiliza a mediodía",
         "url": "https://es.finance.yahoo.com/noticias/ibex-35-sube-mayor%C3%ADa-pp-095327100.html",
@@ -419,70 +483,6 @@
         "medio": "MT Newswires",
         "titulo_fuente": "La inflación de noviembre se modera más de lo esperado en Francia y España debido a la desaceleración del crecimiento de los precios de la energía.",
         "capturado": "2026-11-27T06:48:55-05:00"
-      },
-      {
-        "titulo": "El IPC de Francia desciende al 2,9% en noviembre debido al desplome en las tarifas energéticas",
-        "url": "https://es.finance.yahoo.com/noticias/francia-inflaci%C3%B3n-frena-2-9-092518489.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Francia: la inflación se frena al 2,9% en noviembre por la fuerte caída de los precios de la energía",
-        "capturado": "2026-11-27T06:48:55-05:00"
-      },
-      {
-        "titulo": "Fuente afirma que el jefe del consejo directivo de Bradesco acepta propuesta de Lula como ministro",
-        "url": "https://es.finance.yahoo.com/noticias/presidente-consejo-administraci%C3%B3n-bradesco-acepta-215816027.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Presidente consejo administración Bradesco acepta ofrecimiento de Lula para ser ministro de Hacienda: fuente",
-        "capturado": "2026-11-26T21:40:24-05:00"
-      },
-      {
-        "titulo": "Fujimori asegura apoyo a la inversión privada en Perú y destaca el entorno para planificar",
-        "url": "https://es.finance.yahoo.com/noticias/fujimori-promete-respaldar-inversi%C3%B3n-privada-202545541.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Fujimori promete respaldar inversión privada en Perú, alaba \"condiciones para planificar\"",
-        "capturado": "2026-11-26T21:40:24-05:00"
-      },
-      {
-        "titulo": "Fuentes indican que Estados Unidos y Qatar asistirán a Venezuela para pagar deudas con bancos de la región",
-        "url": "https://es.finance.yahoo.com/noticias/eeuu-qatar-ayudar%C3%A1n-venezuela-saldar-202007450.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "EEUU y Qatar ayudarán a Venezuela a saldar sus deudas con bancos regionales: fuentes",
-        "capturado": "2026-11-26T21:40:24-05:00"
-      },
-      {
-        "titulo": "El retorno de Jensen Huang reta las normas del movimiento MeToo en las compañías norteamericanas",
-        "url": "https://es.finance.yahoo.com/noticias/regreso-jensen-huang-desaf%C3%ADa-reglas-185330610.html",
-        "resumen": "",
-        "medio": "Bloomberg",
-        "titulo_fuente": "Regreso de Jensen Huang desafía las reglas de #MeToo en las empresas estadounidenses",
-        "capturado": "2026-11-26T21:40:24-05:00"
-      },
-      {
-        "titulo": "Elon Musk afirma que SpaceX alcanzaría un valor un millón de veces mayor que la economía global y aconseja retener sus títulos",
-        "url": "https://es.finance.yahoo.com/noticias/elon-musk-asegura-spacex-valer-181151298.html",
-        "resumen": "",
-        "medio": "Benzinga Espana",
-        "titulo_fuente": "Elon Musk asegura que SpaceX podría valer un millón de veces la economía mundial y recomienda conservar sus acciones",
-        "capturado": "2026-11-26T21:40:24-05:00"
-      },
-      {
-        "titulo": "Bolsa de Cereales advierte posible incremento en cálculo de cosecha triguera argentina",
-        "url": "https://es.finance.yahoo.com/noticias/bolsa-cereales-subir-estimaci%C3%B3n-cosecha-185252204.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Bolsa de Cereales dice que podría subir su estimación de cosecha trigo de Argentina",
-        "capturado": "2026-11-26T14:46:56-05:00"
-      },
-      {
-        "titulo": "Retiran personal de refinería Amuay en Venezuela tras conflagración sin lesionados",
-        "url": "https://es.finance.yahoo.com/noticias/evac%C3%BAan-trabajadores-refiner%C3%ADa-venezolana-amuay-180322228.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Evacúan trabajadores de refinería venezolana Amuay por incendio, no se reportan heridos",
-        "capturado": "2026-11-26T14:46:56-05:00"
       }
     ]
   }
