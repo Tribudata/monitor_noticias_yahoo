@@ -1,9 +1,65 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-11-29T20:07:21-05:00",
-  "nuevos_en_esta_corrida": 4,
+  "actualizado": "2026-11-30T05:18:05-05:00",
+  "nuevos_en_esta_corrida": 7,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Reacción de los mercados a la victoria de PP y Vox: Ibex 35 inicia al alza y se estabiliza a mediodía",
+        "url": "https://es.finance.yahoo.com/noticias/ibex-35-sube-mayor%C3%ADa-pp-095327100.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Así reaccionan los mercados al triunfo de PP y Vox: el Ibex 35 abre al alza y queda plano a media mañana",
+        "capturado": "2026-11-30T05:18:05-05:00"
+      },
+      {
+        "titulo": "RBC estima ventajas para las utilities españolas tras el triunfo electoral de PP y Vox",
+        "url": "https://es.finance.yahoo.com/noticias/rbc-prev%C3%A9-empresas-servicios-p%C3%BAblicos-091105909.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "RBC prevé que las empresas de servicios públicos españolas se beneficien de la victoria electoral del Partido Popular y Vox.",
+        "capturado": "2026-11-30T05:18:05-05:00"
+      },
+      {
+        "titulo": "IDC adquirirá la mayoría accionaria de la filial sudafricana de ArcelorMittal",
+        "url": "https://es.finance.yahoo.com/noticias/arcelormittal-vender%C3%A1-participaci%C3%B3n-mayoritaria-filial-075505011.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "ArcelorMittal venderá la participación mayoritaria de su filial sudafricana a IDC.",
+        "capturado": "2026-11-30T05:18:05-05:00"
+      },
+      {
+        "titulo": "Mercados bursátiles de Asia suben impulsados por tecnológicas tras noviembre volátil",
+        "url": "https://es.finance.yahoo.com/noticias/mercados-prolongan-ganancias-tecnol%C3%B3gicas-lideran-051505087.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Las Bolsas asiáticas repuntan impulsadas por las tecnológicas tras un noviembre de alta volatilidad",
+        "capturado": "2026-11-30T05:18:05-05:00"
+      },
+      {
+        "titulo": "De qué manera tres universitarios crearon un coloso tecnológico europeo",
+        "url": "https://es.finance.yahoo.com/noticias/idea-universitaria-decacorn-cofundador-celonis-054700713.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Cómo 3 estudiantes construyeron uno de los gigantes tecnológicos de Europa",
+        "capturado": "2026-11-30T05:18:05-05:00"
+      },
+      {
+        "titulo": "El sector manufacturero chino suma dos meses a la baja a pesar del estímulo tecnológico",
+        "url": "https://es.finance.yahoo.com/noticias/actividad-fabril-china-vuelve-contraerse-054839568.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "La actividad manufacturera de China encadena 2 meses de contracción pese al impulso tecnológico",
+        "capturado": "2026-11-30T05:18:05-05:00"
+      },
+      {
+        "titulo": "Transforman tarjeta de minería de 120 dólares en PS5 capaz de ejecutar GTA 6 a 35 FPS",
+        "url": "https://es-us.noticias.yahoo.com/convierten-placa-miner%C3%ADa-120-d%C3%B3lares-203630563.html",
+        "resumen": "",
+        "medio": "Tarreo",
+        "titulo_fuente": "Convierten una placa de minería de $120 dólares en una PS5 que logra correr GTA 6 a 35 FPS, más que la consola original",
+        "capturado": "2026-11-30T05:18:05-05:00"
+      },
       {
         "titulo": "Grecia alcanza cerca de 22.000 millones de euros en turismo gracias a más visitantes y mayor consumo",
         "url": "https://es.finance.yahoo.com/noticias/turistas-gasto-grecia-roza-22-225055873.html",
@@ -427,62 +483,6 @@
         "medio": "Reuters",
         "titulo_fuente": "Evacúan trabajadores de refinería venezolana Amuay por incendio, no se reportan heridos",
         "capturado": "2026-11-26T14:46:56-05:00"
-      },
-      {
-        "titulo": "Motivos por los que Argentina cae en recesión técnica a pesar de las reformas de Milei",
-        "url": "https://es.finance.yahoo.com/noticias/argentina-entrado-recesi%C3%B3n-t%C3%A9cnica-pese-172246671.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "¿Por qué Argentina ha entrado en recesión técnica pese a las reformas económicas de Milei?",
-        "capturado": "2026-11-26T14:46:56-05:00"
-      },
-      {
-        "titulo": "Cobre rebota desde su piso anual en medio de la volatilidad y dudas sobre inteligencia artificial",
-        "url": "https://es.finance.yahoo.com/noticias/cobre-repunta-m%C3%ADnimo-a%C3%B1o-volatilidad-172231837.html",
-        "resumen": "",
-        "medio": "Bloomberg",
-        "titulo_fuente": "Cobre repunta desde mínimo del año ante volatilidad y dudas sobre la IA",
-        "capturado": "2026-11-26T14:46:56-05:00"
-      },
-      {
-        "titulo": "SAP proyecta despido de al menos 10.000 trabajadores para adaptar su modelo a la era de IA",
-        "url": "https://es.finance.yahoo.com/noticias/sap-prepara-recorte-10-000-165432040.html",
-        "resumen": "",
-        "medio": "Bloomberg",
-        "titulo_fuente": "SAP prepara recorte de al menos 10.000 empleos para transformar su negocio en era de IA",
-        "capturado": "2026-11-26T14:46:56-05:00"
-      },
-      {
-        "titulo": "Trump pide investigar cifras del PIB dadas a conocer previo a los comicios de mitad de periodo",
-        "url": "https://es.finance.yahoo.com/noticias/trump-exige-investiguen-datos-pib-163318056.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Trump exige que se investiguen datos del PIB publicados antes de las elecciones de mitad de mandato",
-        "capturado": "2026-11-26T14:46:56-05:00"
-      },
-      {
-        "titulo": "Sheinbaum señala intromisión de la DEA por habilitar canal de reportes contra los carteles",
-        "url": "https://es.finance.yahoo.com/noticias/sheinbaum-acusa-injerencia-dea-l%C3%ADnea-163313921.html",
-        "resumen": "",
-        "medio": "Bloomberg",
-        "titulo_fuente": "Sheinbaum acusa de “injerencia” a la DEA por su línea de denuncias anticárteles",
-        "capturado": "2026-11-26T14:46:56-05:00"
-      },
-      {
-        "titulo": "Funcionarios del BCE anticipan nuevos recortes frente a un panorama inflacionario más adverso",
-        "url": "https://es.finance.yahoo.com/noticias/miembros-bce-prev%C3%A9n-ajustes-peores-162203143.html",
-        "resumen": "",
-        "medio": "Bloomberg",
-        "titulo_fuente": "Miembros del BCE prevén más ajustes ante peores perspectivas de inflación",
-        "capturado": "2026-11-26T14:46:56-05:00"
-      },
-      {
-        "titulo": "Comicios adelantados en España: cinco dudas esenciales para las bolsas",
-        "url": "https://es.finance.yahoo.com/noticias/elecciones-anticipadas-espa%C3%B1a-preguntas-clave-101612467.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Elecciones anticipadas en España: cinco preguntas clave para los mercados financieros",
-        "capturado": "2026-11-26T05:30:05-05:00"
       }
     ]
   }
