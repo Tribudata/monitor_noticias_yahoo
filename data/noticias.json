@@ -1,9 +1,73 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-11-30T18:32:09-05:00",
+  "actualizado": "2026-12-01T09:35:23-05:00",
   "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "ETF y futuros accionarios avanzaron el martes al abrir, impulsados por el retorno a títulos de IA y chips",
+        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-futuros-renta-141453988.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Los fondos cotizados en bolsa y los futuros de renta variable subieron el martes antes de la apertura del mercado, a medida que los inversores regresan a las acciones de semiconductores e inteligencia artificial.",
+        "capturado": "2026-12-01T09:35:23-05:00"
+      },
+      {
+        "titulo": "La criptomoneda de la firma de Trump se derrumba casi un 70 por ciento en menos de siete días",
+        "url": "https://es.finance.yahoo.com/noticias/token-wlfi-trump-desploma-70-123143457.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "El token de la empresa cripto de Trump pierde cerca del 70% de su valor en menos de una semana",
+        "capturado": "2026-12-01T09:35:23-05:00"
+      },
+      {
+        "titulo": "Christine Lagarde, cabeza del BCE, asumirá la presidencia venidera del Foro Económico Mundial",
+        "url": "https://es.finance.yahoo.com/noticias/presidenta-bce-christine-lagarde-pr%C3%B3xima-132542328.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "La líder del BCE, Christine Lagarde, será la próxima presidenta del Foro Económico Mundial",
+        "capturado": "2026-12-01T09:35:23-05:00"
+      },
+      {
+        "titulo": "Los futuros bursátiles de EE UU ascienden levemente previo a la apertura con la recuperación de papeles de IA",
+        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-futuros-acciones-estadounidenses-suben-135111740.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Actualización: Los futuros de las acciones estadounidenses suben ligeramente antes de la apertura del mercado mientras las acciones de IA continúan su recuperación.",
+        "capturado": "2026-12-01T09:35:23-05:00"
+      },
+      {
+        "titulo": "Blindaje contra ilícitos financieros en EE UU es fuerte, mas persisten vacíos: FATF",
+        "url": "https://es.finance.yahoo.com/noticias/defensa-delitos-financieros-eeuu-s%C3%B3lida-134129298.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Defensa contra delitos financieros en EEUU es sólida, pero hay lagunas aún: GAFI",
+        "capturado": "2026-12-01T09:35:23-05:00"
+      },
+      {
+        "titulo": "Irán afirma que tres buques petroleros colisionaron con minas marinas cerca del estrecho de Ormuz",
+        "url": "https://es.finance.yahoo.com/noticias/ir%C3%A1n-petroleros-chocado-minas-navales-133425406.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Irán dice que tres petroleros han chocado contra minas navales cerca del estrecho de Ormuz",
+        "capturado": "2026-12-01T09:35:23-05:00"
+      },
+      {
+        "titulo": "El título de MicroStrategy sube un 10% pese a salir de MSCI, según observaron los inversionistas",
+        "url": "https://es.finance.yahoo.com/noticias/acci%C3%B3n-microstrategy-ignora-salida-msci-132944541.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "La acción de MicroStrategy ignora la salida de MSCI con una subida del 10%. Esto es lo que vio el mercado",
+        "capturado": "2026-12-01T09:35:23-05:00"
+      },
+      {
+        "titulo": "Seis ramas cripto con potencial alcista en 2027 para DWF Labs y el segmento que ve sobrestimado",
+        "url": "https://es.finance.yahoo.com/noticias/6-sectores-cripto-dwf-labs-131130831.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "6 sectores cripto que DWF Labs espera que crezcan en 2027 y el sector popular que considera sobrevalorado",
+        "capturado": "2026-12-01T09:35:23-05:00"
+      },
       {
         "titulo": "Títulos de Rubrik retroceden pese a superar expectativas financieras",
         "url": "https://es.finance.yahoo.com/noticias/acciones-rubrik-caen-cuentas-superan-225643455.html",
@@ -419,70 +483,6 @@
         "medio": "Bloomberg",
         "titulo_fuente": "Wall Street repunta y el S&P 500 apunta a su mejor semana desde abril de 2025",
         "capturado": "2026-11-27T15:44:01-05:00"
-      },
-      {
-        "titulo": "Moneda colombiana cae cerca de 10% en noviembre ante menor interés por el carry trade",
-        "url": "https://es.finance.yahoo.com/noticias/peso-colombiano-pierde-10-noviembre-170113104.html",
-        "resumen": "",
-        "medio": "Bloomberg",
-        "titulo_fuente": "Peso colombiano pierde casi 10% en noviembre mientras se desvanece atractivo del carry trade",
-        "capturado": "2026-11-27T15:44:01-05:00"
-      },
-      {
-        "titulo": "Francia cae en recesión técnica al actualizarse los datos trimestrales",
-        "url": "https://es.finance.yahoo.com/noticias/francia-entra-recesi%C3%B3n-t%C3%A9cnica-revisiones-114213078.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Francia entra en recesión técnica tras las revisiones trimestrales",
-        "capturado": "2026-11-27T06:48:55-05:00"
-      },
-      {
-        "titulo": "Fontes indican que la OPEP+ mantendría las metas de bombeo de crudo",
-        "url": "https://es.finance.yahoo.com/noticias/opep-encamina-mantener-cambios-objetivos-112811225.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "OPEP+ se encamina a mantener sin cambios sus objetivos de producción petrolera: fuentes",
-        "capturado": "2026-11-27T06:48:55-05:00"
-      },
-      {
-        "titulo": "Wall Street sube antes de abrir por optimismo tecnológico; alzas en Asia y Europa",
-        "url": "https://es.finance.yahoo.com/noticias/renovado-optimismo-tecnol%C3%B3gico-impulsa-wall-111258337.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "El renovado optimismo tecnológico impulsa a Wall Street antes de la apertura; Asia y Europa registran subidas.",
-        "capturado": "2026-11-27T06:48:55-05:00"
-      },
-      {
-        "titulo": "Agencia estatal señala que ventas de crudo iraquí sin pasar por SOMO son ilegalidad",
-        "url": "https://es.finance.yahoo.com/noticias/irak-exportaciones-petroleras-eluden-somo-110804694.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Irak dice que exportaciones petroleras que eluden a SOMO son contrabando: agencia estatal noticias",
-        "capturado": "2026-11-27T06:48:55-05:00"
-      },
-      {
-        "titulo": "SAP planea suprimir mínimo 10000 puestos debido a la IA, reporta Bloomberg",
-        "url": "https://es.finance.yahoo.com/noticias/sap-estudia-recortar-10-000-103923890.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "SAP estudia recortar al menos 10.000 empleos por el auge de la IA, según Bloomberg",
-        "capturado": "2026-11-27T06:48:55-05:00"
-      },
-      {
-        "titulo": "Jefes de Estado de Europa apoyan a Hernández de Cos para relevar a Lagarde en la dirección del BCE",
-        "url": "https://es.finance.yahoo.com/noticias/l%C3%ADderes-europeos-respaldan-hern%C3%A1ndez-cos-092031105.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Los líderes europeos respaldan a Hernández de Cos para suceder a Lagarde al frente del BCE",
-        "capturado": "2026-11-27T06:48:55-05:00"
-      },
-      {
-        "titulo": "En noviembre, la inflación en España y Francia baja más de lo previsto por la caída energética",
-        "url": "https://es.finance.yahoo.com/noticias/inflaci%C3%B3n-noviembre-modera-esperado-francia-102553221.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "La inflación de noviembre se modera más de lo esperado en Francia y España debido a la desaceleración del crecimiento de los precios de la energía.",
-        "capturado": "2026-11-27T06:48:55-05:00"
       }
     ]
   }
