@@ -1,9 +1,73 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-01T09:35:23-05:00",
+  "actualizado": "2026-12-02T07:53:29-05:00",
   "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Las ganancias realizadas de XRP llegan a su punto más alto en cinco semanas y dudan de si bajaran de 0.90 USD",
+        "url": "https://es.finance.yahoo.com/noticias/toma-ganancias-xrp-alcanza-nivel-120713035.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "La toma de ganancias de XRP alcanza su nivel más alto en cinco semanas: ¿caerá por debajo de 0.90 dólares?",
+        "capturado": "2026-12-02T07:53:29-05:00"
+      },
+      {
+        "titulo": "El primer ministro asegura que China confía en cumplir sus metas económicas del año 2026",
+        "url": "https://es.finance.yahoo.com/noticias/china-conf%C3%ADa-alcanzar-objetivos-econ%C3%B3micos-115430021.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "China confía en alcanzar objetivos económicos para 2026, afirma el primer ministro",
+        "capturado": "2026-12-02T07:53:29-05:00"
+      },
+      {
+        "titulo": "Fuentes señalan que tecnológicas chinas desvían fondos de Nvidia hacia procesadores locales",
+        "url": "https://es.finance.yahoo.com/noticias/tecnol%C3%B3gicas-chinas-cambian-presupuestos-destinados-114124854.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Tecnológicas chinas cambian presupuestos destinados a Nvidia a chips nacionales: fuentes",
+        "capturado": "2026-12-02T07:53:29-05:00"
+      },
+      {
+        "titulo": "Por primera vez los vehículos eléctricos rebasan a los de combustión en registros de la UE",
+        "url": "https://es.finance.yahoo.com/noticias/coches-el%C3%A9ctricos-puros-superan-gasolina-112300756.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Los coches eléctricos superan por primera vez a los de gasolina en las matriculaciones de la UE",
+        "capturado": "2026-12-02T07:53:29-05:00"
+      },
+      {
+        "titulo": "Gobierno italiano avala condicionalmente la adquisición de Monte dei Paschi por Intesa Sanpaolo",
+        "url": "https://es.finance.yahoo.com/noticias/antitrust-italiano-aprueba-opa-intesa-103815894.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Italia autoriza con condiciones la compra de Monte dei Paschi di Siena por Intesa Sanpaolo",
+        "capturado": "2026-12-02T07:53:29-05:00"
+      },
+      {
+        "titulo": "Directivos y políticos homenajean al inversionista Warren Buffett tras su muerte",
+        "url": "https://es.finance.yahoo.com/noticias/l%C3%ADderes-pol%C3%ADticos-empresariales-rinden-tributo-113450092.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Líderes políticos y empresariales rinden tributo al inversor Warren Buffett tras su fallecimiento",
+        "capturado": "2026-12-02T07:53:29-05:00"
+      },
+      {
+        "titulo": "Bitcoin baja de 60000 dólares y Robert Kiyosaki trae de vuelta el aviso de Lehman en 2008",
+        "url": "https://es.finance.yahoo.com/noticias/bitcoin-cae-debajo-60-000-112904650.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Bitcoin cae por debajo de 60,000 dólares mientras Robert Kiyosaki revive la advertencia de Lehman de 2008",
+        "capturado": "2026-12-02T07:53:29-05:00"
+      },
+      {
+        "titulo": "Charla de Huang en Capitol Hill baja la tecnología en la apertura; Asia mixta y Europa al alza",
+        "url": "https://es.finance.yahoo.com/noticias/presentaci%C3%B3n-huang-capitol-hill-provoca-111937549.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "La presentación de Huang en Capitol Hill provoca una caída en el sector tecnológico antes de la apertura del mercado; Asia presenta resultados mixtos, Europa registra ganancias.",
+        "capturado": "2026-12-02T07:53:29-05:00"
+      },
       {
         "titulo": "ETF y futuros accionarios avanzaron el martes al abrir, impulsados por el retorno a títulos de IA y chips",
         "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-futuros-renta-141453988.html",
@@ -419,70 +483,6 @@
         "medio": "Reuters",
         "titulo_fuente": "Siembra de soja en Brasil avanza al 89,43% de la superficie, según Pátria AgroNegócios",
         "capturado": "2026-11-27T22:06:44-05:00"
-      },
-      {
-        "titulo": "Nvidia enfrenta dudas por sus chips Blackwell en China al tiempo que crece la presión sobre Jensen Huang",
-        "url": "https://es.finance.yahoo.com/noticias/nvidia-afronta-sospechas-chips-blackwell-190009278.html",
-        "resumen": "",
-        "medio": "Benzinga Espana",
-        "titulo_fuente": "Nvidia afronta nuevas sospechas por sus chips Blackwell en China mientras aumenta la presión sobre Jensen Huang",
-        "capturado": "2026-11-27T22:06:44-05:00"
-      },
-      {
-        "titulo": "Soja sube impulsada por la revalorización del real brasileño y el repunte de su harina",
-        "url": "https://es.finance.yahoo.com/noticias/soja-recupera-gracias-avance-real-202951710.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Soja se recupera gracias a avance del real brasileño y harina de soja",
-        "capturado": "2026-11-27T15:44:01-05:00"
-      },
-      {
-        "titulo": "Perú brinda a Bolivia acceso a sus instalaciones portuarias para envíos hacia Asia",
-        "url": "https://es.finance.yahoo.com/noticias/per%C3%BA-ofrece-bolivia-infraestructura-portuaria-200244611.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Perú ofrece a Bolivia su infraestructura portuaria para exportar a Asia",
-        "capturado": "2026-11-27T15:44:01-05:00"
-      },
-      {
-        "titulo": "Codelco registra pasivo de US$4.800 millones ante crecientes dificultades mineras",
-        "url": "https://es.finance.yahoo.com/noticias/codelco-asume-cargo-us-4-185743833.html",
-        "resumen": "",
-        "medio": "Bloomberg",
-        "titulo_fuente": "Codelco asume cargo de US$4.800 millones mientras aumentan problemas en minas",
-        "capturado": "2026-11-27T15:44:01-05:00"
-      },
-      {
-        "titulo": "Bolsas de EE. UU. avanzan por retorno de Jensen Huang a Nvidia y menor apuesta por crecimiento",
-        "url": "https://es.finance.yahoo.com/noticias/%C3%ADndices-burs%C3%A1tiles-estadounidenses-suben-gracias-183902347.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Los índices bursátiles estadounidenses suben gracias al regreso de Jensen Huang a Nvidia, que protege las operaciones con IA, mientras que los inversores reducen su exposición al crecimiento esta semana.",
-        "capturado": "2026-11-27T15:44:01-05:00"
-      },
-      {
-        "titulo": "Bolsas de EE. UU. y retornos de bonos repuntan con liderazgo tecnológico y de consumo",
-        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-repuntan-182226372.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses repuntan junto con los rendimientos de los bonos del Tesoro, mientras que el consumo discrecional y la tecnología lideran las listas sectoriales.",
-        "capturado": "2026-11-27T15:44:01-05:00"
-      },
-      {
-        "titulo": "ETFs al alza a la par del avance de las acciones de Estados Unidos en la jornada del viernes",
-        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-suben-medida-172712663.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Los fondos cotizados en bolsa suben a medida que las acciones estadounidenses avanzan en la sesión bursátil del viernes",
-        "capturado": "2026-11-27T15:44:01-05:00"
-      },
-      {
-        "titulo": "Wall Street sube y el S&P 500 va por su mejor semana desde abril de 2025",
-        "url": "https://es.finance.yahoo.com/noticias/futuros-ee-uu-suben-recuperaci%C3%B3n-115338877.html",
-        "resumen": "",
-        "medio": "Bloomberg",
-        "titulo_fuente": "Wall Street repunta y el S&P 500 apunta a su mejor semana desde abril de 2025",
-        "capturado": "2026-11-27T15:44:01-05:00"
       }
     ]
   }
