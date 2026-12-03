@@ -1,9 +1,73 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-02T07:53:29-05:00",
+  "actualizado": "2026-12-03T10:38:02-05:00",
   "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Moody s advierte menor expansión de Colombia para 2027 y ve urgencia de reformas para fijar la deuda",
+        "url": "https://es.finance.yahoo.com/noticias/colombia-crecer%C3%A1-2027-requiere-reformas-151553379.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Colombia crecerá menos en 2027, requiere reformas adicionales para estabilizar deuda: Moody´s",
+        "capturado": "2026-12-03T10:38:02-05:00"
+      },
+      {
+        "titulo": "El riesgo país argentino vuelve a superar los 1000 puntos básicos y bajan los activos",
+        "url": "https://es.finance.yahoo.com/noticias/riesgo-pa%C3%ADs-argentina-retoma-nivel-145635398.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Riesgo país de Argentina retoma nivel superior a 1.000 puntos básicos, activos caen",
+        "capturado": "2026-12-03T10:38:02-05:00"
+      },
+      {
+        "titulo": "YPF de Argentina concreta crédito sindicado con 12 entidades globales por hasta 1700 millones de dólares",
+        "url": "https://es.finance.yahoo.com/noticias/argentina-ypf-firma-pr%C3%A9stamo-sindicado-144105795.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Argentina YPF firma préstamo sindicado con 12 bancos internacionales por hasta 1.700 million $",
+        "capturado": "2026-12-03T10:38:02-05:00"
+      },
+      {
+        "titulo": "Automovilistas de Rusia hacen filas debido al desabastecimiento de combustible",
+        "url": "https://es.finance.yahoo.com/noticias/conductores-rusos-cola-escasez-gasolina-143838368.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Los conductores rusos hacen cola ante la escasez de gasolina",
+        "capturado": "2026-12-03T10:38:02-05:00"
+      },
+      {
+        "titulo": "Levantar lo destruido por sismos en Venezuela demandaría unos 21900 millones de dólares según informe",
+        "url": "https://es.finance.yahoo.com/noticias/reconstrucci%C3%B3n-terremotos-venezuela-costar%C3%ADa-21-143052850.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Reconstrucción tras terremotos en Venezuela costaría unos 21.900 millones de dólares, según documento",
+        "capturado": "2026-12-03T10:38:02-05:00"
+      },
+      {
+        "titulo": "El temor sobre el bitcoin llega a marcas no vistas desde FTX y se prevé un nivel de US$40.000",
+        "url": "https://es.finance.yahoo.com/noticias/miedo-bitcoin-alcanza-niveles-vistos-141914080.html",
+        "resumen": "",
+        "medio": "Bloomberg",
+        "titulo_fuente": "El miedo al bitcoin alcanza niveles no vistos desde FTX y el mercado apunta a US$40.000",
+        "capturado": "2026-12-03T10:38:02-05:00"
+      },
+      {
+        "titulo": "Los ETF y los futuros accionarios caen en la apertura del jueves por el desplome del bitcoin",
+        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-futuros-renta-140453250.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Los fondos cotizados en bolsa y los futuros de renta variable bajan antes de la apertura del mercado el jueves en medio de una fuerte caída en el precio del Bitcoin.",
+        "capturado": "2026-12-03T10:38:02-05:00"
+      },
+      {
+        "titulo": "Las peticiones semanales de ayuda por desempleo en Estados Unidos continúan a la baja",
+        "url": "https://es.finance.yahoo.com/noticias/solicitudes-semanales-subsidio-desempleo-eeuu-135657548.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Las solicitudes semanales de subsidio por desempleo en EEUU siguen disminuyendo",
+        "capturado": "2026-12-03T10:38:02-05:00"
+      },
       {
         "titulo": "Las ganancias realizadas de XRP llegan a su punto más alto en cinco semanas y dudan de si bajaran de 0.90 USD",
         "url": "https://es.finance.yahoo.com/noticias/toma-ganancias-xrp-alcanza-nivel-120713035.html",
@@ -419,70 +483,6 @@
         "medio": "Euronews",
         "titulo_fuente": "S&P rebaja la perspectiva crediticia de Francia y lanza una advertencia sobre sus finanzas públicas",
         "capturado": "2026-11-28T15:27:48-05:00"
-      },
-      {
-        "titulo": "Bolsas y economía verían con buenos ojos un gobierno PP-VOX sin afectar la inmigración",
-        "url": "https://es.finance.yahoo.com/noticias/mercados-econom%C3%ADa-aplaudir%C3%ADan-gobierno-pp-080000865.html",
-        "resumen": "",
-        "medio": "Estrategias de inversión",
-        "titulo_fuente": "Mercados y economía aplaudirían un Gobierno PP-VOX, pero sin deteriorar el motor de la inmigración",
-        "capturado": "2026-11-28T15:27:48-05:00"
-      },
-      {
-        "titulo": "Estrategia francesa para asegurar sus tierras raras ante una posible guerra con Rusia",
-        "url": "https://es.finance.yahoo.com/noticias/francia-crea-reservas-tierras-raras-080428102.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "El plan de Francia para garantizar su suministro de tierras raras en caso de guerra con Rusia",
-        "capturado": "2026-11-28T07:09:53-05:00"
-      },
-      {
-        "titulo": "Treinta de noviembre: a la espera de los nuevos individuos de influencia",
-        "url": "https://es.finance.yahoo.com/noticias/30-n-espera-personas-impacto-060000126.html",
-        "resumen": "",
-        "medio": "Estrategias de inversión",
-        "titulo_fuente": "30-N: en espera de las nuevas personas de impacto",
-        "capturado": "2026-11-28T07:09:53-05:00"
-      },
-      {
-        "titulo": "Tasas de interés en Japón vigiladas: un aumento nipón impactaría la deuda europea",
-        "url": "https://es.finance.yahoo.com/noticias/tipos-japoneses-vuelven-vigilancia-subida-060000667.html",
-        "resumen": "",
-        "medio": "Estrategias de inversión",
-        "titulo_fuente": "Los tipos japoneses vuelven a estar bajo vigilancia: por qué una subida en Japón puede afectar a los bonos europeos",
-        "capturado": "2026-11-28T07:09:53-05:00"
-      },
-      {
-        "titulo": "Tres motores que impulsan las materias primas y ninguno es la Reserva Federal",
-        "url": "https://es.finance.yahoo.com/noticias/fuerzas-sostienen-materias-primas-fed-050000481.html",
-        "resumen": "",
-        "medio": "Estrategias de inversión",
-        "titulo_fuente": "Tres fuerzas que sostienen las materias primas... y ninguna es la FED",
-        "capturado": "2026-11-28T07:09:53-05:00"
-      },
-      {
-        "titulo": "Tekever impulsa a Portugal al top 10 europeo de inversión tecnológica",
-        "url": "https://es.finance.yahoo.com/noticias/portugal-entra-top-10-europeo-020021557.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Portugal entra en el top 10 europeo de inversión tecnológica gracias a Tekever",
-        "capturado": "2026-11-27T22:06:44-05:00"
-      },
-      {
-        "titulo": "Estudio revela plan de integración de gas y electricidad en Suramérica por 18.000 millones de dólares",
-        "url": "https://es.finance.yahoo.com/noticias/am%C3%A9rica-sur-apunta-plan-integraci%C3%B3n-215613423.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "América del Sur apunta a plan integración gas y electricidad por valor de 18.000 millones dólares: estudio",
-        "capturado": "2026-11-27T22:06:44-05:00"
-      },
-      {
-        "titulo": "Pátria AgroNegócios indica que la siembra de soja en Brasil llega al 89,43% del área",
-        "url": "https://es.finance.yahoo.com/noticias/siembra-soja-brasil-avanza-89-212540631.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Siembra de soja en Brasil avanza al 89,43% de la superficie, según Pátria AgroNegócios",
-        "capturado": "2026-11-27T22:06:44-05:00"
       }
     ]
   }
