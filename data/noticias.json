@@ -1,9 +1,73 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-04T03:52:05-05:00",
+  "actualizado": "2026-12-04T12:44:04-05:00",
   "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Asesor energético opositor afirma que se anularán los contratos petroleros ilegales en Venezuela",
+        "url": "https://es.finance.yahoo.com/noticias/contratos-petroleros-venezuela-est%C3%A9n-ley-165908666.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Contratos petroleros Venezuela que estén fuera de la ley se revertirán: asesor energía opositor",
+        "capturado": "2026-12-04T12:44:04-05:00"
+      },
+      {
+        "titulo": "La Fed no frenará pese a sorpresiva cifra laboral de EE UU y surgen dudas sobre oro, Bitcoin y acciones",
+        "url": "https://es.finance.yahoo.com/noticias/sorpresivo-dato-empleo-estados-unidos-163419890.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "El sorpresivo dato de empleo en Estados Unidos no detendrá a la Fed: ¿qué pasará ahora con Bitcoin, el oro y las acciones?",
+        "capturado": "2026-12-04T12:44:04-05:00"
+      },
+      {
+        "titulo": "Inflación muy alta y posible subida de tasas según Nagel, funcionario del Banco Central Europeo",
+        "url": "https://es.finance.yahoo.com/noticias/nagel-bce-ve-inflaci%C3%B3n-demasiado-160621564.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Nagel, del BCE, ve la inflación demasiado elevada y considera probable un alza de tasas",
+        "capturado": "2026-12-04T12:44:04-05:00"
+      },
+      {
+        "titulo": "Tendencias de afuera influyen en el comportamiento selectivo de las plazas financieras argentinas",
+        "url": "https://es.finance.yahoo.com/noticias/mercados-financieros-argentina-mueven-selectividad-155903608.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Mercados financieros de Argentina se mueven con selectividad, impacto de tendencia externa",
+        "capturado": "2026-12-04T12:44:04-05:00"
+      },
+      {
+        "titulo": "Milei asegura que el foco del Mercosur será facilitar el camino hacia el pacto con la UE",
+        "url": "https://es.finance.yahoo.com/noticias/presidente-argentino-milei-prioridad-mercosur-154224594.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Presidente argentino Milei dice prioridad Mercosur será despejar camino para acuerdo con UE",
+        "capturado": "2026-12-04T12:44:04-05:00"
+      },
+      {
+        "titulo": "El título de Nvidia retrocede 10% por un eventual nuevo choque bursátil",
+        "url": "https://es.finance.yahoo.com/noticias/acci%C3%B3n-nvidia-cae-10-posibilidad-153458571.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "La acción de Nvidia cae 10% ante la posibilidad de un nuevo shock en el mercado",
+        "capturado": "2026-12-04T12:44:04-05:00"
+      },
+      {
+        "titulo": "Trump señala que indicó a los republicanos actuar libremente sobre el director ejecutivo de Nvidia",
+        "url": "https://es.finance.yahoo.com/noticias/trump-afirma-republicanos-hagan-quieran-143845883.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Trump afirma que dijo a los republicanos que hagan lo que quieran con respecto a CEO de Nvidia",
+        "capturado": "2026-12-04T12:44:04-05:00"
+      },
+      {
+        "titulo": "El sorpresivo crecimiento de una urbe en medio de la crisis haitiana",
+        "url": "https://es.finance.yahoo.com/noticias/inesperado-auge-ciudad-medio-caos-142404097.html",
+        "resumen": "",
+        "medio": "Bloomberg",
+        "titulo_fuente": "El inesperado auge de una ciudad en medio del caos de Haití",
+        "capturado": "2026-12-04T12:44:04-05:00"
+      },
       {
         "titulo": "Criptoactivo XRP mantiene llaves vulnerables a computadores cuánticos y preocupa a poseedores",
         "url": "https://es.finance.yahoo.com/noticias/xrp-usando-llaves-computadoras-cu%C3%A1nticas-080000999.html",
@@ -419,70 +483,6 @@
         "medio": "Reuters",
         "titulo_fuente": "La OPEP+ acuerda aplazar la evaluación de la capacidad petrolera",
         "capturado": "2026-11-29T13:32:03-05:00"
-      },
-      {
-        "titulo": "Rige la norma Euro 7: UE controla por primera vez partículas de frenos, llantas y pilas",
-        "url": "https://es.finance.yahoo.com/noticias/entra-vigor-norma-euro-7-152748554.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Entra en vigor la norma Euro 7: la UE regula por primera vez las partículas de frenos, neumáticos y baterías",
-        "capturado": "2026-11-29T13:32:03-05:00"
-      },
-      {
-        "titulo": "La IA, el gran vendedor del capitalismo",
-        "url": "https://es.finance.yahoo.com/noticias/ia-comercial-capitalismo-061000533.html",
-        "resumen": "",
-        "medio": "Estrategias de inversión",
-        "titulo_fuente": "La IA, el gran comercial del capitalismo",
-        "capturado": "2026-11-29T13:32:03-05:00"
-      },
-      {
-        "titulo": "Gonzalo Recarte (Cobas AM): En las caídas es donde realmente generamos el alfa",
-        "url": "https://es.finance.yahoo.com/noticias/gonzalo-recarte-cobas-am-ca%C3%ADdas-055000058.html",
-        "resumen": "",
-        "medio": "Estrategias de inversión",
-        "titulo_fuente": "Gonzalo Recarte (Cobas AM): \"En las caídas es donde realmente generamos el alfa\"",
-        "capturado": "2026-11-29T13:32:03-05:00"
-      },
-      {
-        "titulo": "El oro baja tras tocar 5.600 dólares y discuten si sigue siendo el gran activo refugio",
-        "url": "https://es.finance.yahoo.com/noticias/oro-pierde-brillo-rozar-5-051000292.html",
-        "resumen": "",
-        "medio": "Estrategias de inversión",
-        "titulo_fuente": "El oro pierde su brillo tras rozar los 5.600 dólares y abre el debate sobre si sigue siendo el gran activo refugio",
-        "capturado": "2026-11-29T13:32:03-05:00"
-      },
-      {
-        "titulo": "Energía, industria y competitividad",
-        "url": "https://es.finance.yahoo.com/noticias/energ%C3%ADa-industria-competitividad-050000050.html",
-        "resumen": "",
-        "medio": "Estrategias de inversión",
-        "titulo_fuente": "Energía, industria y competitividad",
-        "capturado": "2026-11-29T13:32:03-05:00"
-      },
-      {
-        "titulo": "Advierten que PS5 desbloqueadas que corren GTA 6 a 40 FPS pueden dañarse porque no están preparadas para temperaturas de 90 °C",
-        "url": "https://es-us.noticias.yahoo.com/advierten-ps5-desbloqueadas-corren-gta-224550152.html",
-        "resumen": "",
-        "medio": "Tarreo",
-        "titulo_fuente": "Advierten que PS5 desbloqueadas que corren GTA 6 a 40 FPS pueden dañarse porque no están preparadas para temperaturas de 90 °C",
-        "capturado": "2026-11-29T13:32:03-05:00"
-      },
-      {
-        "titulo": "Doce juegos de Nintendo Switch 2 tienen versión para PC sin emulador con Mario Kart World, Donkey Kong y Zelda",
-        "url": "https://es-us.noticias.yahoo.com/doce-juegos-nintendo-switch-2-170623747.html",
-        "resumen": "",
-        "medio": "Tarreo",
-        "titulo_fuente": "Doce juegos de Nintendo Switch 2 tienen port para PC sin emulador, entre ellos Mario Kart World, Donkey Kong Bananza y Zelda Ocarina of Time",
-        "capturado": "2026-11-29T04:53:50-05:00"
-      },
-      {
-        "titulo": "Descarga gratis la versión de GTA 6 para PC que supera 170 FPS con DLSS y Frame Generation en NVIDIA",
-        "url": "https://es-us.noticias.yahoo.com/descarga-gratis-port-gta-6-161943310.html",
-        "resumen": "",
-        "medio": "Tarreo",
-        "titulo_fuente": "Descarga gratis el port de GTA 6 para PC que supera los 170 FPS con DLSS y Frame Generation en tarjetas gráficas NVIDIA",
-        "capturado": "2026-11-29T04:53:50-05:00"
       }
     ]
   }
