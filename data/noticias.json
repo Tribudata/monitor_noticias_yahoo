@@ -1,9 +1,17 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-05T12:46:34-05:00",
-  "nuevos_en_esta_corrida": 8,
+  "actualizado": "2026-12-05T18:52:07-05:00",
+  "nuevos_en_esta_corrida": 1,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Mercedes logra pacto laboral y descarta cierre de sus fábricas en Alemania",
+        "url": "https://es.finance.yahoo.com/noticias/mercedes-alcanza-acuerdo-laboral-descarta-190237881.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Mercedes alcanza acuerdo laboral, con lo que se descarta el cierre de sus plantas en Alemania",
+        "capturado": "2026-12-05T18:52:07-05:00"
+      },
       {
         "titulo": "Estados Unidos niega solicitud de sacar 2,2 millones de Tesla por quejas de aceleración",
         "url": "https://es.finance.yahoo.com/noticias/eeuu-rechaza-pedido-retirar-mercado-160304499.html",
@@ -474,14 +482,6 @@
         "resumen": "",
         "medio": "Benzinga Espana",
         "titulo_fuente": "Las acciones de Rubrik caen tras unas cuentas que superan al consenso",
-        "capturado": "2026-11-30T18:32:09-05:00"
-      },
-      {
-        "titulo": "Bolsas de EE UU suben impulsadas por tecnología y servicios de comunicación",
-        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-avanzan-222126753.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses avanzan en medio de ganancias en los sectores de servicios de comunicación y tecnología.",
         "capturado": "2026-11-30T18:32:09-05:00"
       }
     ]
