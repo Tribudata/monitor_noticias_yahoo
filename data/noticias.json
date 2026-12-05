@@ -1,9 +1,25 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-04T19:40:50-05:00",
-  "nuevos_en_esta_corrida": 8,
+  "actualizado": "2026-12-05T03:48:45-05:00",
+  "nuevos_en_esta_corrida": 2,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Países Bajos, Austria y Dinamarca lideran el alquiler de vivienda social en Europa",
+        "url": "https://es.finance.yahoo.com/noticias/pa%C3%ADses-bajos-austria-dinamarca-encabezan-055743624.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Los Países Bajos, Austria y Dinamarca encabezan la vivienda social en alquiler en Europa",
+        "capturado": "2026-12-05T03:48:45-05:00"
+      },
+      {
+        "titulo": "El analista alcista de Bitcoin Willy Woo vende el 80% de sus tenencias tras fijar el suelo",
+        "url": "https://es.finance.yahoo.com/noticias/alcista-bitcoin-willy-woo-vende-071108997.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "El alcista de Bitcoin Willy Woo vende el 80% de sus holdings meses después de declarar el suelo",
+        "capturado": "2026-12-05T03:48:45-05:00"
+      },
       {
         "titulo": "Bolsas de EE UU repuntan levemente luego de la declaración de Huang con cifras macro mixtas",
         "url": "https://es.finance.yahoo.com/noticias/%C3%ADndices-burs%C3%A1tiles-estadounidenses-suben-ligeramente-212302148.html",
@@ -466,22 +482,6 @@
         "resumen": "",
         "medio": "MT Newswires",
         "titulo_fuente": "RBC prevé que las empresas de servicios públicos españolas se beneficien de la victoria electoral del Partido Popular y Vox.",
-        "capturado": "2026-11-30T05:18:05-05:00"
-      },
-      {
-        "titulo": "IDC adquirirá la mayoría accionaria de la filial sudafricana de ArcelorMittal",
-        "url": "https://es.finance.yahoo.com/noticias/arcelormittal-vender%C3%A1-participaci%C3%B3n-mayoritaria-filial-075505011.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "ArcelorMittal venderá la participación mayoritaria de su filial sudafricana a IDC.",
-        "capturado": "2026-11-30T05:18:05-05:00"
-      },
-      {
-        "titulo": "Mercados bursátiles de Asia suben impulsados por tecnológicas tras noviembre volátil",
-        "url": "https://es.finance.yahoo.com/noticias/mercados-prolongan-ganancias-tecnol%C3%B3gicas-lideran-051505087.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Las Bolsas asiáticas repuntan impulsadas por las tecnológicas tras un noviembre de alta volatilidad",
         "capturado": "2026-11-30T05:18:05-05:00"
       }
     ]
