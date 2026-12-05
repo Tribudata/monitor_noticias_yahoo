@@ -1,9 +1,73 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-05T03:48:45-05:00",
-  "nuevos_en_esta_corrida": 2,
+  "actualizado": "2026-12-05T12:46:34-05:00",
+  "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Estados Unidos niega solicitud de sacar 2,2 millones de Tesla por quejas de aceleración",
+        "url": "https://es.finance.yahoo.com/noticias/eeuu-rechaza-pedido-retirar-mercado-160304499.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "EEUU rechaza pedido para retirar del mercado de 2,2 millones de Tesla por denuncias sobre aceleración",
+        "capturado": "2026-12-05T12:46:34-05:00"
+      },
+      {
+        "titulo": "Deuda institucional podria provocar un nuevo desplome importante en XRP",
+        "url": "https://es.finance.yahoo.com/noticias/xrp-enfrentar-ca%C3%ADda-deuda-institucional-155131315.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "XRP podría enfrentar otra gran caída por la deuda institucional",
+        "capturado": "2026-12-05T12:46:34-05:00"
+      },
+      {
+        "titulo": "Paralizacion vial en estrecho de Ormuz demorara expansion de North Field segun Qatar",
+        "url": "https://es.finance.yahoo.com/noticias/interrupci%C3%B3n-tr%C3%A1fico-estrecho-ormuz-retrasar%C3%A1-151640596.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Interrupción tráfico en estrecho Ormuz retrasará ampliación del yacimiento North Field: ministro Qatar",
+        "capturado": "2026-12-05T12:46:34-05:00"
+      },
+      {
+        "titulo": "Banco Mundial apunta a igualar financiamiento historico de 100000 millones para naciones pobres",
+        "url": "https://es.finance.yahoo.com/noticias/banco-mundial-busca-igualar-ronda-144329402.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Banco Mundial busca igualar ronda financiación récord 100.000 millones de dólares para países pobres",
+        "capturado": "2026-12-05T12:46:34-05:00"
+      },
+      {
+        "titulo": "Credito en Bitcoin de Trump Media afronta un peligro de 200 millones de dolares",
+        "url": "https://es.finance.yahoo.com/noticias/pr%C3%A9stamo-bitcoin-trump-media-enfrenta-134117358.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "El préstamo en Bitcoin de Trump Media enfrenta un riesgo de 200 millones de dólares",
+        "capturado": "2026-12-05T12:46:34-05:00"
+      },
+      {
+        "titulo": "Ministro de Energía de Catar desea eliminar 2026 debido a pérdidas millonarias",
+        "url": "https://es.finance.yahoo.com/noticias/ministro-energ%C3%ADa-catar-borrar-2026-122232426.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Ministro catarí de Energía: \"Quisiera borrar 2026\" por las pérdidas milmillonarias",
+        "capturado": "2026-12-05T12:46:34-05:00"
+      },
+      {
+        "titulo": "Billetera de Satoshi traslada 50 BTC de 2009: se duda de su identidad",
+        "url": "https://es.finance.yahoo.com/noticias/wallet-satoshi-mueve-50-btc-114438003.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Wallet de Satoshi mueve 50 BTC de 2009: ¿es realmente él?",
+        "capturado": "2026-12-05T12:46:34-05:00"
+      },
+      {
+        "titulo": "Acción de Nvidia cae tras su primer reporte negativo en dos décadas",
+        "url": "https://es.finance.yahoo.com/noticias/nvidia-enron-acci%C3%B3n-desploma-informe-113236646.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "¿Es Nvidia el próximo Enron? La acción se desploma tras su primer informe fallido en 20 años",
+        "capturado": "2026-12-05T12:46:34-05:00"
+      },
       {
         "titulo": "Países Bajos, Austria y Dinamarca lideran el alquiler de vivienda social en Europa",
         "url": "https://es.finance.yahoo.com/noticias/pa%C3%ADses-bajos-austria-dinamarca-encabezan-055743624.html",
@@ -419,70 +483,6 @@
         "medio": "MT Newswires",
         "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses avanzan en medio de ganancias en los sectores de servicios de comunicación y tecnología.",
         "capturado": "2026-11-30T18:32:09-05:00"
-      },
-      {
-        "titulo": "Morgan Stanley prefiere a Broadcom sobre Nvidia por encima de la memoria",
-        "url": "https://es.finance.yahoo.com/noticias/computaci%C3%B3n-memoria-broadcom-desplaza-nvidia-210441960.html",
-        "resumen": "",
-        "medio": "Benzinga Espana",
-        "titulo_fuente": "Computación antes que memoria: Broadcom desplaza a Nvidia como favorita de Morgan Stanley",
-        "capturado": "2026-11-30T18:32:09-05:00"
-      },
-      {
-        "titulo": "Precio del trigo desciende por posible reactivación naviera en mar Negro",
-        "url": "https://es.finance.yahoo.com/noticias/trigo-baja-esperanza-reanude-transporte-195444919.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "El trigo baja ante la esperanza de que se reanude el transporte en el mar Negro",
-        "capturado": "2026-11-30T18:32:09-05:00"
-      },
-      {
-        "titulo": "Rusia extiende por tres años envío de gas a Turquía mientras UE recorta compras",
-        "url": "https://es.finance.yahoo.com/noticias/rusia-ampl%C3%ADa-3-a%C3%B1os-suministro-142008747.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Rusia amplía otros 3 años el suministro de gas a Turquía mientras la UE reduce sus importaciones",
-        "capturado": "2026-11-30T18:32:09-05:00"
-      },
-      {
-        "titulo": "El bitcoin registra su peor mes en cuatro años y agentes prevén más caídas",
-        "url": "https://es.finance.yahoo.com/noticias/bitcoin-sufre-peor-mes-cuatro-183711643.html",
-        "resumen": "",
-        "medio": "Bloomberg",
-        "titulo_fuente": "El bitcoin sufre su peor mes en cuatro años y operadores temen nuevas pérdidas",
-        "capturado": "2026-11-30T18:32:09-05:00"
-      },
-      {
-        "titulo": "Títulos de Amazon trepan por el Cyber Monday y sus apuestas frente a Nvidia",
-        "url": "https://es.finance.yahoo.com/noticias/acciones-amazon-suben-impulso-cyber-183011766.html",
-        "resumen": "",
-        "medio": "Benzinga Espana",
-        "titulo_fuente": "Las acciones de Amazon suben con el impulso del Cyber Monday y sus planes para competir con Nvidia",
-        "capturado": "2026-11-30T18:32:09-05:00"
-      },
-      {
-        "titulo": "Acciones de EE UU y fondos cotizados avanzan pasada la medianoche",
-        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-acciones-estadounidenses-182717349.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Los fondos cotizados en bolsa y las acciones estadounidenses suben después del mediodía.",
-        "capturado": "2026-11-30T18:32:09-05:00"
-      },
-      {
-        "titulo": "Reacción de los mercados a la victoria de PP y Vox: Ibex 35 inicia al alza y se estabiliza a mediodía",
-        "url": "https://es.finance.yahoo.com/noticias/ibex-35-sube-mayor%C3%ADa-pp-095327100.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Así reaccionan los mercados al triunfo de PP y Vox: el Ibex 35 abre al alza y queda plano a media mañana",
-        "capturado": "2026-11-30T05:18:05-05:00"
-      },
-      {
-        "titulo": "RBC estima ventajas para las utilities españolas tras el triunfo electoral de PP y Vox",
-        "url": "https://es.finance.yahoo.com/noticias/rbc-prev%C3%A9-empresas-servicios-p%C3%BAblicos-091105909.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "RBC prevé que las empresas de servicios públicos españolas se beneficien de la victoria electoral del Partido Popular y Vox.",
-        "capturado": "2026-11-30T05:18:05-05:00"
       }
     ]
   }
