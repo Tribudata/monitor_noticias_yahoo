@@ -1,9 +1,73 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-04T12:44:04-05:00",
+  "actualizado": "2026-12-04T19:40:50-05:00",
   "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Bolsas de EE UU repuntan levemente luego de la declaración de Huang con cifras macro mixtas",
+        "url": "https://es.finance.yahoo.com/noticias/%C3%ADndices-burs%C3%A1tiles-estadounidenses-suben-ligeramente-212302148.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Los índices bursátiles estadounidenses suben ligeramente tras el testimonio de Huang y los datos macroeconómicos de esta semana son mixtos.",
+        "capturado": "2026-12-04T19:40:50-05:00"
+      },
+      {
+        "titulo": "Última hora: Bolsas de EE UU bajan al derrumbarse grandes tecnológicas por rumores de OpenAI",
+        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-caen-212124280.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses caen a medida que las grandes tecnológicas se desploman tras las especulaciones sobre la desaceleración de los ingresos de OpenAI.",
+        "capturado": "2026-12-04T19:40:50-05:00"
+      },
+      {
+        "titulo": "Fuentes indican que Exxon revisó obra petrolera venezolana donde China participa",
+        "url": "https://es.finance.yahoo.com/noticias/exxon-inspeccion%C3%B3-proyecto-petrolero-venezuela-210029332.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Exxon inspeccionó proyecto petrolero en Venezuela en que China tiene participación: fuentes",
+        "capturado": "2026-12-04T19:40:50-05:00"
+      },
+      {
+        "titulo": "Argus informa que Brasil adquiere primer lote de etanol ante reducidas reservas",
+        "url": "https://es.finance.yahoo.com/noticias/brasil-recibe-cargamento-etanol-contexto-204336643.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Brasil recibe primer cargamento de etanol en contexto de bajos niveles de existencias, según Argus",
+        "capturado": "2026-12-04T19:40:50-05:00"
+      },
+      {
+        "titulo": "Informe expone hallazgo oculto de cifrado y Martin Shkreli asevera que P es igual a BQP",
+        "url": "https://es.finance.yahoo.com/noticias/informe-revela-descubrimiento-secreto-cifrado-202739310.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Nuevo informe revela descubrimiento secreto de cifrado mientras Martin Shkreli hace explosiva afirmación de que P=BQP",
+        "capturado": "2026-12-04T19:40:50-05:00"
+      },
+      {
+        "titulo": "El director ejecutivo de Cloudflare causó a propósito una baja del bitcóin para subir sus acciones",
+        "url": "https://es.finance.yahoo.com/noticias/ceo-cloudflare-provoc%C3%B3-intencionalmente-ca%C3%ADda-194406886.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "¿El CEO de Cloudflare provocó intencionalmente una caída en el precio de Bitcoin para impulsar el valor de sus propias acciones?",
+        "capturado": "2026-12-04T19:40:50-05:00"
+      },
+      {
+        "titulo": "Designan a Christine Lagarde como la flamante presidenta del Foro Económico Mundial",
+        "url": "https://es.finance.yahoo.com/noticias/christine-lagarde-directora-foro-econ%C3%B3mico-184657190.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Christine Lagarde, nueva presidenta del Foro Económico Mundial",
+        "capturado": "2026-12-04T19:40:50-05:00"
+      },
+      {
+        "titulo": "Bolsas de EE UU retroceden por rumores sobre caída de ventas de OpenAI que golpea a tecnológicas",
+        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-caen-185754688.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses caen ante la especulación sobre el desplome de las ventas de OpenAI, que afecta a las grandes tecnológicas.",
+        "capturado": "2026-12-04T19:40:50-05:00"
+      },
       {
         "titulo": "Asesor energético opositor afirma que se anularán los contratos petroleros ilegales en Venezuela",
         "url": "https://es.finance.yahoo.com/noticias/contratos-petroleros-venezuela-est%C3%A9n-ley-165908666.html",
@@ -419,70 +483,6 @@
         "medio": "Euronews",
         "titulo_fuente": "Las Bolsas asiáticas repuntan impulsadas por las tecnológicas tras un noviembre de alta volatilidad",
         "capturado": "2026-11-30T05:18:05-05:00"
-      },
-      {
-        "titulo": "De qué manera tres universitarios crearon un coloso tecnológico europeo",
-        "url": "https://es.finance.yahoo.com/noticias/idea-universitaria-decacorn-cofundador-celonis-054700713.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Cómo 3 estudiantes construyeron uno de los gigantes tecnológicos de Europa",
-        "capturado": "2026-11-30T05:18:05-05:00"
-      },
-      {
-        "titulo": "El sector manufacturero chino suma dos meses a la baja a pesar del estímulo tecnológico",
-        "url": "https://es.finance.yahoo.com/noticias/actividad-fabril-china-vuelve-contraerse-054839568.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "La actividad manufacturera de China encadena 2 meses de contracción pese al impulso tecnológico",
-        "capturado": "2026-11-30T05:18:05-05:00"
-      },
-      {
-        "titulo": "Transforman tarjeta de minería de 120 dólares en PS5 capaz de ejecutar GTA 6 a 35 FPS",
-        "url": "https://es-us.noticias.yahoo.com/convierten-placa-miner%C3%ADa-120-d%C3%B3lares-203630563.html",
-        "resumen": "",
-        "medio": "Tarreo",
-        "titulo_fuente": "Convierten una placa de minería de $120 dólares en una PS5 que logra correr GTA 6 a 35 FPS, más que la consola original",
-        "capturado": "2026-11-30T05:18:05-05:00"
-      },
-      {
-        "titulo": "Grecia alcanza cerca de 22.000 millones de euros en turismo gracias a más visitantes y mayor consumo",
-        "url": "https://es.finance.yahoo.com/noticias/turistas-gasto-grecia-roza-22-225055873.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Más turistas y más gasto: Grecia roza los 22.000 millones de euros en ingresos turísticos",
-        "capturado": "2026-11-29T20:07:21-05:00"
-      },
-      {
-        "titulo": "Motivos por los cuales Anthropic y OpenAI optarían por retener sus modelos de IA avanzados",
-        "url": "https://es.finance.yahoo.com/noticias/openai-anthropic-guardarse-modelos-ia-170009612.html",
-        "resumen": "",
-        "medio": "Benzinga Espana",
-        "titulo_fuente": "Por qué OpenAI y Anthropic podrían guardarse sus modelos de IA más potentes",
-        "capturado": "2026-11-29T20:07:21-05:00"
-      },
-      {
-        "titulo": "Jay Woods pronostica la salida de Nike del índice Dow Jones para el año 2027",
-        "url": "https://es.finance.yahoo.com/noticias/jay-woods-prev%C3%A9-nike-salga-150008979.html",
-        "resumen": "",
-        "medio": "Benzinga Espana",
-        "titulo_fuente": "Jay Woods prevé que Nike salga del Dow Jones en 2027",
-        "capturado": "2026-11-29T20:07:21-05:00"
-      },
-      {
-        "titulo": "Sin la participación de Musk, cinco directivos discuten la integración de 3,5 billones entre Tesla y SpaceX",
-        "url": "https://es.finance.yahoo.com/noticias/consejeros-negocian-musk-fusi%C3%B3n-3-130007338.html",
-        "resumen": "",
-        "medio": "Benzinga Espana",
-        "titulo_fuente": "Cinco consejeros negocian sin Musk la fusión de 3,5 billones entre SpaceX y Tesla",
-        "capturado": "2026-11-29T20:07:21-05:00"
-      },
-      {
-        "titulo": "OPEP+ pospone revisión del potencial petrolero",
-        "url": "https://es.finance.yahoo.com/noticias/opep-acuerda-aplazar-evaluaci%C3%B3n-capacidad-165627791.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "La OPEP+ acuerda aplazar la evaluación de la capacidad petrolera",
-        "capturado": "2026-11-29T13:32:03-05:00"
       }
     ]
   }
