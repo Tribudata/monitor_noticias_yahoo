@@ -1,9 +1,65 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-06T01:03:00-05:00",
-  "nuevos_en_esta_corrida": 4,
+  "actualizado": "2026-12-06T10:52:38-05:00",
+  "nuevos_en_esta_corrida": 7,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Kyodo: Banco nipón avisó al Ejecutivo que este mes elevará los tipos al 1,5%",
+        "url": "https://es.finance.yahoo.com/noticias/banco-jap%C3%B3n-gobierno-prev%C3%A9-subir-123749124.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Banco de Japón dijo al Gobierno que prevé subir tasas de interés al 1,5% este mes: Kyodo",
+        "capturado": "2026-12-06T10:52:38-05:00"
+      },
+      {
+        "titulo": "Elon Musk concuerda en que el bitcóin es muy seguro ante riesgos cuánticos y de IA",
+        "url": "https://es.finance.yahoo.com/noticias/elon-musk-acuerdo-bitcoin-extremadamente-115514504.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Elon Musk está de acuerdo en que Bitcoin es “extremadamente seguro” frente al riesgo de cifrado cuántico e IA",
+        "capturado": "2026-12-06T10:52:38-05:00"
+      },
+      {
+        "titulo": "Fallas ocultas de cifrado admitidas por OpenAI y Anthropic ponen en duda al bitcóin",
+        "url": "https://es.finance.yahoo.com/noticias/openai-anthropic-confirman-fallos-secretos-105244524.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "OpenAI y Anthropic confirman fallos secretos de cifrado. ¿Está en riesgo Bitcoin?",
+        "capturado": "2026-12-06T10:52:38-05:00"
+      },
+      {
+        "titulo": "Jóvenes de Corea del Sur usan el dopamine shopping para adquirir bienes sin pagar",
+        "url": "https://es.finance.yahoo.com/noticias/j%C3%B3venes-surcoreanos-recurren-dopamine-shopping-065446149.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Los jóvenes surcoreanos recurren al \"dopamine shopping\" para comprar sin pagar",
+        "capturado": "2026-12-06T10:52:38-05:00"
+      },
+      {
+        "titulo": "Robert Kiyosaki señala una cotización para comprar bitcóin que el mercado no avala",
+        "url": "https://es.finance.yahoo.com/noticias/robert-kiyosaki-menciona-precio-compra-060129738.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Robert Kiyosaki menciona un precio de compra de Bitcoin que los datos de mercado no respaldan",
+        "capturado": "2026-12-06T10:52:38-05:00"
+      },
+      {
+        "titulo": "Loreto Inversiones culmina en 2026 su ejercicio récord y apunta al inversor institucional en 2027",
+        "url": "https://es.finance.yahoo.com/noticias/loreto-inversiones-cierra-2026-a%C3%B1o-053000818.html",
+        "resumen": "",
+        "medio": "Estrategias de inversión",
+        "titulo_fuente": "\"Loreto Inversiones cierra en 2026 el mejor año de su historia y pone el foco en el inversor institucional para 2027\"",
+        "capturado": "2026-12-06T10:52:38-05:00"
+      },
+      {
+        "titulo": "Jugando con fuego",
+        "url": "https://es.finance.yahoo.com/noticias/jugando-fuego-050000348.html",
+        "resumen": "",
+        "medio": "Estrategias de inversión",
+        "titulo_fuente": "Jugando con fuego",
+        "capturado": "2026-12-06T10:52:38-05:00"
+      },
       {
         "titulo": "Robert Kiyosaki liquida sus criptoactivos y termina su larga postura alcista sobre el Bitcoin",
         "url": "https://es.finance.yahoo.com/noticias/robert-kiyosaki-vende-criptomonedas-pone-045519086.html",
@@ -427,62 +483,6 @@
         "medio": "Reuters",
         "titulo_fuente": "Líderes políticos y empresariales rinden tributo al inversor Warren Buffett tras su fallecimiento",
         "capturado": "2026-12-02T07:53:29-05:00"
-      },
-      {
-        "titulo": "Bitcoin baja de 60000 dólares y Robert Kiyosaki trae de vuelta el aviso de Lehman en 2008",
-        "url": "https://es.finance.yahoo.com/noticias/bitcoin-cae-debajo-60-000-112904650.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Bitcoin cae por debajo de 60,000 dólares mientras Robert Kiyosaki revive la advertencia de Lehman de 2008",
-        "capturado": "2026-12-02T07:53:29-05:00"
-      },
-      {
-        "titulo": "Charla de Huang en Capitol Hill baja la tecnología en la apertura; Asia mixta y Europa al alza",
-        "url": "https://es.finance.yahoo.com/noticias/presentaci%C3%B3n-huang-capitol-hill-provoca-111937549.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "La presentación de Huang en Capitol Hill provoca una caída en el sector tecnológico antes de la apertura del mercado; Asia presenta resultados mixtos, Europa registra ganancias.",
-        "capturado": "2026-12-02T07:53:29-05:00"
-      },
-      {
-        "titulo": "ETF y futuros accionarios avanzaron el martes al abrir, impulsados por el retorno a títulos de IA y chips",
-        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-futuros-renta-141453988.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Los fondos cotizados en bolsa y los futuros de renta variable subieron el martes antes de la apertura del mercado, a medida que los inversores regresan a las acciones de semiconductores e inteligencia artificial.",
-        "capturado": "2026-12-01T09:35:23-05:00"
-      },
-      {
-        "titulo": "La criptomoneda de la firma de Trump se derrumba casi un 70 por ciento en menos de siete días",
-        "url": "https://es.finance.yahoo.com/noticias/token-wlfi-trump-desploma-70-123143457.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "El token de la empresa cripto de Trump pierde cerca del 70% de su valor en menos de una semana",
-        "capturado": "2026-12-01T09:35:23-05:00"
-      },
-      {
-        "titulo": "Christine Lagarde, cabeza del BCE, asumirá la presidencia venidera del Foro Económico Mundial",
-        "url": "https://es.finance.yahoo.com/noticias/presidenta-bce-christine-lagarde-pr%C3%B3xima-132542328.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "La líder del BCE, Christine Lagarde, será la próxima presidenta del Foro Económico Mundial",
-        "capturado": "2026-12-01T09:35:23-05:00"
-      },
-      {
-        "titulo": "Los futuros bursátiles de EE UU ascienden levemente previo a la apertura con la recuperación de papeles de IA",
-        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-futuros-acciones-estadounidenses-suben-135111740.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Actualización: Los futuros de las acciones estadounidenses suben ligeramente antes de la apertura del mercado mientras las acciones de IA continúan su recuperación.",
-        "capturado": "2026-12-01T09:35:23-05:00"
-      },
-      {
-        "titulo": "Blindaje contra ilícitos financieros en EE UU es fuerte, mas persisten vacíos: FATF",
-        "url": "https://es.finance.yahoo.com/noticias/defensa-delitos-financieros-eeuu-s%C3%B3lida-134129298.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Defensa contra delitos financieros en EEUU es sólida, pero hay lagunas aún: GAFI",
-        "capturado": "2026-12-01T09:35:23-05:00"
       }
     ]
   }
