@@ -1,9 +1,41 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-05T18:52:07-05:00",
-  "nuevos_en_esta_corrida": 1,
+  "actualizado": "2026-12-06T01:03:00-05:00",
+  "nuevos_en_esta_corrida": 4,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Robert Kiyosaki liquida sus criptoactivos y termina su larga postura alcista sobre el Bitcoin",
+        "url": "https://es.finance.yahoo.com/noticias/robert-kiyosaki-vende-criptomonedas-pone-045519086.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Robert Kiyosaki vende todas sus criptomonedas y pone fin a años de optimismo sobre Bitcoin",
+        "capturado": "2026-12-06T01:03:00-05:00"
+      },
+      {
+        "titulo": "El patrón cuatrienal del Bitcoin sigue vigente y surge la duda sobre su próxima caída",
+        "url": "https://es.finance.yahoo.com/noticias/ciclo-4-a%C3%B1os-bitcoin-intacto-012157681.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "El ciclo de 4 años de Bitcoin parece intacto: ¿cuán bajo podría llegar BTC próximamente?",
+        "capturado": "2026-12-06T01:03:00-05:00"
+      },
+      {
+        "titulo": "Disponible sin costo para computador la versión de Super Mario RPG nativa hasta 8K y 240 FPS",
+        "url": "https://es-us.noticias.yahoo.com/descarga-gratis-port-pc-super-172603615.html",
+        "resumen": "",
+        "medio": "Tarreo",
+        "titulo_fuente": "Descarga gratis el port para PC de Super Mario RPG que corre sin emulador hasta 8K y 240 FPS",
+        "capturado": "2026-12-06T01:03:00-05:00"
+      },
+      {
+        "titulo": "Zelda Ocarina of Time recupera el primer puesto histórico superando a GTA 6 que duró 17 días",
+        "url": "https://es-us.noticias.yahoo.com/zelda-ocarina-of-time-vuelve-170836553.html",
+        "resumen": "",
+        "medio": "Tarreo",
+        "titulo_fuente": "Zelda Ocarina of Time vuelve a ser el mejor juego de la historia por sobre GTA 6, que solo duró 17 días en el primer lugar",
+        "capturado": "2026-12-06T01:03:00-05:00"
+      },
       {
         "titulo": "Mercedes logra pacto laboral y descarta cierre de sus fábricas en Alemania",
         "url": "https://es.finance.yahoo.com/noticias/mercedes-alcanza-acuerdo-laboral-descarta-190237881.html",
@@ -451,38 +483,6 @@
         "medio": "Reuters",
         "titulo_fuente": "Defensa contra delitos financieros en EEUU es sólida, pero hay lagunas aún: GAFI",
         "capturado": "2026-12-01T09:35:23-05:00"
-      },
-      {
-        "titulo": "Irán afirma que tres buques petroleros colisionaron con minas marinas cerca del estrecho de Ormuz",
-        "url": "https://es.finance.yahoo.com/noticias/ir%C3%A1n-petroleros-chocado-minas-navales-133425406.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Irán dice que tres petroleros han chocado contra minas navales cerca del estrecho de Ormuz",
-        "capturado": "2026-12-01T09:35:23-05:00"
-      },
-      {
-        "titulo": "El título de MicroStrategy sube un 10% pese a salir de MSCI, según observaron los inversionistas",
-        "url": "https://es.finance.yahoo.com/noticias/acci%C3%B3n-microstrategy-ignora-salida-msci-132944541.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "La acción de MicroStrategy ignora la salida de MSCI con una subida del 10%. Esto es lo que vio el mercado",
-        "capturado": "2026-12-01T09:35:23-05:00"
-      },
-      {
-        "titulo": "Seis ramas cripto con potencial alcista en 2027 para DWF Labs y el segmento que ve sobrestimado",
-        "url": "https://es.finance.yahoo.com/noticias/6-sectores-cripto-dwf-labs-131130831.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "6 sectores cripto que DWF Labs espera que crezcan en 2027 y el sector popular que considera sobrevalorado",
-        "capturado": "2026-12-01T09:35:23-05:00"
-      },
-      {
-        "titulo": "Títulos de Rubrik retroceden pese a superar expectativas financieras",
-        "url": "https://es.finance.yahoo.com/noticias/acciones-rubrik-caen-cuentas-superan-225643455.html",
-        "resumen": "",
-        "medio": "Benzinga Espana",
-        "titulo_fuente": "Las acciones de Rubrik caen tras unas cuentas que superan al consenso",
-        "capturado": "2026-11-30T18:32:09-05:00"
       }
     ]
   }
