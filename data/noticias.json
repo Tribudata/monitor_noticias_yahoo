@@ -1,9 +1,73 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-06T23:01:27-05:00",
+  "actualizado": "2026-12-07T10:58:17-05:00",
   "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "El incremento ya se prevé, mas no la certeza: por qué el silencio de Warsh inquieta de cara al cierre anual",
+        "url": "https://es.finance.yahoo.com/noticias/subida-descontada-claridad-silencio-warsh-152129034.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "La subida ya está descontada, pero no la claridad: por qué el silencio de Warsh es el verdadero riesgo para fin de año",
+        "capturado": "2026-12-07T10:58:17-05:00"
+      },
+      {
+        "titulo": "Criptomonedas y entidades financieras afrontan peligro de ruptura criptográfica debido a la inteligencia artificial",
+        "url": "https://es.finance.yahoo.com/noticias/bitcoin-banca-enfrentan-riesgo-fallo-150817097.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Bitcoin y la banca se enfrentan al riesgo de fallo del cifrado por la IA",
+        "capturado": "2026-12-07T10:58:17-05:00"
+      },
+      {
+        "titulo": "Eli Lilly dista de tocar su tope en el negocio de la obesidad, asegura su máximo dirigente",
+        "url": "https://es.finance.yahoo.com/noticias/eli-lilly-lejos-alcanzar-m%C3%A1ximo-150805128.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Eli Lilly aún está lejos de alcanzar máximo potencial en mercado de la obesidad, dice director ejecutivo",
+        "capturado": "2026-12-07T10:58:17-05:00"
+      },
+      {
+        "titulo": "Mercado bursátil argentino al alza, único negociado activo en jornada festiva potestativa",
+        "url": "https://es.finance.yahoo.com/noticias/bolsa-argentina-sube-%C3%BAnico-mercado-150500605.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Bolsa argentina sube, único mercado abierto en feriado optativo",
+        "capturado": "2026-12-07T10:58:17-05:00"
+      },
+      {
+        "titulo": "Fondos cotizados y futuros bursátiles descienden previo a la apertura del lunes por demora en papeles de Nvidia que eleva temor sobre IA",
+        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-futuros-renta-141801245.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Los fondos cotizados en bolsa y los futuros de renta variable bajan antes de la apertura del lunes, ya que el retraso en la presentación de documentos de Nvidia aumenta la preocupación por la IA.",
+        "capturado": "2026-12-07T10:58:17-05:00"
+      },
+      {
+        "titulo": "Apertura bajista en futuros de acciones de EE UU a la espera del anuncio de tasas de la Reserva Federal",
+        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-futuros-acciones-estadounidenses-registran-135415124.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Actualización: Los futuros de las acciones estadounidenses registran mayoritariamente pérdidas antes de la apertura del mercado, mientras los operadores anticipan la decisión de la Reserva Federal sobre las tasas de interés esta semana.",
+        "capturado": "2026-12-07T10:58:17-05:00"
+      },
+      {
+        "titulo": "MicroStrategy adquiere Bitcoin al costo mínimo visto en 2024",
+        "url": "https://es.finance.yahoo.com/noticias/microstrategy-compra-bitcoin-precio-2024-130553421.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "MicroStrategy compra Bitcoin a su precio más bajo desde 2024",
+        "capturado": "2026-12-07T10:58:17-05:00"
+      },
+      {
+        "titulo": "Contracciones predominan en futuros bursátiles estadounidenses previo al fallo de tipos de la Fed",
+        "url": "https://es.finance.yahoo.com/noticias/futuros-acciones-estadounidenses-registran-mayor%C3%ADa-130429910.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Los futuros de las acciones estadounidenses registran en su mayoría pérdidas antes de la apertura del mercado, mientras los operadores anticipan la decisión de la Reserva Federal sobre las tasas de interés esta semana.",
+        "capturado": "2026-12-07T10:58:17-05:00"
+      },
       {
         "titulo": "Harvard lanzó la bomba de la inteligencia artificial en noviembre y Bitcoin acaba de pagar el costo",
         "url": "https://es.finance.yahoo.com/noticias/harvard-lanz%C3%B3-bomba-ia-noviembre-032904092.html",
@@ -419,70 +483,6 @@
         "medio": "Reuters",
         "titulo_fuente": "Trump afirma que dijo a los republicanos que hagan lo que quieran con respecto a CEO de Nvidia",
         "capturado": "2026-12-04T12:44:04-05:00"
-      },
-      {
-        "titulo": "El sorpresivo crecimiento de una urbe en medio de la crisis haitiana",
-        "url": "https://es.finance.yahoo.com/noticias/inesperado-auge-ciudad-medio-caos-142404097.html",
-        "resumen": "",
-        "medio": "Bloomberg",
-        "titulo_fuente": "El inesperado auge de una ciudad en medio del caos de Haití",
-        "capturado": "2026-12-04T12:44:04-05:00"
-      },
-      {
-        "titulo": "Criptoactivo XRP mantiene llaves vulnerables a computadores cuánticos y preocupa a poseedores",
-        "url": "https://es.finance.yahoo.com/noticias/xrp-usando-llaves-computadoras-cu%C3%A1nticas-080000999.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "XRP sigue usando llaves que las computadoras cuánticas podrían romper: ¿deberían preocuparse los holders?",
-        "capturado": "2026-12-04T03:52:05-05:00"
-      },
-      {
-        "titulo": "Firmas del Reino Unido intentan anticiparse a ley de despido mediante contratos restrictivos",
-        "url": "https://es.finance.yahoo.com/noticias/empresas-brit%C3%A1nicas-buscan-adelantarse-reforma-074609792.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Las empresas británicas buscan adelantarse a la reforma del despido con contratos limitadores",
-        "capturado": "2026-12-04T03:52:05-05:00"
-      },
-      {
-        "titulo": "Nvidia enfrenta nueva prueba luego de rigurosa interpelación senatorial al directivo Huang",
-        "url": "https://es.finance.yahoo.com/noticias/nvidia-afronta-examen-duro-interrogatorio-074246175.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Nvidia afronta otro examen tras el duro interrogatorio del Senado a Huang",
-        "capturado": "2026-12-04T03:52:05-05:00"
-      },
-      {
-        "titulo": "Aumentan tarifas energéticas en Europa y familias reducen gastos en alimentación y salud",
-        "url": "https://es.finance.yahoo.com/noticias/suben-precios-energ%C3%ADa-europa-hogares-060112723.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Suben los precios de la energía en Europa y los hogares recortan en comida, sanidad y calefacción",
-        "capturado": "2026-12-04T03:52:05-05:00"
-      },
-      {
-        "titulo": "Canasta navideña lusa incrementa cerca del 11% anual impulsada por alza del bacalao",
-        "url": "https://es.finance.yahoo.com/noticias/cesta-navidad-portugal-sube-11-071447728.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "La cesta de Navidad en Portugal sube casi un 11% en un año con el bacalao disparado",
-        "capturado": "2026-12-04T03:52:05-05:00"
-      },
-      {
-        "titulo": "Es posible que Metaplanet venda 6.600 Bitcoin: analistas debaten si es estrategia o miedo",
-        "url": "https://es.finance.yahoo.com/noticias/metaplanet-vender-6-600-bitcoin-064246075.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Metaplanet podría vender 6,600 Bitcoin: ¿Sigue el plan estratégico o está entrando en pánico?",
-        "capturado": "2026-12-04T03:52:05-05:00"
-      },
-      {
-        "titulo": "Anthropic ingresa al Nasdaq-100 pero sus acciones caen en operaciones nocturnas",
-        "url": "https://es.finance.yahoo.com/noticias/anthropic-gana-nasdaq-100-acciones-060402090.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Anthropic gana lugar en el Nasdaq-100: ¿Por qué las acciones de ANT están bajistas en los mercados nocturnos?",
-        "capturado": "2026-12-04T03:52:05-05:00"
       }
     ]
   }
