@@ -1,9 +1,73 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-06T17:38:49-05:00",
-  "nuevos_en_esta_corrida": 7,
+  "actualizado": "2026-12-06T23:01:27-05:00",
+  "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Harvard lanzó la bomba de la inteligencia artificial en noviembre y Bitcoin acaba de pagar el costo",
+        "url": "https://es.finance.yahoo.com/noticias/harvard-lanz%C3%B3-bomba-ia-noviembre-032904092.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Harvard lanzó la bomba de la IA en noviembre y Bitcoin acaba de pagar el precio",
+        "capturado": "2026-12-06T23:01:27-05:00"
+      },
+      {
+        "titulo": "Tres eventos económicos estadounidenses que podrían acelerar o frenar la recuperación de Bitcoin esta semana",
+        "url": "https://es.finance.yahoo.com/noticias/3-eventos-econ%C3%B3micos-estados-unidos-032711971.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "3 eventos económicos de Estados Unidos que podrían impulsar o frenar el rebote de Bitcoin esta semana",
+        "capturado": "2026-12-06T23:01:27-05:00"
+      },
+      {
+        "titulo": "Incluso Peter Schiff afirma que el descenso de Bitcoin no constituye una crisis",
+        "url": "https://es.finance.yahoo.com/noticias/peter-schiff-ca%C3%ADda-bitcoin-crisis-031500211.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Incluso Peter Schiff dice que la caída de Bitcoin no es una crisis",
+        "capturado": "2026-12-06T23:01:27-05:00"
+      },
+      {
+        "titulo": "Bitcoin baja del piso indicado por Cathie Wood: ¿cabe esperar un mínimo de 20000 dólares?",
+        "url": "https://es.finance.yahoo.com/noticias/bitcoin-cae-debajo-m%C3%ADnimo-se%C3%B1alado-013000352.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Bitcoin cae por debajo del mínimo señalado por Cathie Wood: ¿es posible un próximo mínimo de 20,000 dólares?",
+        "capturado": "2026-12-06T23:01:27-05:00"
+      },
+      {
+        "titulo": "La NSA analiza restricciones a la criptografía con IA frente a crecientes temores financieros mundiales",
+        "url": "https://es.finance.yahoo.com/noticias/nsa-eval%C3%BAa-l%C3%ADmites-criptograf%C3%ADa-ia-005637601.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "La NSA evalúa límites a la criptografía con IA ante crecientes temores para la economía digital global",
+        "capturado": "2026-12-06T23:01:27-05:00"
+      },
+      {
+        "titulo": "El trading 23/5 arriba a Nasdaq y NYSE Arca, mas continúan las dudas acerca de la liquidez nocturna",
+        "url": "https://es.finance.yahoo.com/noticias/trading-23-5-llega-nasdaq-233700528.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "El trading 23/5 llega a Nasdaq y NYSE Arca, pero persisten los temores sobre la liquidez nocturna",
+        "capturado": "2026-12-06T23:01:27-05:00"
+      },
+      {
+        "titulo": "Cramer afirma que Jensen Huang requiere un indulto de Trump para continuar al mando de Nvidia",
+        "url": "https://es.finance.yahoo.com/noticias/cramer-jensen-huang-necesita-perd%C3%B3n-230000878.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Cramer dice que Jensen Huang necesita un perdón de Trump para seguir dirigiendo Nvidia",
+        "capturado": "2026-12-06T23:01:27-05:00"
+      },
+      {
+        "titulo": "De qué manera un fondo de efectivo galo superó al principal fondo tokenizado de BlackRock",
+        "url": "https://es.finance.yahoo.com/noticias/fondo-efectivo-franc%C3%A9s-super%C3%B3-fondo-221928827.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Cómo un fondo de efectivo francés superó al fondo tokenizado principal de BlackRock",
+        "capturado": "2026-12-06T23:01:27-05:00"
+      },
       {
         "titulo": "Agencia estadounidense de seguridad evalúa limitar labores criptográficas con inteligencia artificial",
         "url": "https://es.finance.yahoo.com/noticias/nsa-eeuu-valora-imponer-restricciones-201838293.html",
@@ -419,70 +483,6 @@
         "medio": "BeInCrypto",
         "titulo_fuente": "Anthropic gana lugar en el Nasdaq-100: ¿Por qué las acciones de ANT están bajistas en los mercados nocturnos?",
         "capturado": "2026-12-04T03:52:05-05:00"
-      },
-      {
-        "titulo": "Entrar al S&P 500 obligaría compras por 11.700 millones de dólares en títulos de Cheniere",
-        "url": "https://es.finance.yahoo.com/noticias/inclusi%C3%B3n-s-p-500-forzar-055248238.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "La inclusión en el S&P 500 podría forzar 11.7 mil millones de dólares en acciones de Cheniere",
-        "capturado": "2026-12-04T03:52:05-05:00"
-      },
-      {
-        "titulo": "Moody s advierte menor expansión de Colombia para 2027 y ve urgencia de reformas para fijar la deuda",
-        "url": "https://es.finance.yahoo.com/noticias/colombia-crecer%C3%A1-2027-requiere-reformas-151553379.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Colombia crecerá menos en 2027, requiere reformas adicionales para estabilizar deuda: Moody´s",
-        "capturado": "2026-12-03T10:38:02-05:00"
-      },
-      {
-        "titulo": "El riesgo país argentino vuelve a superar los 1000 puntos básicos y bajan los activos",
-        "url": "https://es.finance.yahoo.com/noticias/riesgo-pa%C3%ADs-argentina-retoma-nivel-145635398.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Riesgo país de Argentina retoma nivel superior a 1.000 puntos básicos, activos caen",
-        "capturado": "2026-12-03T10:38:02-05:00"
-      },
-      {
-        "titulo": "YPF de Argentina concreta crédito sindicado con 12 entidades globales por hasta 1700 millones de dólares",
-        "url": "https://es.finance.yahoo.com/noticias/argentina-ypf-firma-pr%C3%A9stamo-sindicado-144105795.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Argentina YPF firma préstamo sindicado con 12 bancos internacionales por hasta 1.700 million $",
-        "capturado": "2026-12-03T10:38:02-05:00"
-      },
-      {
-        "titulo": "Automovilistas de Rusia hacen filas debido al desabastecimiento de combustible",
-        "url": "https://es.finance.yahoo.com/noticias/conductores-rusos-cola-escasez-gasolina-143838368.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Los conductores rusos hacen cola ante la escasez de gasolina",
-        "capturado": "2026-12-03T10:38:02-05:00"
-      },
-      {
-        "titulo": "Levantar lo destruido por sismos en Venezuela demandaría unos 21900 millones de dólares según informe",
-        "url": "https://es.finance.yahoo.com/noticias/reconstrucci%C3%B3n-terremotos-venezuela-costar%C3%ADa-21-143052850.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Reconstrucción tras terremotos en Venezuela costaría unos 21.900 millones de dólares, según documento",
-        "capturado": "2026-12-03T10:38:02-05:00"
-      },
-      {
-        "titulo": "El temor sobre el bitcoin llega a marcas no vistas desde FTX y se prevé un nivel de US$40.000",
-        "url": "https://es.finance.yahoo.com/noticias/miedo-bitcoin-alcanza-niveles-vistos-141914080.html",
-        "resumen": "",
-        "medio": "Bloomberg",
-        "titulo_fuente": "El miedo al bitcoin alcanza niveles no vistos desde FTX y el mercado apunta a US$40.000",
-        "capturado": "2026-12-03T10:38:02-05:00"
-      },
-      {
-        "titulo": "Los ETF y los futuros accionarios caen en la apertura del jueves por el desplome del bitcoin",
-        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-futuros-renta-140453250.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Los fondos cotizados en bolsa y los futuros de renta variable bajan antes de la apertura del mercado el jueves en medio de una fuerte caída en el precio del Bitcoin.",
-        "capturado": "2026-12-03T10:38:02-05:00"
       }
     ]
   }
