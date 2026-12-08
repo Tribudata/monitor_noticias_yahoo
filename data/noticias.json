@@ -1,9 +1,73 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-07T10:58:17-05:00",
+  "actualizado": "2026-12-07T23:55:21-05:00",
   "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Razones del fracaso en la integración de Tesla y SpaceX y perspectivas futuras",
+        "url": "https://es.finance.yahoo.com/noticias/fracas%C3%B3-fusi%C3%B3n-tesla-spacex-ambas-040000100.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Por qué fracasó la fusión entre Tesla y SpaceX y qué sigue para ambas",
+        "capturado": "2026-12-07T23:55:21-05:00"
+      },
+      {
+        "titulo": "Bitcoin tuvo 3 actualizaciones importantes antes: ¿Podrá SHRINCS enfrentar el riesgo cuántico en 2028?",
+        "url": "https://es.finance.yahoo.com/noticias/bitcoin-3-actualizaciones-importantes-shrincs-030000131.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Bitcoin tuvo 3 actualizaciones importantes antes: ¿Podrá SHRINCS enfrentar el riesgo cuántico en 2028?",
+        "capturado": "2026-12-07T23:55:21-05:00"
+      },
+      {
+        "titulo": "La acción de Eli Lilly muestra poca variación tras recompra de 30 mil millones de dólares tras rally del 33 por ciento",
+        "url": "https://es.finance.yahoo.com/noticias/acci%C3%B3n-eli-lilly-mueve-recompra-021529346.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "La acción de Eli Lilly apenas se mueve tras recompra de 30 mil millones de dólares después de un rally del 33%",
+        "capturado": "2026-12-07T23:55:21-05:00"
+      },
+      {
+        "titulo": "Michael Burry reconoce fallo de cálculo y halla un solo título por debajo del valor de adquisición",
+        "url": "https://es.finance.yahoo.com/noticias/michael-burry-admite-error-valoraci%C3%B3n-015543987.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Michael Burry admite error de valoración y encuentra solo una acción por debajo de su precio de compra",
+        "capturado": "2026-12-07T23:55:21-05:00"
+      },
+      {
+        "titulo": "¿El auge de la IA está impulsando el dólar fuerte que ahora está presionando a los mercados?",
+        "url": "https://es.finance.yahoo.com/noticias/auge-ia-impulsando-d%C3%B3lar-fuerte-004650162.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "¿El auge de la IA está impulsando el dólar fuerte que ahora está presionando a los mercados?",
+        "capturado": "2026-12-07T23:55:21-05:00"
+      },
+      {
+        "titulo": "Exceso de cadenas de bloques: el problema de las bases de datos criptográficas",
+        "url": "https://es.finance.yahoo.com/noticias/demasiadas-blockchains-dilema-infraestructura-cripto-003330545.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "¿Ya hay demasiadas blockchains? El dilema de la infraestructura cripto",
+        "capturado": "2026-12-07T23:55:21-05:00"
+      },
+      {
+        "titulo": "JPMorgan atrasado en tokenización pese a siete mil millones de dólares negociados",
+        "url": "https://es.finance.yahoo.com/noticias/jpmorgan-quedando-atr%C3%A1s-tokenizaci%C3%B3n-7-234049908.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "JPMorgan se está quedando atrás en la tokenización, a pesar de 7 mil millones de dólares en volumen",
+        "capturado": "2026-12-07T23:55:21-05:00"
+      },
+      {
+        "titulo": "Director ejecutivo de Binance descarta temores cuánticos sobre Bitcoin como chismes",
+        "url": "https://es.finance.yahoo.com/noticias/ceo-binance-califica-p%C3%A1nico-cu%C3%A1ntico-225658510.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "El CEO de Binance califica el pánico cuántico sobre Bitcoin como simples rumores infundados",
+        "capturado": "2026-12-07T23:55:21-05:00"
+      },
       {
         "titulo": "El incremento ya se prevé, mas no la certeza: por qué el silencio de Warsh inquieta de cara al cierre anual",
         "url": "https://es.finance.yahoo.com/noticias/subida-descontada-claridad-silencio-warsh-152129034.html",
@@ -419,70 +483,6 @@
         "medio": "Euronews",
         "titulo_fuente": "Christine Lagarde, nueva presidenta del Foro Económico Mundial",
         "capturado": "2026-12-04T19:40:50-05:00"
-      },
-      {
-        "titulo": "Bolsas de EE UU retroceden por rumores sobre caída de ventas de OpenAI que golpea a tecnológicas",
-        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-caen-185754688.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses caen ante la especulación sobre el desplome de las ventas de OpenAI, que afecta a las grandes tecnológicas.",
-        "capturado": "2026-12-04T19:40:50-05:00"
-      },
-      {
-        "titulo": "Asesor energético opositor afirma que se anularán los contratos petroleros ilegales en Venezuela",
-        "url": "https://es.finance.yahoo.com/noticias/contratos-petroleros-venezuela-est%C3%A9n-ley-165908666.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Contratos petroleros Venezuela que estén fuera de la ley se revertirán: asesor energía opositor",
-        "capturado": "2026-12-04T12:44:04-05:00"
-      },
-      {
-        "titulo": "La Fed no frenará pese a sorpresiva cifra laboral de EE UU y surgen dudas sobre oro, Bitcoin y acciones",
-        "url": "https://es.finance.yahoo.com/noticias/sorpresivo-dato-empleo-estados-unidos-163419890.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "El sorpresivo dato de empleo en Estados Unidos no detendrá a la Fed: ¿qué pasará ahora con Bitcoin, el oro y las acciones?",
-        "capturado": "2026-12-04T12:44:04-05:00"
-      },
-      {
-        "titulo": "Inflación muy alta y posible subida de tasas según Nagel, funcionario del Banco Central Europeo",
-        "url": "https://es.finance.yahoo.com/noticias/nagel-bce-ve-inflaci%C3%B3n-demasiado-160621564.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Nagel, del BCE, ve la inflación demasiado elevada y considera probable un alza de tasas",
-        "capturado": "2026-12-04T12:44:04-05:00"
-      },
-      {
-        "titulo": "Tendencias de afuera influyen en el comportamiento selectivo de las plazas financieras argentinas",
-        "url": "https://es.finance.yahoo.com/noticias/mercados-financieros-argentina-mueven-selectividad-155903608.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Mercados financieros de Argentina se mueven con selectividad, impacto de tendencia externa",
-        "capturado": "2026-12-04T12:44:04-05:00"
-      },
-      {
-        "titulo": "Milei asegura que el foco del Mercosur será facilitar el camino hacia el pacto con la UE",
-        "url": "https://es.finance.yahoo.com/noticias/presidente-argentino-milei-prioridad-mercosur-154224594.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Presidente argentino Milei dice prioridad Mercosur será despejar camino para acuerdo con UE",
-        "capturado": "2026-12-04T12:44:04-05:00"
-      },
-      {
-        "titulo": "El título de Nvidia retrocede 10% por un eventual nuevo choque bursátil",
-        "url": "https://es.finance.yahoo.com/noticias/acci%C3%B3n-nvidia-cae-10-posibilidad-153458571.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "La acción de Nvidia cae 10% ante la posibilidad de un nuevo shock en el mercado",
-        "capturado": "2026-12-04T12:44:04-05:00"
-      },
-      {
-        "titulo": "Trump señala que indicó a los republicanos actuar libremente sobre el director ejecutivo de Nvidia",
-        "url": "https://es.finance.yahoo.com/noticias/trump-afirma-republicanos-hagan-quieran-143845883.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Trump afirma que dijo a los republicanos que hagan lo que quieran con respecto a CEO de Nvidia",
-        "capturado": "2026-12-04T12:44:04-05:00"
       }
     ]
   }
