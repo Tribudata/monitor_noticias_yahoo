@@ -1,9 +1,73 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-08T20:59:51-05:00",
+  "actualizado": "2026-12-09T09:39:54-05:00",
   "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Los ETF y los futuros accionarios caen previo a la apertura del miércoles antes del anuncio de la Fed",
+        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-futuros-renta-142048368.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Los fondos cotizados en bolsa y los futuros de renta variable bajan antes de la apertura del mercado el miércoles, previo a la decisión de política monetaria de la Reserva Federal.",
+        "capturado": "2026-12-09T09:39:54-05:00"
+      },
+      {
+        "titulo": "Uzbekistán aportará recursos al fondo AIF del Banco Mundial a partir del año 2028",
+        "url": "https://es.finance.yahoo.com/noticias/uzbekist%C3%A1n-donante-fondo-aif-banco-140513438.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Uzbekistán será donante del fondo de la AIF del Banco Mundial desde 2028",
+        "capturado": "2026-12-09T09:39:54-05:00"
+      },
+      {
+        "titulo": "Los futuros de acciones en EE. UU. descienden en la preapertura esperando la tasa de la Fed y a Nvidia",
+        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-futuros-acciones-estadounidenses-caen-140017988.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Actualización: Los futuros de las acciones estadounidenses caen antes de la apertura del mercado mientras los operadores esperan la decisión de la Reserva Federal sobre las tasas de interés y el informe trimestral retrasado de Nvidia.",
+        "capturado": "2026-12-09T09:39:54-05:00"
+      },
+      {
+        "titulo": "La Unión Europea posterga su fallo sobre compras de miel y aves brasileñas",
+        "url": "https://es.finance.yahoo.com/noticias/ue-aplaza-decisi%C3%B3n-importaciones-aves-134647718.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "UE aplaza decisión sobre importaciones de aves de corral y miel procedentes de Brasil",
+        "capturado": "2026-12-09T09:39:54-05:00"
+      },
+      {
+        "titulo": "ABPA proyecta aumento en la producción y ventas externas de carne avícola y porcina de Brasil para 2027",
+        "url": "https://es.finance.yahoo.com/noticias/producci%C3%B3n-exportaciones-carne-cerdo-pollo-133451478.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Producción y exportaciones de carne de cerdo y pollo de Brasil crecerán en 2027: ABPA",
+        "capturado": "2026-12-09T09:39:54-05:00"
+      },
+      {
+        "titulo": "Trafigura eleva su ganancia a un máximo de 7.630 millones de euros y entrega 7.400 millones en dividendos",
+        "url": "https://es.finance.yahoo.com/noticias/trafigura-logra-beneficio-r%C3%A9cord-8-125018107.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Trafigura dispara su beneficio a un récord de 7.630 millones de euros y reparte 7.400 millones en dividendos",
+        "capturado": "2026-12-09T09:39:54-05:00"
+      },
+      {
+        "titulo": "Un nuevo estudio cuántico de Google detalla cómo descifrar una clave de Bitcoin en 21 segundos",
+        "url": "https://es.finance.yahoo.com/noticias/21-segundos-descifrar-clave-bitcoin-130718355.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "¿21 segundos para descifrar una clave de Bitcoin? Un nuevo documento cuántico de Google explica cómo",
+        "capturado": "2026-12-09T09:39:54-05:00"
+      },
+      {
+        "titulo": "Las declaraciones que motivan la especulación sobre la actividad reciente de Satoshi Nakamoto",
+        "url": "https://es.finance.yahoo.com/noticias/satoshi-nakamoto-activo-d%C3%ADas-recientes-130000046.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "¿Estuvo Satoshi Nakamoto activo en días recientes? Las afirmaciones detrás de la especulación",
+        "capturado": "2026-12-09T09:39:54-05:00"
+      },
       {
         "titulo": "Trump pide frenar alza de tasas con probabilidades en cien por ciento el día del fallo",
         "url": "https://es.finance.yahoo.com/noticias/trump-exige-suban-tasas-probabilidades-005430064.html",
@@ -419,70 +483,6 @@
         "medio": "BeInCrypto",
         "titulo_fuente": "Robert Kiyosaki menciona un precio de compra de Bitcoin que los datos de mercado no respaldan",
         "capturado": "2026-12-06T10:52:38-05:00"
-      },
-      {
-        "titulo": "Loreto Inversiones culmina en 2026 su ejercicio récord y apunta al inversor institucional en 2027",
-        "url": "https://es.finance.yahoo.com/noticias/loreto-inversiones-cierra-2026-a%C3%B1o-053000818.html",
-        "resumen": "",
-        "medio": "Estrategias de inversión",
-        "titulo_fuente": "\"Loreto Inversiones cierra en 2026 el mejor año de su historia y pone el foco en el inversor institucional para 2027\"",
-        "capturado": "2026-12-06T10:52:38-05:00"
-      },
-      {
-        "titulo": "Jugando con fuego",
-        "url": "https://es.finance.yahoo.com/noticias/jugando-fuego-050000348.html",
-        "resumen": "",
-        "medio": "Estrategias de inversión",
-        "titulo_fuente": "Jugando con fuego",
-        "capturado": "2026-12-06T10:52:38-05:00"
-      },
-      {
-        "titulo": "Robert Kiyosaki liquida sus criptoactivos y termina su larga postura alcista sobre el Bitcoin",
-        "url": "https://es.finance.yahoo.com/noticias/robert-kiyosaki-vende-criptomonedas-pone-045519086.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Robert Kiyosaki vende todas sus criptomonedas y pone fin a años de optimismo sobre Bitcoin",
-        "capturado": "2026-12-06T01:03:00-05:00"
-      },
-      {
-        "titulo": "El patrón cuatrienal del Bitcoin sigue vigente y surge la duda sobre su próxima caída",
-        "url": "https://es.finance.yahoo.com/noticias/ciclo-4-a%C3%B1os-bitcoin-intacto-012157681.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "El ciclo de 4 años de Bitcoin parece intacto: ¿cuán bajo podría llegar BTC próximamente?",
-        "capturado": "2026-12-06T01:03:00-05:00"
-      },
-      {
-        "titulo": "Disponible sin costo para computador la versión de Super Mario RPG nativa hasta 8K y 240 FPS",
-        "url": "https://es-us.noticias.yahoo.com/descarga-gratis-port-pc-super-172603615.html",
-        "resumen": "",
-        "medio": "Tarreo",
-        "titulo_fuente": "Descarga gratis el port para PC de Super Mario RPG que corre sin emulador hasta 8K y 240 FPS",
-        "capturado": "2026-12-06T01:03:00-05:00"
-      },
-      {
-        "titulo": "Zelda Ocarina of Time recupera el primer puesto histórico superando a GTA 6 que duró 17 días",
-        "url": "https://es-us.noticias.yahoo.com/zelda-ocarina-of-time-vuelve-170836553.html",
-        "resumen": "",
-        "medio": "Tarreo",
-        "titulo_fuente": "Zelda Ocarina of Time vuelve a ser el mejor juego de la historia por sobre GTA 6, que solo duró 17 días en el primer lugar",
-        "capturado": "2026-12-06T01:03:00-05:00"
-      },
-      {
-        "titulo": "Mercedes logra pacto laboral y descarta cierre de sus fábricas en Alemania",
-        "url": "https://es.finance.yahoo.com/noticias/mercedes-alcanza-acuerdo-laboral-descarta-190237881.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Mercedes alcanza acuerdo laboral, con lo que se descarta el cierre de sus plantas en Alemania",
-        "capturado": "2026-12-05T18:52:07-05:00"
-      },
-      {
-        "titulo": "Estados Unidos niega solicitud de sacar 2,2 millones de Tesla por quejas de aceleración",
-        "url": "https://es.finance.yahoo.com/noticias/eeuu-rechaza-pedido-retirar-mercado-160304499.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "EEUU rechaza pedido para retirar del mercado de 2,2 millones de Tesla por denuncias sobre aceleración",
-        "capturado": "2026-12-05T12:46:34-05:00"
       }
     ]
   }
