@@ -1,9 +1,73 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-10T00:29:40-05:00",
+  "actualizado": "2026-12-10T16:14:49-05:00",
   "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Senado brasileño avala plan de ajuste fiscal que regresa a Diputados para un nuevo examen",
+        "url": "https://es.finance.yahoo.com/noticias/senado-brasil-aprueba-proyecto-ajuste-205425521.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Senado de Brasil aprueba proyecto de ajuste fiscal, que vuelve a Diputados para segunda revisión",
+        "capturado": "2026-12-10T16:14:49-05:00"
+      },
+      {
+        "titulo": "Huang informa a congresistas estadounidenses que Nvidia endurecerá restricciones a chips de IA en China",
+        "url": "https://es.finance.yahoo.com/noticias/huang-legisladores-eeuu-nvidia-reforzar%C3%A1-202400294.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Huang dice a legisladores EEUU que Nvidia reforzará controles sobre acceso de China a chips de IA",
+        "capturado": "2026-12-10T16:14:49-05:00"
+      },
+      {
+        "titulo": "JPMorgan excluye al Bitcoin de su proyección a 2027 tras insinuar antes que superaría al oro",
+        "url": "https://es.finance.yahoo.com/noticias/jpmorgan-deja-bitcoin-pron%C3%B3stico-2027-200000421.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "JPMorgan deja fuera a Bitcoin de su pronóstico para 2027, pocas semanas después de sugerir que superaría al oro",
+        "capturado": "2026-12-10T16:14:49-05:00"
+      },
+      {
+        "titulo": "Títulos de IBM bajan 3% pese a meta cuántica de 30 mil millones de dólares",
+        "url": "https://es.finance.yahoo.com/noticias/acciones-ibm-caen-3-objetivo-195403558.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Las acciones de IBM caen 3% a pesar de objetivo cuántico de 30 mil millones de dólares",
+        "capturado": "2026-12-10T16:14:49-05:00"
+      },
+      {
+        "titulo": "Bolsas de EE. UU. retroceden por inflación subyacente y pausa en obras de centros de datos en Virginia Occidental",
+        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-caen-192646728.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses caen a medida que la inflación subyacente respalda la postura restrictiva de la Fed, mientras que se detiene la construcción de centros de datos en Virginia Occidental.",
+        "capturado": "2026-12-10T16:14:49-05:00"
+      },
+      {
+        "titulo": "Arranca la gran transformación formal de las criptomonedas estables en EE. UU., pero persiste la duda bancaria",
+        "url": "https://es.finance.yahoo.com/noticias/cambio-oficial-stablecoins-estados-unidos-184534056.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "El mayor cambio oficial de las stablecoins en Estados Unidos está en marcha, pero los bancos aún enfrentan una incógnita",
+        "capturado": "2026-12-10T16:14:49-05:00"
+      },
+      {
+        "titulo": "Los fondos cotizados en bolsa descienden al bajar las acciones de Estados Unidos pasada la tarde",
+        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-bajan-medida-181635823.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Los fondos cotizados en bolsa bajan a medida que las acciones estadounidenses caen después del mediodía.",
+        "capturado": "2026-12-10T16:14:49-05:00"
+      },
+      {
+        "titulo": "Entidad de minería de Chile quiere castigar a Codelco por un suceso fatal de 2025 según papel",
+        "url": "https://es.finance.yahoo.com/noticias/regulador-minero-chileno-busca-sancionar-175644523.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Regulador minero chileno busca sancionar a Codelco por accidente fatal de 2025: documento",
+        "capturado": "2026-12-10T16:14:49-05:00"
+      },
       {
         "titulo": "Rumores bursátiles: Comentan que la Eurocámara aplazará la votación del mercado de carbono a inicios de 2027",
         "url": "https://es.finance.yahoo.com/noticias/rumores-mercado-parlamento-europeo-pospondr%C3%A1-052147622.html",
@@ -419,70 +483,6 @@
         "medio": "BeInCrypto",
         "titulo_fuente": "Bitcoin cae por debajo del mínimo señalado por Cathie Wood: ¿es posible un próximo mínimo de 20,000 dólares?",
         "capturado": "2026-12-06T23:01:27-05:00"
-      },
-      {
-        "titulo": "La NSA analiza restricciones a la criptografía con IA frente a crecientes temores financieros mundiales",
-        "url": "https://es.finance.yahoo.com/noticias/nsa-eval%C3%BAa-l%C3%ADmites-criptograf%C3%ADa-ia-005637601.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "La NSA evalúa límites a la criptografía con IA ante crecientes temores para la economía digital global",
-        "capturado": "2026-12-06T23:01:27-05:00"
-      },
-      {
-        "titulo": "El trading 23/5 arriba a Nasdaq y NYSE Arca, mas continúan las dudas acerca de la liquidez nocturna",
-        "url": "https://es.finance.yahoo.com/noticias/trading-23-5-llega-nasdaq-233700528.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "El trading 23/5 llega a Nasdaq y NYSE Arca, pero persisten los temores sobre la liquidez nocturna",
-        "capturado": "2026-12-06T23:01:27-05:00"
-      },
-      {
-        "titulo": "Cramer afirma que Jensen Huang requiere un indulto de Trump para continuar al mando de Nvidia",
-        "url": "https://es.finance.yahoo.com/noticias/cramer-jensen-huang-necesita-perd%C3%B3n-230000878.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Cramer dice que Jensen Huang necesita un perdón de Trump para seguir dirigiendo Nvidia",
-        "capturado": "2026-12-06T23:01:27-05:00"
-      },
-      {
-        "titulo": "De qué manera un fondo de efectivo galo superó al principal fondo tokenizado de BlackRock",
-        "url": "https://es.finance.yahoo.com/noticias/fondo-efectivo-franc%C3%A9s-super%C3%B3-fondo-221928827.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Cómo un fondo de efectivo francés superó al fondo tokenizado principal de BlackRock",
-        "capturado": "2026-12-06T23:01:27-05:00"
-      },
-      {
-        "titulo": "Agencia estadounidense de seguridad evalúa limitar labores criptográficas con inteligencia artificial",
-        "url": "https://es.finance.yahoo.com/noticias/nsa-eeuu-valora-imponer-restricciones-201838293.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "NSA de EEUU valora imponer restricciones a los trabajos de criptografía basados en IA",
-        "capturado": "2026-12-06T17:38:49-05:00"
-      },
-      {
-        "titulo": "Reserva de respaldo de Tether bajó un 68 por ciento y surgen dudas sobre la estabilidad de USDT",
-        "url": "https://es.finance.yahoo.com/noticias/colch%C3%B3n-seguridad-tether-reducido-68-200600061.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "El colchón de seguridad de Tether se ha reducido un 68%. ¿Está USDT ahora en riesgo?",
-        "capturado": "2026-12-06T17:38:49-05:00"
-      },
-      {
-        "titulo": "Criptomoneda repunta 8 por ciento con solicitud de Trump para bajar tasas y se espera respuesta",
-        "url": "https://es.finance.yahoo.com/noticias/bitcoin-sube-8-trump-pide-200000985.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Bitcoin sube 8% mientras Trump pide un gran recorte de tasas: ¿obedecerá la Fed?",
-        "capturado": "2026-12-06T17:38:49-05:00"
-      },
-      {
-        "titulo": "Temor por Bitcoin baja más que en crisis de FTX y analizan si ya alcanzó su punto más bajo",
-        "url": "https://es.finance.yahoo.com/noticias/miedo-bitcoin-cae-debajo-niveles-183904603.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "El miedo por Bitcoin cae por debajo de los niveles del colapso de FTX: ¿ya tocó fondo?",
-        "capturado": "2026-12-06T17:38:49-05:00"
       }
     ]
   }
