@@ -1,9 +1,73 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-09T09:39:54-05:00",
+  "actualizado": "2026-12-10T00:29:40-05:00",
   "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Rumores bursátiles: Comentan que la Eurocámara aplazará la votación del mercado de carbono a inicios de 2027",
+        "url": "https://es.finance.yahoo.com/noticias/rumores-mercado-parlamento-europeo-pospondr%C3%A1-052147622.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Rumores del mercado: Se dice que el Parlamento Europeo pospondrá la votación sobre la reforma del mercado de carbono hasta principios de 2027.",
+        "capturado": "2026-12-10T00:29:40-05:00"
+      },
+      {
+        "titulo": "Trump afirma que la Fed arruina la economía por alza de tasas y Bitcoin sigue cerca de 50.000 dólares",
+        "url": "https://es.finance.yahoo.com/noticias/trump-fed-matando-econom%C3%ADa-subida-040000833.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Trump dice que la Fed está matando la economía tras subida de tasas, mientras Bitcoin se mantiene cerca de 50.000 dólares",
+        "capturado": "2026-12-10T00:29:40-05:00"
+      },
+      {
+        "titulo": "Bolsas de Asia suben y futuros de EE. UU. bajan tras alza de la Fed: ¿seguirá el rally de chips?",
+        "url": "https://es.finance.yahoo.com/noticias/acciones-asi%C3%A1ticas-suben-futuros-estados-030500479.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Acciones asiáticas suben mientras futuros de Estados Unidos caen tras alza de la Fed: ¿se mantendrá el rally de chips?",
+        "capturado": "2026-12-10T00:29:40-05:00"
+      },
+      {
+        "titulo": "Al rebasar Bitcoin los 50.000 dólares, las posiciones largas se aproximan a máximos históricos",
+        "url": "https://es.finance.yahoo.com/noticias/bitcoin-supera-50-000-d%C3%B3lares-022800080.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Mientras Bitcoin supera los 50 000 dólares, las posiciones largas se acercan a máximos históricos",
+        "capturado": "2026-12-10T00:29:40-05:00"
+      },
+      {
+        "titulo": "Fondo absorbe el 1,66% de capitalización de su activo mientras ETF cripto registran salidas",
+        "url": "https://es.finance.yahoo.com/noticias/etf-cripto-sufren-salidas-fondo-015255583.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Mientras los ETF cripto sufren salidas, un fondo acaba de absorber el 1.66% de la capitalización de mercado de su activo",
+        "capturado": "2026-12-10T00:29:40-05:00"
+      },
+      {
+        "titulo": "Experto que anticipó el desplome de Bitcoin a 40.000 dólares revela su proyección hacia 160.000 dólares",
+        "url": "https://es.finance.yahoo.com/noticias/analista-cripto-predijo-a%C3%B1o-anticipaci%C3%B3n-003744764.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Analista cripto que predijo con un año de anticipación la caída del precio de Bitcoin (BTC) a 40.000 dólares comparte su hoja de ruta hacia 160.000 dólares",
+        "capturado": "2026-12-10T00:29:40-05:00"
+      },
+      {
+        "titulo": "Nueva ley francesa castiga la privacidad en criptomonedas con 5 años de prisión y 375.000 euros",
+        "url": "https://es.finance.yahoo.com/noticias/tu-privacidad-cripto-costarte-375-230000517.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Tu privacidad cripto podría costarte 375.000 euros y 5 años de cárcel bajo la nueva ley de Francia",
+        "capturado": "2026-12-10T00:29:40-05:00"
+      },
+      {
+        "titulo": "Histórico trimestre de Broadcom genera dudas sobre su meta de 115 mil millones de dólares en IA",
+        "url": "https://es.finance.yahoo.com/noticias/trimestre-r%C3%A9cord-broadcom-deja-duda-230000911.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Por qué el trimestre récord de Broadcom deja en duda su objetivo de 115 mil millones de dólares en IA",
+        "capturado": "2026-12-10T00:29:40-05:00"
+      },
       {
         "titulo": "Los ETF y los futuros accionarios caen previo a la apertura del miércoles antes del anuncio de la Fed",
         "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-futuros-renta-142048368.html",
@@ -419,70 +483,6 @@
         "medio": "BeInCrypto",
         "titulo_fuente": "El miedo por Bitcoin cae por debajo de los niveles del colapso de FTX: ¿ya tocó fondo?",
         "capturado": "2026-12-06T17:38:49-05:00"
-      },
-      {
-        "titulo": "Razones por las que la Ethereum Foundation busca retirar 490 millones de dólares de Tornado Cash",
-        "url": "https://es.finance.yahoo.com/noticias/ethereum-foundation-sacar-490-millones-175310903.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Por qué la Ethereum Foundation quiere sacar 490 millones de dólares de Tornado Cash",
-        "capturado": "2026-12-06T17:38:49-05:00"
-      },
-      {
-        "titulo": "El discurso anti computación cuántica toma fuerza al tiempo que la cotización de Bitcoin toca piso de 3 años",
-        "url": "https://es.finance.yahoo.com/noticias/narrativa-resistente-computaci%C3%B3n-cu%C3%A1ntica-gana-165359324.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "La narrativa resistente a la computación cuántica gana terreno mientras el precio de Bitcoin se acerca a un mínimo de 3 años",
-        "capturado": "2026-12-06T17:38:49-05:00"
-      },
-      {
-        "titulo": "Títulos de SpaceX obtienen un nuevo impulso en tanto JPMorgan evaluaría el uso de Starlink",
-        "url": "https://es.finance.yahoo.com/noticias/acciones-spacex-consiguen-oportunidad-jpmorgan-152044616.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Las acciones de SpaceX consiguen una nueva oportunidad mientras JPMorgan podría probar Starlink",
-        "capturado": "2026-12-06T17:38:49-05:00"
-      },
-      {
-        "titulo": "Kyodo: Banco nipón avisó al Ejecutivo que este mes elevará los tipos al 1,5%",
-        "url": "https://es.finance.yahoo.com/noticias/banco-jap%C3%B3n-gobierno-prev%C3%A9-subir-123749124.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Banco de Japón dijo al Gobierno que prevé subir tasas de interés al 1,5% este mes: Kyodo",
-        "capturado": "2026-12-06T10:52:38-05:00"
-      },
-      {
-        "titulo": "Elon Musk concuerda en que el bitcóin es muy seguro ante riesgos cuánticos y de IA",
-        "url": "https://es.finance.yahoo.com/noticias/elon-musk-acuerdo-bitcoin-extremadamente-115514504.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Elon Musk está de acuerdo en que Bitcoin es “extremadamente seguro” frente al riesgo de cifrado cuántico e IA",
-        "capturado": "2026-12-06T10:52:38-05:00"
-      },
-      {
-        "titulo": "Fallas ocultas de cifrado admitidas por OpenAI y Anthropic ponen en duda al bitcóin",
-        "url": "https://es.finance.yahoo.com/noticias/openai-anthropic-confirman-fallos-secretos-105244524.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "OpenAI y Anthropic confirman fallos secretos de cifrado. ¿Está en riesgo Bitcoin?",
-        "capturado": "2026-12-06T10:52:38-05:00"
-      },
-      {
-        "titulo": "Jóvenes de Corea del Sur usan el dopamine shopping para adquirir bienes sin pagar",
-        "url": "https://es.finance.yahoo.com/noticias/j%C3%B3venes-surcoreanos-recurren-dopamine-shopping-065446149.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Los jóvenes surcoreanos recurren al \"dopamine shopping\" para comprar sin pagar",
-        "capturado": "2026-12-06T10:52:38-05:00"
-      },
-      {
-        "titulo": "Robert Kiyosaki señala una cotización para comprar bitcóin que el mercado no avala",
-        "url": "https://es.finance.yahoo.com/noticias/robert-kiyosaki-menciona-precio-compra-060129738.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Robert Kiyosaki menciona un precio de compra de Bitcoin que los datos de mercado no respaldan",
-        "capturado": "2026-12-06T10:52:38-05:00"
       }
     ]
   }
