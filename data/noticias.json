@@ -1,9 +1,73 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-10T16:14:49-05:00",
+  "actualizado": "2026-12-11T06:01:42-05:00",
   "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Precio del petróleo baja tras decisión en EE. UU. sobre Irán y salida de Netanyahu",
+        "url": "https://es.finance.yahoo.com/noticias/crudo-cae-votaci%C3%B3n-eeuu-frenar-102751944.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Crudo cae tras votación en EEUU para frenar guerra contra Irán y salida de Netanyahu",
+        "capturado": "2026-12-11T06:01:42-05:00"
+      },
+      {
+        "titulo": "El oro registra su peor resultado en más de diez años al caer desde los récords de enero",
+        "url": "https://es.finance.yahoo.com/noticias/oro-sufre-peor-ejercicio-d%C3%A9cada-101220224.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "El oro sufre su peor ejercicio en más de una década tras desplomarse desde sus máximos históricos de enero",
+        "capturado": "2026-12-11T06:01:42-05:00"
+      },
+      {
+        "titulo": "Justin Sun afirma que un magistrado catalogó como imprudente a World Liberty Financial, apoyada por Trump",
+        "url": "https://es.finance.yahoo.com/noticias/justin-sun-juez-calific%C3%B3-imprudente-093358340.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Justin Sun dice que un juez calificó de imprudente a World Liberty Financial, respaldada por Trump",
+        "capturado": "2026-12-11T06:01:42-05:00"
+      },
+      {
+        "titulo": "Desplome bursátil mundial empeora por inquietudes sobre inteligencia artificial y petróleo cede 5%",
+        "url": "https://es.finance.yahoo.com/noticias/bolsas-caen-inflaci%C3%B3n-ee-uu-072021708.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Caída global de las bolsas se agrava por temores sobre la IA y el petróleo baja 5%",
+        "capturado": "2026-12-11T06:01:42-05:00"
+      },
+      {
+        "titulo": "Stellantis suspende venta de planta canadiense luego de subsidio estatal",
+        "url": "https://es.finance.yahoo.com/noticias/stellantis-mantiene-planta-brampton-frena-091032389.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Stellantis cancela la venta de una fábrica canadiense tras apoyo financiero del Gobierno",
+        "capturado": "2026-12-11T06:01:42-05:00"
+      },
+      {
+        "titulo": "Causas en Estados Unidos explican el desplome de la bolsa de valores japonesa",
+        "url": "https://es.finance.yahoo.com/noticias/cay%C3%B3-mercado-valores-jap%C3%B3n-respuesta-073442278.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "¿Por qué cayó el mercado de valores de Japón? La respuesta comienza en Estados Unidos",
+        "capturado": "2026-12-11T06:01:42-05:00"
+      },
+      {
+        "titulo": "Ataques cibernéticos regionales obligan al banco central neozelandés a apagar su sitio web",
+        "url": "https://es.finance.yahoo.com/noticias/banco-central-zelanda-cierra-web-070819325.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "El banco central de Nueva Zelanda cierra su web en medio de una ola de ciberataques en la región",
+        "capturado": "2026-12-11T06:01:42-05:00"
+      },
+      {
+        "titulo": "Grecia encabeza el costo de sufragar gastos imprevistos en territorio europeo",
+        "url": "https://es.finance.yahoo.com/noticias/grecia-pa%C3%ADs-europeo-poblaci%C3%B3n-cubre-050712880.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Gastos imprevistos en Europa: Grecia es donde más cuesta pagarlos",
+        "capturado": "2026-12-11T06:01:42-05:00"
+      },
       {
         "titulo": "Senado brasileño avala plan de ajuste fiscal que regresa a Diputados para un nuevo examen",
         "url": "https://es.finance.yahoo.com/noticias/senado-brasil-aprueba-proyecto-ajuste-205425521.html",
@@ -419,70 +483,6 @@
         "medio": "Reuters",
         "titulo_fuente": "Bolsa argentina sube, único mercado abierto en feriado optativo",
         "capturado": "2026-12-07T10:58:17-05:00"
-      },
-      {
-        "titulo": "Fondos cotizados y futuros bursátiles descienden previo a la apertura del lunes por demora en papeles de Nvidia que eleva temor sobre IA",
-        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-futuros-renta-141801245.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Los fondos cotizados en bolsa y los futuros de renta variable bajan antes de la apertura del lunes, ya que el retraso en la presentación de documentos de Nvidia aumenta la preocupación por la IA.",
-        "capturado": "2026-12-07T10:58:17-05:00"
-      },
-      {
-        "titulo": "Apertura bajista en futuros de acciones de EE UU a la espera del anuncio de tasas de la Reserva Federal",
-        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-futuros-acciones-estadounidenses-registran-135415124.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Actualización: Los futuros de las acciones estadounidenses registran mayoritariamente pérdidas antes de la apertura del mercado, mientras los operadores anticipan la decisión de la Reserva Federal sobre las tasas de interés esta semana.",
-        "capturado": "2026-12-07T10:58:17-05:00"
-      },
-      {
-        "titulo": "MicroStrategy adquiere Bitcoin al costo mínimo visto en 2024",
-        "url": "https://es.finance.yahoo.com/noticias/microstrategy-compra-bitcoin-precio-2024-130553421.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "MicroStrategy compra Bitcoin a su precio más bajo desde 2024",
-        "capturado": "2026-12-07T10:58:17-05:00"
-      },
-      {
-        "titulo": "Contracciones predominan en futuros bursátiles estadounidenses previo al fallo de tipos de la Fed",
-        "url": "https://es.finance.yahoo.com/noticias/futuros-acciones-estadounidenses-registran-mayor%C3%ADa-130429910.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Los futuros de las acciones estadounidenses registran en su mayoría pérdidas antes de la apertura del mercado, mientras los operadores anticipan la decisión de la Reserva Federal sobre las tasas de interés esta semana.",
-        "capturado": "2026-12-07T10:58:17-05:00"
-      },
-      {
-        "titulo": "Harvard lanzó la bomba de la inteligencia artificial en noviembre y Bitcoin acaba de pagar el costo",
-        "url": "https://es.finance.yahoo.com/noticias/harvard-lanz%C3%B3-bomba-ia-noviembre-032904092.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Harvard lanzó la bomba de la IA en noviembre y Bitcoin acaba de pagar el precio",
-        "capturado": "2026-12-06T23:01:27-05:00"
-      },
-      {
-        "titulo": "Tres eventos económicos estadounidenses que podrían acelerar o frenar la recuperación de Bitcoin esta semana",
-        "url": "https://es.finance.yahoo.com/noticias/3-eventos-econ%C3%B3micos-estados-unidos-032711971.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "3 eventos económicos de Estados Unidos que podrían impulsar o frenar el rebote de Bitcoin esta semana",
-        "capturado": "2026-12-06T23:01:27-05:00"
-      },
-      {
-        "titulo": "Incluso Peter Schiff afirma que el descenso de Bitcoin no constituye una crisis",
-        "url": "https://es.finance.yahoo.com/noticias/peter-schiff-ca%C3%ADda-bitcoin-crisis-031500211.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Incluso Peter Schiff dice que la caída de Bitcoin no es una crisis",
-        "capturado": "2026-12-06T23:01:27-05:00"
-      },
-      {
-        "titulo": "Bitcoin baja del piso indicado por Cathie Wood: ¿cabe esperar un mínimo de 20000 dólares?",
-        "url": "https://es.finance.yahoo.com/noticias/bitcoin-cae-debajo-m%C3%ADnimo-se%C3%B1alado-013000352.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Bitcoin cae por debajo del mínimo señalado por Cathie Wood: ¿es posible un próximo mínimo de 20,000 dólares?",
-        "capturado": "2026-12-06T23:01:27-05:00"
       }
     ]
   }
