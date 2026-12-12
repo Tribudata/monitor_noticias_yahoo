@@ -1,9 +1,73 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-11T23:25:26-05:00",
+  "actualizado": "2026-12-12T14:57:27-05:00",
   "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Por qué CZ alaba a una IA que movió 37,6 millones de dólares en Kaspa KAS",
+        "url": "https://es.finance.yahoo.com/noticias/cz-elogia-agente-ia-movi%C3%B3-170625834.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "¿Por qué CZ elogia a un agente de IA que movió 37.6 millones de dólares en Kaspa (KAS)?",
+        "capturado": "2026-12-12T14:57:27-05:00"
+      },
+      {
+        "titulo": "Eric Trump califica de manipulada la baja del 25 por ciento del crudo desde los comicios de mitad de periodo",
+        "url": "https://es.finance.yahoo.com/noticias/eric-trump-llama-manipulada-ca%C3%ADda-154604289.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Eric Trump llama “manipulada” a la caída del 25% del petróleo desde las elecciones intermedias",
+        "capturado": "2026-12-12T14:57:27-05:00"
+      },
+      {
+        "titulo": "Tiene razón Tom Lee sobre las acciones tecnológicas en 2027 Dos fechas en enero lo comprobarán",
+        "url": "https://es.finance.yahoo.com/noticias/raz%C3%B3n-tom-lee-acciones-tecnol%C3%B3gicas-142313769.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "¿Tiene razón Tom Lee sobre las acciones tecnológicas en 2027? Dos fechas en enero lo pondrán a prueba",
+        "capturado": "2026-12-12T14:57:27-05:00"
+      },
+      {
+        "titulo": "Los inversionistas volcaron 769 millones de dólares al ETF al contado de Bitcoin de Fidelity Tras ello la Fed alzó tipos",
+        "url": "https://es.finance.yahoo.com/noticias/inversores-invirtieron-769-millones-d%C3%B3lares-115051224.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Los inversores invirtieron 769 millones de dólares en el ETF spot de Bitcoin de Fidelity. Luego la Fed subió las tasas.",
+        "capturado": "2026-12-12T14:57:27-05:00"
+      },
+      {
+        "titulo": "Por qué Arthur Hayes adquiere altcoins jornadas más tarde de un incremento de la tasa de la Reserva Federal",
+        "url": "https://es.finance.yahoo.com/noticias/arthur-hayes-comprando-altcoins-d%C3%ADas-102645045.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "¿Por qué Arthur Hayes está comprando altcoins días después de un aumento de la tasa de la Fed?",
+        "capturado": "2026-12-12T14:57:27-05:00"
+      },
+      {
+        "titulo": "Usarán criptomonedas los agentes de inteligencia artificial? El caso de Brian Armstrong y Coinbase",
+        "url": "https://es.finance.yahoo.com/noticias/agentes-ia-pagar%C3%A1n-bitcoin-caso-081615186.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "¿Alguna vez los agentes de IA pagarán en Bitcoin? El caso de Brian Armstrong vs. los datos de Coinbase",
+        "capturado": "2026-12-12T14:57:27-05:00"
+      },
+      {
+        "titulo": "Por qué Goldman sacó su fondo de Bitcoin Boomer Candy, según analista de Bloomberg",
+        "url": "https://es.finance.yahoo.com/noticias/goldman-elimin%C3%B3-fondo-bitcoin-boomer-064519321.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "¿Por qué Goldman eliminó su fondo de Bitcoin “Boomer Candy”? Un analista de Bloomberg opina",
+        "capturado": "2026-12-12T14:57:27-05:00"
+      },
+      {
+        "titulo": "Fabricante solar de SpaceX con potencial bursátil del 80 por ciento según Deutsche Bank",
+        "url": "https://es.finance.yahoo.com/noticias/proveedor-solar-spacex-deutsche-bank-061000792.html",
+        "resumen": "",
+        "medio": "Estrategias de inversión",
+        "titulo_fuente": "El proveedor solar de SpaceX al que Deutsche Bank da un potencial del 80% en bolsa",
+        "capturado": "2026-12-12T14:57:27-05:00"
+      },
       {
         "titulo": "Waller apoya alza de tasas en enero tras eliminar correo de Trump pidiendo recortes",
         "url": "https://es.finance.yahoo.com/noticias/waller-respalda-aumento-tasas-enero-220000052.html",
@@ -419,70 +483,6 @@
         "medio": "BeInCrypto",
         "titulo_fuente": "Las acciones de Microsoft suben después de la apertura en Estados Unidos: Brad Smith explica por qué con una propuesta de 5 puntos",
         "capturado": "2026-12-08T11:15:37-05:00"
-      },
-      {
-        "titulo": "Morgan Stanley avizora alza en Bitcoin mas la entidad que pronosticó su desplome en 2022 difiere",
-        "url": "https://es.finance.yahoo.com/noticias/morgan-stanley-ve-potencial-subida-143622505.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Morgan Stanley ve potencial de subida para Bitcoin, pero la firma que predijo su caída en 2022 no está de acuerdo",
-        "capturado": "2026-12-08T11:15:37-05:00"
-      },
-      {
-        "titulo": "China supera a Francia e Italia y sube al podio global de reservas de oro",
-        "url": "https://es.finance.yahoo.com/noticias/china-tercer-poseedor-reservas-oficiales-131918422.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "China adelanta a Francia e Italia y escala al podio en el ranking mundial de reservas de oro",
-        "capturado": "2026-12-08T11:15:37-05:00"
-      },
-      {
-        "titulo": "Los ETF y futuros de acciones aumentaron el martes antes de abrir, por repunte de semiconductores",
-        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-futuros-renta-141030015.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Los fondos cotizados en bolsa y los futuros de renta variable subieron el martes antes de la apertura del mercado, impulsados por la recuperación de las acciones de semiconductores.",
-        "capturado": "2026-12-08T11:15:37-05:00"
-      },
-      {
-        "titulo": "El déficit comercial estadounidense crece en octubre y las importaciones alcanzan récord histórico",
-        "url": "https://es.finance.yahoo.com/noticias/d%C3%A9ficit-comercial-eeuu-ampl%C3%ADa-octubre-141026995.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "El déficit comercial de EEUU se amplía en octubre, importaciones suben a máximo histórico",
-        "capturado": "2026-12-08T11:15:37-05:00"
-      },
-      {
-        "titulo": "Razones del fracaso en la integración de Tesla y SpaceX y perspectivas futuras",
-        "url": "https://es.finance.yahoo.com/noticias/fracas%C3%B3-fusi%C3%B3n-tesla-spacex-ambas-040000100.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Por qué fracasó la fusión entre Tesla y SpaceX y qué sigue para ambas",
-        "capturado": "2026-12-07T23:55:21-05:00"
-      },
-      {
-        "titulo": "Bitcoin tuvo 3 actualizaciones importantes antes: ¿Podrá SHRINCS enfrentar el riesgo cuántico en 2028?",
-        "url": "https://es.finance.yahoo.com/noticias/bitcoin-3-actualizaciones-importantes-shrincs-030000131.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Bitcoin tuvo 3 actualizaciones importantes antes: ¿Podrá SHRINCS enfrentar el riesgo cuántico en 2028?",
-        "capturado": "2026-12-07T23:55:21-05:00"
-      },
-      {
-        "titulo": "La acción de Eli Lilly muestra poca variación tras recompra de 30 mil millones de dólares tras rally del 33 por ciento",
-        "url": "https://es.finance.yahoo.com/noticias/acci%C3%B3n-eli-lilly-mueve-recompra-021529346.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "La acción de Eli Lilly apenas se mueve tras recompra de 30 mil millones de dólares después de un rally del 33%",
-        "capturado": "2026-12-07T23:55:21-05:00"
-      },
-      {
-        "titulo": "Michael Burry reconoce fallo de cálculo y halla un solo título por debajo del valor de adquisición",
-        "url": "https://es.finance.yahoo.com/noticias/michael-burry-admite-error-valoraci%C3%B3n-015543987.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Michael Burry admite error de valoración y encuentra solo una acción por debajo de su precio de compra",
-        "capturado": "2026-12-07T23:55:21-05:00"
       }
     ]
   }
