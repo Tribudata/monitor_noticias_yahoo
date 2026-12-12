@@ -1,9 +1,73 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-11T06:01:42-05:00",
+  "actualizado": "2026-12-11T23:25:26-05:00",
   "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Waller apoya alza de tasas en enero tras eliminar correo de Trump pidiendo recortes",
+        "url": "https://es.finance.yahoo.com/noticias/waller-respalda-aumento-tasas-enero-220000052.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Waller respalda un aumento de tasas en enero tras borrar el correo de Trump que pedía recortes",
+        "capturado": "2026-12-11T23:25:26-05:00"
+      },
+      {
+        "titulo": "China permite a plantas cárnicas de Minerva y MBRF exportar al territorio chino",
+        "url": "https://es.finance.yahoo.com/noticias/china-autoriza-plantas-c%C3%A1rnicas-minerva-215122919.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "China autoriza a plantas cárnicas de Minerva y MBRF a exportar al país",
+        "capturado": "2026-12-11T23:25:26-05:00"
+      },
+      {
+        "titulo": "Bolsas de EE. UU. bajan por financiación de centros de datos y postura restrictiva de la Fed",
+        "url": "https://es.finance.yahoo.com/noticias/%C3%ADndices-burs%C3%A1tiles-estadounidenses-caen-semana-214439948.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Los índices bursátiles estadounidenses caen esta semana debido a los problemas de financiación de los centros de datos en medio del giro más restrictivo de la Reserva Federal y la elevada inflación subyacente.",
+        "capturado": "2026-12-11T23:25:26-05:00"
+      },
+      {
+        "titulo": "Bolsas muestran desempeño mixto impulsadas por alzas en tecnología y servicios de comunicación",
+        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-presentan-resultados-212145163.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Actualización: Los índices bursátiles presentan resultados mixtos en medio de ganancias en los sectores de tecnología y servicios de comunicación.",
+        "capturado": "2026-12-11T23:25:26-05:00"
+      },
+      {
+        "titulo": "Donación de 2300 millones de dólares de Anthropic a niños en EE. UU. difiere de SpaceX en costo",
+        "url": "https://es.finance.yahoo.com/noticias/regalo-2-3-mil-millones-210000380.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "El regalo de 2.3 mil millones de dólares de Anthropic para niños en Estados Unidos es diferente al de SpaceX en un aspecto costoso",
+        "capturado": "2026-12-11T23:25:26-05:00"
+      },
+      {
+        "titulo": "Ecopetrol y PDVSA suscriben acuerdo para analizar compra de gas venezolano y explotación en 10 pozos",
+        "url": "https://es.finance.yahoo.com/noticias/colombiano-ecopetrol-pdvsa-firman-memorando-205716911.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Colombiano Ecopetrol y PDVSA firman memorando para evaluar importación de gas desde Venezuela y producción en 10 campos petroleros",
+        "capturado": "2026-12-11T23:25:26-05:00"
+      },
+      {
+        "titulo": "Waller de la Reserva Federal afirma que respaldó incremento de tasas y que pronósticos dan guía correcta",
+        "url": "https://es.finance.yahoo.com/noticias/waller-fed-apoy%C3%B3-alza-tasas-205002438.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Waller de la Fed dice que apoyó alza de tasas y que proyecciones transmiten señal adecuada",
+        "capturado": "2026-12-11T23:25:26-05:00"
+      },
+      {
+        "titulo": "Waller de la Fed asegura que recibió email con peticiones de Trump sobre tasas y lo eliminó",
+        "url": "https://es.finance.yahoo.com/noticias/waller-fed-ley%C3%B3-correo-electr%C3%B3nico-201505593.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Waller de la Fed dice que leyó correo electrónico con exigencias de Trump sobre las tasas y lo borró",
+        "capturado": "2026-12-11T23:25:26-05:00"
+      },
       {
         "titulo": "Precio del petróleo baja tras decisión en EE. UU. sobre Irán y salida de Netanyahu",
         "url": "https://es.finance.yahoo.com/noticias/crudo-cae-votaci%C3%B3n-eeuu-frenar-102751944.html",
@@ -419,70 +483,6 @@
         "medio": "BeInCrypto",
         "titulo_fuente": "Michael Burry admite error de valoración y encuentra solo una acción por debajo de su precio de compra",
         "capturado": "2026-12-07T23:55:21-05:00"
-      },
-      {
-        "titulo": "¿El auge de la IA está impulsando el dólar fuerte que ahora está presionando a los mercados?",
-        "url": "https://es.finance.yahoo.com/noticias/auge-ia-impulsando-d%C3%B3lar-fuerte-004650162.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "¿El auge de la IA está impulsando el dólar fuerte que ahora está presionando a los mercados?",
-        "capturado": "2026-12-07T23:55:21-05:00"
-      },
-      {
-        "titulo": "Exceso de cadenas de bloques: el problema de las bases de datos criptográficas",
-        "url": "https://es.finance.yahoo.com/noticias/demasiadas-blockchains-dilema-infraestructura-cripto-003330545.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "¿Ya hay demasiadas blockchains? El dilema de la infraestructura cripto",
-        "capturado": "2026-12-07T23:55:21-05:00"
-      },
-      {
-        "titulo": "JPMorgan atrasado en tokenización pese a siete mil millones de dólares negociados",
-        "url": "https://es.finance.yahoo.com/noticias/jpmorgan-quedando-atr%C3%A1s-tokenizaci%C3%B3n-7-234049908.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "JPMorgan se está quedando atrás en la tokenización, a pesar de 7 mil millones de dólares en volumen",
-        "capturado": "2026-12-07T23:55:21-05:00"
-      },
-      {
-        "titulo": "Director ejecutivo de Binance descarta temores cuánticos sobre Bitcoin como chismes",
-        "url": "https://es.finance.yahoo.com/noticias/ceo-binance-califica-p%C3%A1nico-cu%C3%A1ntico-225658510.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "El CEO de Binance califica el pánico cuántico sobre Bitcoin como simples rumores infundados",
-        "capturado": "2026-12-07T23:55:21-05:00"
-      },
-      {
-        "titulo": "El incremento ya se prevé, mas no la certeza: por qué el silencio de Warsh inquieta de cara al cierre anual",
-        "url": "https://es.finance.yahoo.com/noticias/subida-descontada-claridad-silencio-warsh-152129034.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "La subida ya está descontada, pero no la claridad: por qué el silencio de Warsh es el verdadero riesgo para fin de año",
-        "capturado": "2026-12-07T10:58:17-05:00"
-      },
-      {
-        "titulo": "Criptomonedas y entidades financieras afrontan peligro de ruptura criptográfica debido a la inteligencia artificial",
-        "url": "https://es.finance.yahoo.com/noticias/bitcoin-banca-enfrentan-riesgo-fallo-150817097.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Bitcoin y la banca se enfrentan al riesgo de fallo del cifrado por la IA",
-        "capturado": "2026-12-07T10:58:17-05:00"
-      },
-      {
-        "titulo": "Eli Lilly dista de tocar su tope en el negocio de la obesidad, asegura su máximo dirigente",
-        "url": "https://es.finance.yahoo.com/noticias/eli-lilly-lejos-alcanzar-m%C3%A1ximo-150805128.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Eli Lilly aún está lejos de alcanzar máximo potencial en mercado de la obesidad, dice director ejecutivo",
-        "capturado": "2026-12-07T10:58:17-05:00"
-      },
-      {
-        "titulo": "Mercado bursátil argentino al alza, único negociado activo en jornada festiva potestativa",
-        "url": "https://es.finance.yahoo.com/noticias/bolsa-argentina-sube-%C3%BAnico-mercado-150500605.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Bolsa argentina sube, único mercado abierto en feriado optativo",
-        "capturado": "2026-12-07T10:58:17-05:00"
       }
     ]
   }
