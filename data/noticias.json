@@ -1,9 +1,65 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-12T14:57:27-05:00",
-  "nuevos_en_esta_corrida": 8,
+  "actualizado": "2026-12-13T03:26:08-05:00",
+  "nuevos_en_esta_corrida": 7,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Firma con 18.5 millones de dólares en fondos de usuarios afronta de repente problemas de caja",
+        "url": "https://es.finance.yahoo.com/noticias/empresa-18-5-millones-d%C3%B3lares-062722221.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Una empresa con 18.5 millones de dólares en inversiones de clientes enfrenta de repente una crisis de liquidez",
+        "capturado": "2026-12-13T03:26:08-05:00"
+      },
+      {
+        "titulo": "El vehículo eléctrico compacto se vuelve popular en Europa y eleva la disputa comercial",
+        "url": "https://es.finance.yahoo.com/noticias/coche-el%C3%A9ctrico-peque%C3%B1o-gana-popularidad-020049286.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "El coche eléctrico pequeño gana popularidad en Europa y aumenta la competencia entre fabricantes",
+        "capturado": "2026-12-13T03:26:08-05:00"
+      },
+      {
+        "titulo": "Congreso peruano avala norma para acabar minería ilegal pese a las manifestaciones",
+        "url": "https://es.finance.yahoo.com/noticias/senado-per%C3%BA-aprueba-ley-r%C3%A9gimen-211613859.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Senado de Perú aprueba ley para poner fin a un régimen de minería informal a pesar de protestas",
+        "capturado": "2026-12-13T03:26:08-05:00"
+      },
+      {
+        "titulo": "Dudoso pacto comercial entre Estados Unidos y México en el G20 con mayor presión arancelaria",
+        "url": "https://es.finance.yahoo.com/noticias/probable-acuerdo-comercial-eeuu-m%C3%A9xico-200008930.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Poco probable acuerdo comercial entre EEUU y México en el G20, mientras Washington intensifica presión arancelaria",
+        "capturado": "2026-12-13T03:26:08-05:00"
+      },
+      {
+        "titulo": "Continúa la rentabilidad del bitcóin tras tocar un piso histórico la paga a mineros",
+        "url": "https://es.finance.yahoo.com/noticias/rentable-miner%C3%ADa-bitcoin-pago-mineros-200000381.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "¿Sigue siendo rentable la minería de Bitcoin? El pago a los mineros acaba de alcanzar un mínimo histórico",
+        "capturado": "2026-12-13T03:26:08-05:00"
+      },
+      {
+        "titulo": "The Game Awards inició revelando un spoiler del final de GTA 6 sin previo aviso a tres semanas del lanzamiento",
+        "url": "https://es-us.noticias.yahoo.com/the-game-awards-abri%C3%B3-spoiler-180243665.html",
+        "resumen": "",
+        "medio": "Tarreo",
+        "titulo_fuente": "The Game Awards abrió con un spoiler del último capítulo de GTA 6, sin aviso y a solo tres semanas de su estreno",
+        "capturado": "2026-12-13T03:26:08-05:00"
+      },
+      {
+        "titulo": "Piratas cibernéticos vulneran servidores de Windows mediante falla hallada con IA y fuerzan un segundo parche",
+        "url": "https://es-us.noticias.yahoo.com/hackers-atacan-miles-servidores-windows-162156550.html",
+        "resumen": "",
+        "medio": "Tarreo",
+        "titulo_fuente": "Hackers atacan miles de servidores de Windows con una falla descubierta con IA, y obligan a lanzar una segunda actualización de emergencia",
+        "capturado": "2026-12-13T03:26:08-05:00"
+      },
       {
         "titulo": "Por qué CZ alaba a una IA que movió 37,6 millones de dólares en Kaspa KAS",
         "url": "https://es.finance.yahoo.com/noticias/cz-elogia-agente-ia-movi%C3%B3-170625834.html",
@@ -427,62 +483,6 @@
         "medio": "MT Newswires",
         "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses suben a medida que las acciones tecnológicas se disparan antes de la fecha límite para la presentación de resultados trimestrales de Nvidia.",
         "capturado": "2026-12-08T20:59:51-05:00"
-      },
-      {
-        "titulo": "Wells Fargo Investment Institute modifica metas y pronósticos bursátiles por un 2027 difícil",
-        "url": "https://es.finance.yahoo.com/noticias/wells-fargo-investment-institute-ajusta-203644718.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Wells Fargo Investment Institute ajusta sus objetivos y previsiones para los índices bursátiles ante la previsión de que 2027 sea un año complicado.",
-        "capturado": "2026-12-08T20:59:51-05:00"
-      },
-      {
-        "titulo": "Causas por las que el Banco de Inglaterra autorizó al USDC de dólar estadounidense en pruebas de valores",
-        "url": "https://es.finance.yahoo.com/noticias/banco-inglaterra-permiti%C3%B3-stablecoin-d%C3%B3lar-201505663.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Por qué el Banco de Inglaterra permitió que la stablecoin de dólar estadounidense USDC liquidara pruebas de valores del Reino Unido",
-        "capturado": "2026-12-08T20:59:51-05:00"
-      },
-      {
-        "titulo": "Volkswagen calcula gastos por 3.500 millones de euros debido a cerca de 7.500 ceses laborales",
-        "url": "https://es.finance.yahoo.com/noticias/vw-prev%C3%A9-asumir-costos-3-192038498.html",
-        "resumen": "",
-        "medio": "Bloomberg",
-        "titulo_fuente": "VW prevé asumir costos de €3.500 millones por unos 7.500 despidos",
-        "capturado": "2026-12-08T20:59:51-05:00"
-      },
-      {
-        "titulo": "Marine Le Pen anuncia el fin de los cobros bancarios excesivos en territorio francés",
-        "url": "https://es.finance.yahoo.com/noticias/marine-pen-promete-frenar-comisiones-154652727.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Marine Le Pen promete acabar con las comisiones bancarias abusivas en Francia",
-        "capturado": "2026-12-08T11:15:37-05:00"
-      },
-      {
-        "titulo": "Al 6 de diciembre, las ventas externas de trigo blando europeo subieron 6% para el periodo 2026-2027",
-        "url": "https://es.finance.yahoo.com/noticias/exportaciones-trigo-blando-ue-2026-155356854.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Las exportaciones de trigo blando de la UE entre 2026 y 2027 aumentaron un 6% al 6 de diciembre",
-        "capturado": "2026-12-08T11:15:37-05:00"
-      },
-      {
-        "titulo": "A fecha de 6 de diciembre, las compras al exterior de soja de la UE 2026/27 bajan un 9%",
-        "url": "https://es.finance.yahoo.com/noticias/importaciones-soja-2026-27-ue-155201331.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Las importaciones de soja 2026/27 de la UE se reducen un 9% al 6 de diciembre",
-        "capturado": "2026-12-08T11:15:37-05:00"
-      },
-      {
-        "titulo": "Títulos de Microsoft al alza tras iniciar sesión en EE UU tras los cinco puntos de Brad Smith",
-        "url": "https://es.finance.yahoo.com/noticias/acciones-microsoft-suben-apertura-estados-150816700.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Las acciones de Microsoft suben después de la apertura en Estados Unidos: Brad Smith explica por qué con una propuesta de 5 puntos",
-        "capturado": "2026-12-08T11:15:37-05:00"
       }
     ]
   }
