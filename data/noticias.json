@@ -1,9 +1,73 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-13T03:26:08-05:00",
-  "nuevos_en_esta_corrida": 7,
+  "actualizado": "2026-12-13T19:00:20-05:00",
+  "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Razones por las que Wall Street halla apenas un 1.3% de margen al alza en el gran ciclo de Apple",
+        "url": "https://es.finance.yahoo.com/noticias/wall-street-ve-1-3-230000011.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Por qué Wall Street ve solo 1.3% de potencial alcista en el mayor ciclo de productos de Apple",
+        "capturado": "2026-12-13T19:00:20-05:00"
+      },
+      {
+        "titulo": "Vitalik asume firme postura estilo Michael Saylor pese a arriesgar 90% en un desplome por IA",
+        "url": "https://es.finance.yahoo.com/noticias/vitalik-perder-90-apocalipsis-ia-213225824.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Vitalik podría perder 90% en un “apocalipsis” de IA, pero adopta una postura firme como Michael Saylor",
+        "capturado": "2026-12-13T19:00:20-05:00"
+      },
+      {
+        "titulo": "Cathie Wood prosigue la venta de Nvidia conforme el título retrocede su repunte del 31% de Huang",
+        "url": "https://es.finance.yahoo.com/noticias/cathie-wood-vendiendo-nvidia-acci%C3%B3n-212915829.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Cathie Wood sigue vendiendo Nvidia mientras la acción devuelve su rally del 31% impulsado por Huang",
+        "capturado": "2026-12-13T19:00:20-05:00"
+      },
+      {
+        "titulo": "Fondos de Moscú pasaron a ser 10 mil millones de dólares en Tether para una firma rusa castigada",
+        "url": "https://es.finance.yahoo.com/noticias/efectivo-mosc%C3%BA-convirti%C3%B3-10-mil-210000843.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Efectivo de Moscú se convirtió en 10 mil millones de dólares en Tether para una empresa rusa sancionada",
+        "capturado": "2026-12-13T19:00:20-05:00"
+      },
+      {
+        "titulo": "Directivo de tasas de la Fed avala el boom de la IA ligado a tipos altos y ataca los criptoactivos",
+        "url": "https://es.finance.yahoo.com/noticias/responsable-tasas-fed-defiende-auge-205551377.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Responsable de las tasas de la Fed defiende el auge de la IA que vincula a tasas más altas y critica a las criptomonedas en su lugar",
+        "capturado": "2026-12-13T19:00:20-05:00"
+      },
+      {
+        "titulo": "Títulos de SpaceX afrontan el mayor peligro en su oferta pública a la par que arriba el propulsor a Florida",
+        "url": "https://es.finance.yahoo.com/noticias/acciones-spacex-enfrentan-principal-riesgo-203048535.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Las acciones de SpaceX enfrentan el principal riesgo de IPO mientras llega el primer propulsor Starship de Elon Musk a Florida",
+        "capturado": "2026-12-13T19:00:20-05:00"
+      },
+      {
+        "titulo": "Kashkari de la Fed afirma que no observa señales de burbuja financiera en la inteligencia artificial",
+        "url": "https://es.finance.yahoo.com/noticias/kashkari-fed-ve-indicios-sector-193723819.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Kashkari de Fed dice no ve indicios de que el sector de inteligencia artificial sea una burbuja",
+        "capturado": "2026-12-13T19:00:20-05:00"
+      },
+      {
+        "titulo": "Jefe comercial anuncia que Vietnam suprimirá por completo los aranceles a bienes industriales de EE UU",
+        "url": "https://es.finance.yahoo.com/noticias/vietnam-reducir%C3%A1-cero-aranceles-productos-193416421.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Vietnam reducirá a cero los aranceles sobre los productos industriales de EEUU: jefe comercial",
+        "capturado": "2026-12-13T19:00:20-05:00"
+      },
       {
         "titulo": "Firma con 18.5 millones de dólares en fondos de usuarios afronta de repente problemas de caja",
         "url": "https://es.finance.yahoo.com/noticias/empresa-18-5-millones-d%C3%B3lares-062722221.html",
@@ -419,70 +483,6 @@
         "medio": "Reuters",
         "titulo_fuente": "Producción y exportaciones de carne de cerdo y pollo de Brasil crecerán en 2027: ABPA",
         "capturado": "2026-12-09T09:39:54-05:00"
-      },
-      {
-        "titulo": "Trafigura eleva su ganancia a un máximo de 7.630 millones de euros y entrega 7.400 millones en dividendos",
-        "url": "https://es.finance.yahoo.com/noticias/trafigura-logra-beneficio-r%C3%A9cord-8-125018107.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Trafigura dispara su beneficio a un récord de 7.630 millones de euros y reparte 7.400 millones en dividendos",
-        "capturado": "2026-12-09T09:39:54-05:00"
-      },
-      {
-        "titulo": "Un nuevo estudio cuántico de Google detalla cómo descifrar una clave de Bitcoin en 21 segundos",
-        "url": "https://es.finance.yahoo.com/noticias/21-segundos-descifrar-clave-bitcoin-130718355.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "¿21 segundos para descifrar una clave de Bitcoin? Un nuevo documento cuántico de Google explica cómo",
-        "capturado": "2026-12-09T09:39:54-05:00"
-      },
-      {
-        "titulo": "Las declaraciones que motivan la especulación sobre la actividad reciente de Satoshi Nakamoto",
-        "url": "https://es.finance.yahoo.com/noticias/satoshi-nakamoto-activo-d%C3%ADas-recientes-130000046.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "¿Estuvo Satoshi Nakamoto activo en días recientes? Las afirmaciones detrás de la especulación",
-        "capturado": "2026-12-09T09:39:54-05:00"
-      },
-      {
-        "titulo": "Trump pide frenar alza de tasas con probabilidades en cien por ciento el día del fallo",
-        "url": "https://es.finance.yahoo.com/noticias/trump-exige-suban-tasas-probabilidades-005430064.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Trump exige que no suban las tasas mientras las probabilidades llegan al 100% en el día de la decisión",
-        "capturado": "2026-12-08T20:59:51-05:00"
-      },
-      {
-        "titulo": "Experto de Bloomberg avisa que el bitcóin causaría un desplome mayor en oro y acciones",
-        "url": "https://es.finance.yahoo.com/noticias/analista-bloomberg-advierte-bitcoin-provocar-004942981.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Analista de Bloomberg advierte que Bitcoin podría provocar una caída más amplia en el oro y las acciones",
-        "capturado": "2026-12-08T20:59:51-05:00"
-      },
-      {
-        "titulo": "Podría caer XRP de nuevo pues un dato clave de liquidez llega al piso de 2019",
-        "url": "https://es.finance.yahoo.com/noticias/xrp-desplomarse-indicador-clave-liquidez-235142222.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "¿Podría XRP desplomarse otra vez? Un indicador clave de liquidez acaba de alcanzar su nivel más bajo desde 2019",
-        "capturado": "2026-12-08T20:59:51-05:00"
-      },
-      {
-        "titulo": "Lundin Gold revela sus proyecciones de extracción para el año 2027",
-        "url": "https://es.finance.yahoo.com/noticias/lundin-gold-anuncia-previsiones-producci%C3%B3n-222242520.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Lundin Gold anuncia sus previsiones de producción para 2027.",
-        "capturado": "2026-12-08T20:59:51-05:00"
-      },
-      {
-        "titulo": "Bolsas de EE UU repuntan por auge tecnológico previo a los resultados trimestrales de Nvidia",
-        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-suben-220543507.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses suben a medida que las acciones tecnológicas se disparan antes de la fecha límite para la presentación de resultados trimestrales de Nvidia.",
-        "capturado": "2026-12-08T20:59:51-05:00"
       }
     ]
   }
