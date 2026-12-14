@@ -1,9 +1,73 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-13T19:00:20-05:00",
+  "actualizado": "2026-12-14T09:42:34-05:00",
   "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Filial de Ecopetrol informa dos ataques contra los oleoductos Bicentenario y Caño Limón-Coveñas",
+        "url": "https://es.finance.yahoo.com/noticias/filial-colombiano-ecopetrol-reporta-atentados-141710062.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Filial de colombiano Ecopetrol reporta dos atentados a oleoductos Bicentenario y Caño Limón-Coveñas",
+        "capturado": "2026-12-14T09:42:34-05:00"
+      },
+      {
+        "titulo": "Futuros accionarios de EE. UU. suben levemente antes de abrir tras evaluar la caída por IA",
+        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-futuros-acciones-estadounidenses-suben-135249063.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Actualización: Los futuros de las acciones estadounidenses suben ligeramente antes de la apertura mientras los operadores evalúan la caída relacionada con la IA de la semana pasada.",
+        "capturado": "2026-12-14T09:42:34-05:00"
+      },
+      {
+        "titulo": "ETFs repuntan y futuros accionarios muestran cifras mixtas al abrir el lunes por rebote global",
+        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-suben-futuros-133033361.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Los fondos cotizados en bolsa suben, los futuros de renta variable presentan resultados mixtos antes de la apertura del lunes en medio de la recuperación de las bolsas mundiales.",
+        "capturado": "2026-12-14T09:42:34-05:00"
+      },
+      {
+        "titulo": "MicroStrategy adquiere más Bitcoin bajo los 48.000 dólares pese a un déficit contable de 24 mil millones",
+        "url": "https://es.finance.yahoo.com/noticias/microstrategy-compra-bitcoin-debajo-48-130910416.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "MicroStrategy compra más Bitcoin por debajo de 48.000 dólares a pesar de una pérdida contable de 24 mil millones de dólares",
+        "capturado": "2026-12-14T09:42:34-05:00"
+      },
+      {
+        "titulo": "Bank of America proyecta un fuerte 2027 para Airbus gracias al incremento en su fabricación",
+        "url": "https://es.finance.yahoo.com/noticias/bank-of-america-prev%C3%A9-s%C3%B3lido-130406120.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Bank of America prevé un \"sólido\" año 2027 para Airbus en medio del aumento de la producción.",
+        "capturado": "2026-12-14T09:42:34-05:00"
+      },
+      {
+        "titulo": "Acciones de EE. UU. al alza en preapertura tras evaluar la baja por IA de la semana anterior",
+        "url": "https://es.finance.yahoo.com/noticias/futuros-acciones-estadounidenses-suben-ligeramente-125739803.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Los futuros de las acciones estadounidenses suben ligeramente antes de la apertura, mientras los operadores evalúan la caída de la semana pasada relacionada con la IA.",
+        "capturado": "2026-12-14T09:42:34-05:00"
+      },
+      {
+        "titulo": "Divisa europea retrocede ante dólar, libra y yen por líos de deuda en la Unión Europea",
+        "url": "https://es.finance.yahoo.com/noticias/euro-cae-frente-principales-divisas-112138785.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "El euro cae frente a al dólar, la libra y el yen por los problemas de deuda en la UE",
+        "capturado": "2026-12-14T09:42:34-05:00"
+      },
+      {
+        "titulo": "Inversionistas surcoreanos poseen 49.9 mil millones de dólares en activos digitales",
+        "url": "https://es.finance.yahoo.com/noticias/surcoreanos-49-9-mil-millones-123624052.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Los surcoreanos tienen 49.9 mil millones de dólares en criptomonedas: ¿quiénes son los mayores inversores?",
+        "capturado": "2026-12-14T09:42:34-05:00"
+      },
       {
         "titulo": "Razones por las que Wall Street halla apenas un 1.3% de margen al alza en el gran ciclo de Apple",
         "url": "https://es.finance.yahoo.com/noticias/wall-street-ve-1-3-230000011.html",
@@ -419,70 +483,6 @@
         "medio": "BeInCrypto",
         "titulo_fuente": "Mientras los ETF cripto sufren salidas, un fondo acaba de absorber el 1.66% de la capitalización de mercado de su activo",
         "capturado": "2026-12-10T00:29:40-05:00"
-      },
-      {
-        "titulo": "Experto que anticipó el desplome de Bitcoin a 40.000 dólares revela su proyección hacia 160.000 dólares",
-        "url": "https://es.finance.yahoo.com/noticias/analista-cripto-predijo-a%C3%B1o-anticipaci%C3%B3n-003744764.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Analista cripto que predijo con un año de anticipación la caída del precio de Bitcoin (BTC) a 40.000 dólares comparte su hoja de ruta hacia 160.000 dólares",
-        "capturado": "2026-12-10T00:29:40-05:00"
-      },
-      {
-        "titulo": "Nueva ley francesa castiga la privacidad en criptomonedas con 5 años de prisión y 375.000 euros",
-        "url": "https://es.finance.yahoo.com/noticias/tu-privacidad-cripto-costarte-375-230000517.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Tu privacidad cripto podría costarte 375.000 euros y 5 años de cárcel bajo la nueva ley de Francia",
-        "capturado": "2026-12-10T00:29:40-05:00"
-      },
-      {
-        "titulo": "Histórico trimestre de Broadcom genera dudas sobre su meta de 115 mil millones de dólares en IA",
-        "url": "https://es.finance.yahoo.com/noticias/trimestre-r%C3%A9cord-broadcom-deja-duda-230000911.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Por qué el trimestre récord de Broadcom deja en duda su objetivo de 115 mil millones de dólares en IA",
-        "capturado": "2026-12-10T00:29:40-05:00"
-      },
-      {
-        "titulo": "Los ETF y los futuros accionarios caen previo a la apertura del miércoles antes del anuncio de la Fed",
-        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-futuros-renta-142048368.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Los fondos cotizados en bolsa y los futuros de renta variable bajan antes de la apertura del mercado el miércoles, previo a la decisión de política monetaria de la Reserva Federal.",
-        "capturado": "2026-12-09T09:39:54-05:00"
-      },
-      {
-        "titulo": "Uzbekistán aportará recursos al fondo AIF del Banco Mundial a partir del año 2028",
-        "url": "https://es.finance.yahoo.com/noticias/uzbekist%C3%A1n-donante-fondo-aif-banco-140513438.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Uzbekistán será donante del fondo de la AIF del Banco Mundial desde 2028",
-        "capturado": "2026-12-09T09:39:54-05:00"
-      },
-      {
-        "titulo": "Los futuros de acciones en EE. UU. descienden en la preapertura esperando la tasa de la Fed y a Nvidia",
-        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-futuros-acciones-estadounidenses-caen-140017988.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Actualización: Los futuros de las acciones estadounidenses caen antes de la apertura del mercado mientras los operadores esperan la decisión de la Reserva Federal sobre las tasas de interés y el informe trimestral retrasado de Nvidia.",
-        "capturado": "2026-12-09T09:39:54-05:00"
-      },
-      {
-        "titulo": "La Unión Europea posterga su fallo sobre compras de miel y aves brasileñas",
-        "url": "https://es.finance.yahoo.com/noticias/ue-aplaza-decisi%C3%B3n-importaciones-aves-134647718.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "UE aplaza decisión sobre importaciones de aves de corral y miel procedentes de Brasil",
-        "capturado": "2026-12-09T09:39:54-05:00"
-      },
-      {
-        "titulo": "ABPA proyecta aumento en la producción y ventas externas de carne avícola y porcina de Brasil para 2027",
-        "url": "https://es.finance.yahoo.com/noticias/producci%C3%B3n-exportaciones-carne-cerdo-pollo-133451478.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Producción y exportaciones de carne de cerdo y pollo de Brasil crecerán en 2027: ABPA",
-        "capturado": "2026-12-09T09:39:54-05:00"
       }
     ]
   }
