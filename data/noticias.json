@@ -1,9 +1,73 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-14T09:42:34-05:00",
+  "actualizado": "2026-12-15T06:51:42-05:00",
   "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Una entidad cooperativa vienesa ya supera a JPMorgan en el sector cripto",
+        "url": "https://es.finance.yahoo.com/noticias/banco-cooperativo-viena-supera-jpmorgan-112315426.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Un banco cooperativo de Viena ahora supera a JPMorgan en la banca cripto",
+        "capturado": "2026-12-15T06:51:42-05:00"
+      },
+      {
+        "titulo": "Redsys de España asegura que un ciberataque impactó medio millón de tarjetas",
+        "url": "https://es.finance.yahoo.com/noticias/espa%C3%B1ola-redsys-ciberataque-afect%C3%B3-500-110817895.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "La española Redsys dice que un ciberataque afectó a 500.000 tarjetas bancarias",
+        "capturado": "2026-12-15T06:51:42-05:00"
+      },
+      {
+        "titulo": "La tecnología de manejo asistido de Tesla recibe aprobación en toda la UE",
+        "url": "https://es.finance.yahoo.com/noticias/sistema-conducci%C3%B3n-asistida-tesla-obtiene-110329616.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "El sistema de conducción asistida de Tesla obtiene la homologación en toda la UE",
+        "capturado": "2026-12-15T06:51:42-05:00"
+      },
+      {
+        "titulo": "Vlad Tenev, líder de Robinhood, obsequia acciones de HOOD por 69 millones de dólares",
+        "url": "https://es.finance.yahoo.com/noticias/ceo-robinhood-vlad-tenev-regala-105354928.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "El CEO de Robinhood, Vlad Tenev, regala acciones de HOOD por 69 millones de dólares",
+        "capturado": "2026-12-15T06:51:42-05:00"
+      },
+      {
+        "titulo": "Arabia Saudita afirma que OPEP+ fijará cuotas al resolverse temas de seguridad",
+        "url": "https://es.finance.yahoo.com/noticias/arabia-saudita-opep-fijar%C3%A1-cuotas-104937240.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Arabia Saudita dice que OPEP+ fijará cuotas de producción cuando se resuelvan problemas de seguridad",
+        "capturado": "2026-12-15T06:51:42-05:00"
+      },
+      {
+        "titulo": "Petróleo cae por temores de sobreoferta, a pesar de la reducción de bombeo saudí",
+        "url": "https://es.finance.yahoo.com/noticias/crudo-baja-preocupaciones-excedente-pese-102229541.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Crudo baja por preocupaciones sobre excedente, pese a recorte de producción saudí",
+        "capturado": "2026-12-15T06:51:42-05:00"
+      },
+      {
+        "titulo": "Por qué Litecoin resiste mejor que Bitcoin durante diciembre",
+        "url": "https://es.finance.yahoo.com/noticias/litecoin-mantiene-bitcoin-diciembre-095725875.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "¿Por qué Litecoin se mantiene mejor que Bitcoin en diciembre?",
+        "capturado": "2026-12-15T06:51:42-05:00"
+      },
+      {
+        "titulo": "Blanca Juti: Por qué la estética trasciende lo superficial para ser bienestar y cultura",
+        "url": "https://es.finance.yahoo.com/noticias/blanca-juti-belleza-all%C3%A1-superficial-171244648.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Blanca Juti: Por qué la belleza va más allá de lo superficial y se convierte en salud y cultura",
+        "capturado": "2026-12-15T06:51:42-05:00"
+      },
       {
         "titulo": "Filial de Ecopetrol informa dos ataques contra los oleoductos Bicentenario y Caño Limón-Coveñas",
         "url": "https://es.finance.yahoo.com/noticias/filial-colombiano-ecopetrol-reporta-atentados-141710062.html",
@@ -419,70 +483,6 @@
         "medio": "MT Newswires",
         "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses caen a medida que la inflación subyacente respalda la postura restrictiva de la Fed, mientras que se detiene la construcción de centros de datos en Virginia Occidental.",
         "capturado": "2026-12-10T16:14:49-05:00"
-      },
-      {
-        "titulo": "Arranca la gran transformación formal de las criptomonedas estables en EE. UU., pero persiste la duda bancaria",
-        "url": "https://es.finance.yahoo.com/noticias/cambio-oficial-stablecoins-estados-unidos-184534056.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "El mayor cambio oficial de las stablecoins en Estados Unidos está en marcha, pero los bancos aún enfrentan una incógnita",
-        "capturado": "2026-12-10T16:14:49-05:00"
-      },
-      {
-        "titulo": "Los fondos cotizados en bolsa descienden al bajar las acciones de Estados Unidos pasada la tarde",
-        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-bajan-medida-181635823.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Los fondos cotizados en bolsa bajan a medida que las acciones estadounidenses caen después del mediodía.",
-        "capturado": "2026-12-10T16:14:49-05:00"
-      },
-      {
-        "titulo": "Entidad de minería de Chile quiere castigar a Codelco por un suceso fatal de 2025 según papel",
-        "url": "https://es.finance.yahoo.com/noticias/regulador-minero-chileno-busca-sancionar-175644523.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Regulador minero chileno busca sancionar a Codelco por accidente fatal de 2025: documento",
-        "capturado": "2026-12-10T16:14:49-05:00"
-      },
-      {
-        "titulo": "Rumores bursátiles: Comentan que la Eurocámara aplazará la votación del mercado de carbono a inicios de 2027",
-        "url": "https://es.finance.yahoo.com/noticias/rumores-mercado-parlamento-europeo-pospondr%C3%A1-052147622.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Rumores del mercado: Se dice que el Parlamento Europeo pospondrá la votación sobre la reforma del mercado de carbono hasta principios de 2027.",
-        "capturado": "2026-12-10T00:29:40-05:00"
-      },
-      {
-        "titulo": "Trump afirma que la Fed arruina la economía por alza de tasas y Bitcoin sigue cerca de 50.000 dólares",
-        "url": "https://es.finance.yahoo.com/noticias/trump-fed-matando-econom%C3%ADa-subida-040000833.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Trump dice que la Fed está matando la economía tras subida de tasas, mientras Bitcoin se mantiene cerca de 50.000 dólares",
-        "capturado": "2026-12-10T00:29:40-05:00"
-      },
-      {
-        "titulo": "Bolsas de Asia suben y futuros de EE. UU. bajan tras alza de la Fed: ¿seguirá el rally de chips?",
-        "url": "https://es.finance.yahoo.com/noticias/acciones-asi%C3%A1ticas-suben-futuros-estados-030500479.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Acciones asiáticas suben mientras futuros de Estados Unidos caen tras alza de la Fed: ¿se mantendrá el rally de chips?",
-        "capturado": "2026-12-10T00:29:40-05:00"
-      },
-      {
-        "titulo": "Al rebasar Bitcoin los 50.000 dólares, las posiciones largas se aproximan a máximos históricos",
-        "url": "https://es.finance.yahoo.com/noticias/bitcoin-supera-50-000-d%C3%B3lares-022800080.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Mientras Bitcoin supera los 50 000 dólares, las posiciones largas se acercan a máximos históricos",
-        "capturado": "2026-12-10T00:29:40-05:00"
-      },
-      {
-        "titulo": "Fondo absorbe el 1,66% de capitalización de su activo mientras ETF cripto registran salidas",
-        "url": "https://es.finance.yahoo.com/noticias/etf-cripto-sufren-salidas-fondo-015255583.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Mientras los ETF cripto sufren salidas, un fondo acaba de absorber el 1.66% de la capitalización de mercado de su activo",
-        "capturado": "2026-12-10T00:29:40-05:00"
       }
     ]
   }
