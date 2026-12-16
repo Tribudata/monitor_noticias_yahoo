@@ -1,9 +1,73 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-15T06:51:42-05:00",
+  "actualizado": "2026-12-16T00:37:32-05:00",
   "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Bloomberg afirma que ciertos inversores antiguos de Bitcoin ya están cansados",
+        "url": "https://es.finance.yahoo.com/noticias/bloomberg-creyentes-bitcoin-tiempo-suficiente-050323297.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Bloomberg dice que algunos creyentes de Bitcoin de hace tiempo ya han tenido suficiente",
+        "capturado": "2026-12-16T00:37:32-05:00"
+      },
+      {
+        "titulo": "El significado de un mínimo de 79 años laboral para la historia de la productividad de la IA",
+        "url": "https://es.finance.yahoo.com/noticias/significa-m%C3%ADnimo-79-a%C3%B1os-participaci%C3%B3n-050000473.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Lo que significa un mínimo de 79 años en la participación de los trabajadores para la historia de la productividad de la IA",
+        "capturado": "2026-12-16T00:37:32-05:00"
+      },
+      {
+        "titulo": "Mike Wilson de Morgan Stanley aconseja comprar al bajar mientras el tono duro de la Fed llega al pico",
+        "url": "https://es.finance.yahoo.com/noticias/mike-wilson-morgan-stanley-compres-040000187.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Mike Wilson de Morgan Stanley dice que compres en la caída mientras la postura agresiva de la Fed alcanza su punto máximo",
+        "capturado": "2026-12-16T00:37:32-05:00"
+      },
+      {
+        "titulo": "El S&P 500 se halla a 48 puntos de cerrar en negativo a dos meses de su techo histórico",
+        "url": "https://es.finance.yahoo.com/noticias/s-p-500-48-puntos-033000542.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "El S&P 500 está a 48 puntos de un año en rojo, dos meses después de su máximo histórico",
+        "capturado": "2026-12-16T00:37:32-05:00"
+      },
+      {
+        "titulo": "La reaparición de la ballena con un largo de Bitcoin por 68 millones de dólares pese a perder 34 millones",
+        "url": "https://es.finance.yahoo.com/noticias/retorno-ballena-long-bitcoin-68-024500244.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "El retorno de la ballena con un long de Bitcoin de 68 millones de dólares, a pesar de pérdidas de 34 millones de dólares",
+        "capturado": "2026-12-16T00:37:32-05:00"
+      },
+      {
+        "titulo": "Demora de salida llega a 26 días para los validadores de Ethereum y la solución tardará",
+        "url": "https://es.finance.yahoo.com/noticias/stakers-ethereum-enfrentan-espera-salida-022649005.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Stakers de Ethereum enfrentan una espera de salida de 26 días y la solución no llegará a tiempo",
+        "capturado": "2026-12-16T00:37:32-05:00"
+      },
+      {
+        "titulo": "Títulos del Tesoro superan a las acciones y la ratio del S&P 500 toca fondo desde junio",
+        "url": "https://es.finance.yahoo.com/noticias/bonos-tesoro-superan-acciones-relaci%C3%B3n-020000482.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Los bonos del Tesoro superan a las acciones mientras la relación del S&P 500 alcanza su nivel más bajo desde junio",
+        "capturado": "2026-12-16T00:37:32-05:00"
+      },
+      {
+        "titulo": "Fondos cotizados de Bitcoin acumulan 50 mil millones en aportes netos pese a baja del 65%",
+        "url": "https://es.finance.yahoo.com/noticias/etf-bitcoin-mantienen-50-mil-011319615.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Los ETF de Bitcoin mantienen 50 mil millones de dólares en entradas netas a pesar de una caída del 65%",
+        "capturado": "2026-12-16T00:37:32-05:00"
+      },
       {
         "titulo": "Una entidad cooperativa vienesa ya supera a JPMorgan en el sector cripto",
         "url": "https://es.finance.yahoo.com/noticias/banco-cooperativo-viena-supera-jpmorgan-112315426.html",
@@ -419,70 +483,6 @@
         "medio": "Euronews",
         "titulo_fuente": "Stellantis cancela la venta de una fábrica canadiense tras apoyo financiero del Gobierno",
         "capturado": "2026-12-11T06:01:42-05:00"
-      },
-      {
-        "titulo": "Causas en Estados Unidos explican el desplome de la bolsa de valores japonesa",
-        "url": "https://es.finance.yahoo.com/noticias/cay%C3%B3-mercado-valores-jap%C3%B3n-respuesta-073442278.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "¿Por qué cayó el mercado de valores de Japón? La respuesta comienza en Estados Unidos",
-        "capturado": "2026-12-11T06:01:42-05:00"
-      },
-      {
-        "titulo": "Ataques cibernéticos regionales obligan al banco central neozelandés a apagar su sitio web",
-        "url": "https://es.finance.yahoo.com/noticias/banco-central-zelanda-cierra-web-070819325.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "El banco central de Nueva Zelanda cierra su web en medio de una ola de ciberataques en la región",
-        "capturado": "2026-12-11T06:01:42-05:00"
-      },
-      {
-        "titulo": "Grecia encabeza el costo de sufragar gastos imprevistos en territorio europeo",
-        "url": "https://es.finance.yahoo.com/noticias/grecia-pa%C3%ADs-europeo-poblaci%C3%B3n-cubre-050712880.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Gastos imprevistos en Europa: Grecia es donde más cuesta pagarlos",
-        "capturado": "2026-12-11T06:01:42-05:00"
-      },
-      {
-        "titulo": "Senado brasileño avala plan de ajuste fiscal que regresa a Diputados para un nuevo examen",
-        "url": "https://es.finance.yahoo.com/noticias/senado-brasil-aprueba-proyecto-ajuste-205425521.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Senado de Brasil aprueba proyecto de ajuste fiscal, que vuelve a Diputados para segunda revisión",
-        "capturado": "2026-12-10T16:14:49-05:00"
-      },
-      {
-        "titulo": "Huang informa a congresistas estadounidenses que Nvidia endurecerá restricciones a chips de IA en China",
-        "url": "https://es.finance.yahoo.com/noticias/huang-legisladores-eeuu-nvidia-reforzar%C3%A1-202400294.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Huang dice a legisladores EEUU que Nvidia reforzará controles sobre acceso de China a chips de IA",
-        "capturado": "2026-12-10T16:14:49-05:00"
-      },
-      {
-        "titulo": "JPMorgan excluye al Bitcoin de su proyección a 2027 tras insinuar antes que superaría al oro",
-        "url": "https://es.finance.yahoo.com/noticias/jpmorgan-deja-bitcoin-pron%C3%B3stico-2027-200000421.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "JPMorgan deja fuera a Bitcoin de su pronóstico para 2027, pocas semanas después de sugerir que superaría al oro",
-        "capturado": "2026-12-10T16:14:49-05:00"
-      },
-      {
-        "titulo": "Títulos de IBM bajan 3% pese a meta cuántica de 30 mil millones de dólares",
-        "url": "https://es.finance.yahoo.com/noticias/acciones-ibm-caen-3-objetivo-195403558.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Las acciones de IBM caen 3% a pesar de objetivo cuántico de 30 mil millones de dólares",
-        "capturado": "2026-12-10T16:14:49-05:00"
-      },
-      {
-        "titulo": "Bolsas de EE. UU. retroceden por inflación subyacente y pausa en obras de centros de datos en Virginia Occidental",
-        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-caen-192646728.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses caen a medida que la inflación subyacente respalda la postura restrictiva de la Fed, mientras que se detiene la construcción de centros de datos en Virginia Occidental.",
-        "capturado": "2026-12-10T16:14:49-05:00"
       }
     ]
   }
