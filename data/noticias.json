@@ -1,9 +1,73 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-16T11:45:10-05:00",
+  "actualizado": "2026-12-16T18:20:02-05:00",
   "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Wall Street sube por alza de fabricantes de chips ante mayores tasas de bonos y fortalecimiento del dólar",
+        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-avanzan-215733262.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses avanzan gracias al repunte de los fabricantes de chips en medio del aumento de los rendimientos de los bonos del Tesoro y la apreciación del dólar.",
+        "capturado": "2026-12-16T18:20:02-05:00"
+      },
+      {
+        "titulo": "Carney señala que Canadá y EE UU dialogarán sobre pacto comercial en los próximos días",
+        "url": "https://es.finance.yahoo.com/noticias/carney-afirma-canad%C3%A1-eeuu-mantendr%C3%A1n-212342246.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Carney afirma que Canadá y EEUU mantendrán conversaciones sobre acuerdo comercial los próximos días",
+        "capturado": "2026-12-16T18:20:02-05:00"
+      },
+      {
+        "titulo": "Bitcoin y Nvidia alcanzan máximos históricos con un único precedente recordado por los inversores",
+        "url": "https://es.finance.yahoo.com/noticias/bitcoin-nvidia-registran-cifras-hist%C3%B3ricas-211006213.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Bitcoin y Nvidia registran cifras históricas, con solo un precedente que los inversores recuerdan",
+        "capturado": "2026-12-16T18:20:02-05:00"
+      },
+      {
+        "titulo": "Parlamento argentino avala la suspensión de primarias impulsada por Milei",
+        "url": "https://es.finance.yahoo.com/noticias/congreso-argentino-aprueba-suspensi%C3%B3n-primarias-203811872.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Congreso argentino aprueba suspensión de primarias propuesta por Milei",
+        "capturado": "2026-12-16T18:20:02-05:00"
+      },
+      {
+        "titulo": "Acciones de Stellantis bajan 9% en Milán por reportes de demora en pagos a proveedores",
+        "url": "https://es.finance.yahoo.com/noticias/stellantis-cae-9-bolsa-mil%C3%A1n-182844969.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Stellantis cae un 9% en la Bolsa de Milán tras las informaciones de retrasos en los pagos a proveedores",
+        "capturado": "2026-12-16T18:20:02-05:00"
+      },
+      {
+        "titulo": "Retornan fallas de seguridad en Bybit por brecha en pasarela de pagos que reveló información de clientes",
+        "url": "https://es.finance.yahoo.com/noticias/vuelven-problemas-seguridad-bybit-filtraci%C3%B3n-200816945.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Vuelven los problemas de seguridad en Bybit tras una filtración en el procesador de tarjetas que expuso datos de usuarios",
+        "capturado": "2026-12-16T18:20:02-05:00"
+      },
+      {
+        "titulo": "Secretario del Tesoro de EE UU confía en que la Fed evite excesos en el incremento de tipos de interés",
+        "url": "https://es.finance.yahoo.com/noticias/secretario-tesoro-eeuu-espera-reserva-195821914.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Secretario Tesoro EEUU espera que a la Reserva Federal no se le pase la mano con las alzas de tasas",
+        "capturado": "2026-12-16T18:20:02-05:00"
+      },
+      {
+        "titulo": "Molinos harineros de Brasil afrontan problemas logísticos al tiempo que las compras externas llegan a máximo",
+        "url": "https://es.finance.yahoo.com/noticias/molinos-harineros-brasil-enfrentan-crisis-195317533.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Molinos harineros Brasil se enfrentan a crisis logística mientras importaciones alcanzan niveles récord",
+        "capturado": "2026-12-16T18:20:02-05:00"
+      },
       {
         "titulo": "Superávit comercial argentino se mantiene sólido",
         "url": "https://es.finance.yahoo.com/noticias/balanza-comercial-argentina-sostiene-firme-155326107.html",
@@ -419,70 +483,6 @@
         "medio": "BeInCrypto",
         "titulo_fuente": "¿Por qué Arthur Hayes está comprando altcoins días después de un aumento de la tasa de la Fed?",
         "capturado": "2026-12-12T14:57:27-05:00"
-      },
-      {
-        "titulo": "Usarán criptomonedas los agentes de inteligencia artificial? El caso de Brian Armstrong y Coinbase",
-        "url": "https://es.finance.yahoo.com/noticias/agentes-ia-pagar%C3%A1n-bitcoin-caso-081615186.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "¿Alguna vez los agentes de IA pagarán en Bitcoin? El caso de Brian Armstrong vs. los datos de Coinbase",
-        "capturado": "2026-12-12T14:57:27-05:00"
-      },
-      {
-        "titulo": "Por qué Goldman sacó su fondo de Bitcoin Boomer Candy, según analista de Bloomberg",
-        "url": "https://es.finance.yahoo.com/noticias/goldman-elimin%C3%B3-fondo-bitcoin-boomer-064519321.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "¿Por qué Goldman eliminó su fondo de Bitcoin “Boomer Candy”? Un analista de Bloomberg opina",
-        "capturado": "2026-12-12T14:57:27-05:00"
-      },
-      {
-        "titulo": "Fabricante solar de SpaceX con potencial bursátil del 80 por ciento según Deutsche Bank",
-        "url": "https://es.finance.yahoo.com/noticias/proveedor-solar-spacex-deutsche-bank-061000792.html",
-        "resumen": "",
-        "medio": "Estrategias de inversión",
-        "titulo_fuente": "El proveedor solar de SpaceX al que Deutsche Bank da un potencial del 80% en bolsa",
-        "capturado": "2026-12-12T14:57:27-05:00"
-      },
-      {
-        "titulo": "Waller apoya alza de tasas en enero tras eliminar correo de Trump pidiendo recortes",
-        "url": "https://es.finance.yahoo.com/noticias/waller-respalda-aumento-tasas-enero-220000052.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Waller respalda un aumento de tasas en enero tras borrar el correo de Trump que pedía recortes",
-        "capturado": "2026-12-11T23:25:26-05:00"
-      },
-      {
-        "titulo": "China permite a plantas cárnicas de Minerva y MBRF exportar al territorio chino",
-        "url": "https://es.finance.yahoo.com/noticias/china-autoriza-plantas-c%C3%A1rnicas-minerva-215122919.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "China autoriza a plantas cárnicas de Minerva y MBRF a exportar al país",
-        "capturado": "2026-12-11T23:25:26-05:00"
-      },
-      {
-        "titulo": "Bolsas de EE. UU. bajan por financiación de centros de datos y postura restrictiva de la Fed",
-        "url": "https://es.finance.yahoo.com/noticias/%C3%ADndices-burs%C3%A1tiles-estadounidenses-caen-semana-214439948.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Los índices bursátiles estadounidenses caen esta semana debido a los problemas de financiación de los centros de datos en medio del giro más restrictivo de la Reserva Federal y la elevada inflación subyacente.",
-        "capturado": "2026-12-11T23:25:26-05:00"
-      },
-      {
-        "titulo": "Bolsas muestran desempeño mixto impulsadas por alzas en tecnología y servicios de comunicación",
-        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-presentan-resultados-212145163.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Actualización: Los índices bursátiles presentan resultados mixtos en medio de ganancias en los sectores de tecnología y servicios de comunicación.",
-        "capturado": "2026-12-11T23:25:26-05:00"
-      },
-      {
-        "titulo": "Donación de 2300 millones de dólares de Anthropic a niños en EE. UU. difiere de SpaceX en costo",
-        "url": "https://es.finance.yahoo.com/noticias/regalo-2-3-mil-millones-210000380.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "El regalo de 2.3 mil millones de dólares de Anthropic para niños en Estados Unidos es diferente al de SpaceX en un aspecto costoso",
-        "capturado": "2026-12-11T23:25:26-05:00"
       }
     ]
   }
