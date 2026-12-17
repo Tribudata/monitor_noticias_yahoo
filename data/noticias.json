@@ -1,9 +1,73 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-16T22:25:14-05:00",
-  "nuevos_en_esta_corrida": 7,
+  "actualizado": "2026-12-17T05:19:22-05:00",
+  "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Pekín habilita indagaciones sobre ayudas foráneas a firmas comunitarias",
+        "url": "https://es.finance.yahoo.com/noticias/china-abre-puerta-investigaciones-subsidios-095158544.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "China abre la puerta a investigaciones sobre subsidios extranjeros a empresas de la UE",
+        "capturado": "2026-12-17T05:19:22-05:00"
+      },
+      {
+        "titulo": "Pekín afirma que China y Estados Unidos buscarán extender la tregua comercial",
+        "url": "https://es.finance.yahoo.com/noticias/china-eeuu-trabajar%C3%A1n-prorrogar-tregua-095002409.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "China y EEUU trabajarán para prorrogar la tregua comercial, según Pekín",
+        "capturado": "2026-12-17T05:19:22-05:00"
+      },
+      {
+        "titulo": "Tres altcoins repuntan con fuerza al entrar en Upbit y una salta un 140%",
+        "url": "https://es.finance.yahoo.com/noticias/3-altcoins-suben-fuerza-listado-094302251.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "3 altcoins suben con fuerza tras su listado en Upbit y una se dispara un 140%",
+        "capturado": "2026-12-17T05:19:22-05:00"
+      },
+      {
+        "titulo": "El Banco Central Europeo elevará los tipos al 2.75% en su tercer incremento y el euro decae",
+        "url": "https://es.finance.yahoo.com/noticias/bce-subir%C3%A1-tasas-2-75-092501223.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "El BCE subirá las tasas al 2.75% en la tercera alza mientras el euro se debilita",
+        "capturado": "2026-12-17T05:19:22-05:00"
+      },
+      {
+        "titulo": "Grandes inversores de XRP caen a mínimos de 2020 en Binance. ¿Quién queda para comprar?",
+        "url": "https://es.finance.yahoo.com/noticias/ballenas-xrp-retroceden-niveles-2020-090000720.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Ballenas de XRP retroceden a niveles de 2020 en Binance. ¿Quién queda para comprar?",
+        "capturado": "2026-12-17T05:19:22-05:00"
+      },
+      {
+        "titulo": "Circle encabeza las stablecoins mas se rezaga ante competidores donde el USDC muestra uso real",
+        "url": "https://es.finance.yahoo.com/noticias/circle-lidera-stablecoins-queda-atr%C3%A1s-083309864.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Circle lidera las stablecoins pero queda atrás frente a sus rivales en donde USDC realmente se está utilizando",
+        "capturado": "2026-12-17T05:19:22-05:00"
+      },
+      {
+        "titulo": "Mandatarios europeos ratifican la designacion de Hernandez de Cos al frente del BCE",
+        "url": "https://es.finance.yahoo.com/noticias/l%C3%ADderes-ue-confirman-nombramiento-hern%C3%A1ndez-073821934.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Los líderes de la UE confirman el nombramiento de Hernández de Cos como presidente del BCE",
+        "capturado": "2026-12-17T05:19:22-05:00"
+      },
+      {
+        "titulo": "La capitulacion de Bitcoin enfrenta un dilema inflacionario ausente en 2018, senala Cowen",
+        "url": "https://es.finance.yahoo.com/noticias/capitulaci%C3%B3n-bitcoin-problema-inflaci%C3%B3n-2018-080000867.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Esta capitulación de Bitcoin tiene un problema de inflación que en 2018 no existía, dice Cowen",
+        "capturado": "2026-12-17T05:19:22-05:00"
+      },
       {
         "titulo": "Prueba de 1.1 millones de BTC desafía la tesis de Benjamin Cowen sobre Bitcoin sin líder",
         "url": "https://es.finance.yahoo.com/noticias/argumento-benjamin-cowen-bitcoin-ceo-030308452.html",
@@ -419,70 +483,6 @@
         "medio": "BeInCrypto",
         "titulo_fuente": "Responsable de las tasas de la Fed defiende el auge de la IA que vincula a tasas más altas y critica a las criptomonedas en su lugar",
         "capturado": "2026-12-13T19:00:20-05:00"
-      },
-      {
-        "titulo": "Títulos de SpaceX afrontan el mayor peligro en su oferta pública a la par que arriba el propulsor a Florida",
-        "url": "https://es.finance.yahoo.com/noticias/acciones-spacex-enfrentan-principal-riesgo-203048535.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Las acciones de SpaceX enfrentan el principal riesgo de IPO mientras llega el primer propulsor Starship de Elon Musk a Florida",
-        "capturado": "2026-12-13T19:00:20-05:00"
-      },
-      {
-        "titulo": "Kashkari de la Fed afirma que no observa señales de burbuja financiera en la inteligencia artificial",
-        "url": "https://es.finance.yahoo.com/noticias/kashkari-fed-ve-indicios-sector-193723819.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Kashkari de Fed dice no ve indicios de que el sector de inteligencia artificial sea una burbuja",
-        "capturado": "2026-12-13T19:00:20-05:00"
-      },
-      {
-        "titulo": "Jefe comercial anuncia que Vietnam suprimirá por completo los aranceles a bienes industriales de EE UU",
-        "url": "https://es.finance.yahoo.com/noticias/vietnam-reducir%C3%A1-cero-aranceles-productos-193416421.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Vietnam reducirá a cero los aranceles sobre los productos industriales de EEUU: jefe comercial",
-        "capturado": "2026-12-13T19:00:20-05:00"
-      },
-      {
-        "titulo": "Firma con 18.5 millones de dólares en fondos de usuarios afronta de repente problemas de caja",
-        "url": "https://es.finance.yahoo.com/noticias/empresa-18-5-millones-d%C3%B3lares-062722221.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Una empresa con 18.5 millones de dólares en inversiones de clientes enfrenta de repente una crisis de liquidez",
-        "capturado": "2026-12-13T03:26:08-05:00"
-      },
-      {
-        "titulo": "El vehículo eléctrico compacto se vuelve popular en Europa y eleva la disputa comercial",
-        "url": "https://es.finance.yahoo.com/noticias/coche-el%C3%A9ctrico-peque%C3%B1o-gana-popularidad-020049286.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "El coche eléctrico pequeño gana popularidad en Europa y aumenta la competencia entre fabricantes",
-        "capturado": "2026-12-13T03:26:08-05:00"
-      },
-      {
-        "titulo": "Congreso peruano avala norma para acabar minería ilegal pese a las manifestaciones",
-        "url": "https://es.finance.yahoo.com/noticias/senado-per%C3%BA-aprueba-ley-r%C3%A9gimen-211613859.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Senado de Perú aprueba ley para poner fin a un régimen de minería informal a pesar de protestas",
-        "capturado": "2026-12-13T03:26:08-05:00"
-      },
-      {
-        "titulo": "Dudoso pacto comercial entre Estados Unidos y México en el G20 con mayor presión arancelaria",
-        "url": "https://es.finance.yahoo.com/noticias/probable-acuerdo-comercial-eeuu-m%C3%A9xico-200008930.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Poco probable acuerdo comercial entre EEUU y México en el G20, mientras Washington intensifica presión arancelaria",
-        "capturado": "2026-12-13T03:26:08-05:00"
-      },
-      {
-        "titulo": "Continúa la rentabilidad del bitcóin tras tocar un piso histórico la paga a mineros",
-        "url": "https://es.finance.yahoo.com/noticias/rentable-miner%C3%ADa-bitcoin-pago-mineros-200000381.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "¿Sigue siendo rentable la minería de Bitcoin? El pago a los mineros acaba de alcanzar un mínimo histórico",
-        "capturado": "2026-12-13T03:26:08-05:00"
       }
     ]
   }
