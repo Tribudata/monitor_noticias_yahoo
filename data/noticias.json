@@ -1,9 +1,73 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-17T05:19:22-05:00",
+  "actualizado": "2026-12-17T11:48:16-05:00",
   "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "IKEA inaugurará hasta 300 locales compactos en centros comerciales europeos",
+        "url": "https://es.finance.yahoo.com/noticias/ikea-abrir%C3%A1-300-tiendas-peque%C3%B1as-145514017.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "IKEA abrirá hasta 300 tiendas pequeñas en centros comerciales de Europa",
+        "capturado": "2026-12-17T11:48:16-05:00"
+      },
+      {
+        "titulo": "Lagarde avala el incremento de tasas del BCE pero advierte sobre incertidumbre",
+        "url": "https://es.finance.yahoo.com/noticias/lagarde-defiende-subida-tipos-bce-152832848.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Lagarde defiende la subida de tipos del BCE pero alerta de una nube de incertidumbre",
+        "capturado": "2026-12-17T11:48:16-05:00"
+      },
+      {
+        "titulo": "Nvidia gana 300 mil millones de dólares tras superar audiencia de Lutnick",
+        "url": "https://es.finance.yahoo.com/noticias/nvidia-suma-300-mil-millones-151619784.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Nvidia suma 300 mil millones de dólares después de que la audiencia de Lutnick disipa un temor clave sobre chips en China",
+        "capturado": "2026-12-17T11:48:16-05:00"
+      },
+      {
+        "titulo": "Un reloj de 10 mil millones de dólares desafía la estrategia de Bitcoin de MicroStrategy",
+        "url": "https://es.finance.yahoo.com/noticias/reloj-10-mil-millones-d%C3%B3lares-150000220.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Un reloj de 10 mil millones de dólares avanza en contra del plan de Bitcoin de MicroStrategy",
+        "capturado": "2026-12-17T11:48:16-05:00"
+      },
+      {
+        "titulo": "La libra baja y Bitcoin y oro fluctúan tras distanciamiento del Banco de Inglaterra de la Fed",
+        "url": "https://es.finance.yahoo.com/noticias/libra-cae-bitcoin-oro-oscilan-144030577.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "La libra cae y Bitcoin y el oro oscilan después de que el Banco de Inglaterra se aparta de la Fed",
+        "capturado": "2026-12-17T11:48:16-05:00"
+      },
+      {
+        "titulo": "Pospuestas las elecciones primarias en Argentina estimulan los mercados financieros",
+        "url": "https://es.finance.yahoo.com/noticias/suspensi%C3%B3n-elecciones-primarias-argentina-alienta-142744499.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Suspensión de elecciones primarias en Argentina alienta negocios financieros",
+        "capturado": "2026-12-17T11:48:16-05:00"
+      },
+      {
+        "titulo": "El BCE incrementa las tasas por tercera vez en 2026 debido a la inflación energética",
+        "url": "https://es.finance.yahoo.com/noticias/bce-sube-tipos-2026-inflaci%C3%B3n-133332464.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "El BCE sube los tipos por tercera vez en 2026 por la inflación del choque energético",
+        "capturado": "2026-12-17T11:48:16-05:00"
+      },
+      {
+        "titulo": "Las tarifas de importación en EE UU aumentan de forma imprevista en noviembre",
+        "url": "https://es.finance.yahoo.com/noticias/precios-importaci%C3%B3n-eeuu-suben-inesperadamente-142502772.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Los precios de importación de EEUU suben inesperadamente en noviembre",
+        "capturado": "2026-12-17T11:48:16-05:00"
+      },
       {
         "titulo": "Pekín habilita indagaciones sobre ayudas foráneas a firmas comunitarias",
         "url": "https://es.finance.yahoo.com/noticias/china-abre-puerta-investigaciones-subsidios-095158544.html",
@@ -419,70 +483,6 @@
         "medio": "MT Newswires",
         "titulo_fuente": "Bank of America prevé un \"sólido\" año 2027 para Airbus en medio del aumento de la producción.",
         "capturado": "2026-12-14T09:42:34-05:00"
-      },
-      {
-        "titulo": "Acciones de EE. UU. al alza en preapertura tras evaluar la baja por IA de la semana anterior",
-        "url": "https://es.finance.yahoo.com/noticias/futuros-acciones-estadounidenses-suben-ligeramente-125739803.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Los futuros de las acciones estadounidenses suben ligeramente antes de la apertura, mientras los operadores evalúan la caída de la semana pasada relacionada con la IA.",
-        "capturado": "2026-12-14T09:42:34-05:00"
-      },
-      {
-        "titulo": "Divisa europea retrocede ante dólar, libra y yen por líos de deuda en la Unión Europea",
-        "url": "https://es.finance.yahoo.com/noticias/euro-cae-frente-principales-divisas-112138785.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "El euro cae frente a al dólar, la libra y el yen por los problemas de deuda en la UE",
-        "capturado": "2026-12-14T09:42:34-05:00"
-      },
-      {
-        "titulo": "Inversionistas surcoreanos poseen 49.9 mil millones de dólares en activos digitales",
-        "url": "https://es.finance.yahoo.com/noticias/surcoreanos-49-9-mil-millones-123624052.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Los surcoreanos tienen 49.9 mil millones de dólares en criptomonedas: ¿quiénes son los mayores inversores?",
-        "capturado": "2026-12-14T09:42:34-05:00"
-      },
-      {
-        "titulo": "Razones por las que Wall Street halla apenas un 1.3% de margen al alza en el gran ciclo de Apple",
-        "url": "https://es.finance.yahoo.com/noticias/wall-street-ve-1-3-230000011.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Por qué Wall Street ve solo 1.3% de potencial alcista en el mayor ciclo de productos de Apple",
-        "capturado": "2026-12-13T19:00:20-05:00"
-      },
-      {
-        "titulo": "Vitalik asume firme postura estilo Michael Saylor pese a arriesgar 90% en un desplome por IA",
-        "url": "https://es.finance.yahoo.com/noticias/vitalik-perder-90-apocalipsis-ia-213225824.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Vitalik podría perder 90% en un “apocalipsis” de IA, pero adopta una postura firme como Michael Saylor",
-        "capturado": "2026-12-13T19:00:20-05:00"
-      },
-      {
-        "titulo": "Cathie Wood prosigue la venta de Nvidia conforme el título retrocede su repunte del 31% de Huang",
-        "url": "https://es.finance.yahoo.com/noticias/cathie-wood-vendiendo-nvidia-acci%C3%B3n-212915829.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Cathie Wood sigue vendiendo Nvidia mientras la acción devuelve su rally del 31% impulsado por Huang",
-        "capturado": "2026-12-13T19:00:20-05:00"
-      },
-      {
-        "titulo": "Fondos de Moscú pasaron a ser 10 mil millones de dólares en Tether para una firma rusa castigada",
-        "url": "https://es.finance.yahoo.com/noticias/efectivo-mosc%C3%BA-convirti%C3%B3-10-mil-210000843.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Efectivo de Moscú se convirtió en 10 mil millones de dólares en Tether para una empresa rusa sancionada",
-        "capturado": "2026-12-13T19:00:20-05:00"
-      },
-      {
-        "titulo": "Directivo de tasas de la Fed avala el boom de la IA ligado a tipos altos y ataca los criptoactivos",
-        "url": "https://es.finance.yahoo.com/noticias/responsable-tasas-fed-defiende-auge-205551377.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Responsable de las tasas de la Fed defiende el auge de la IA que vincula a tasas más altas y critica a las criptomonedas en su lugar",
-        "capturado": "2026-12-13T19:00:20-05:00"
       }
     ]
   }
