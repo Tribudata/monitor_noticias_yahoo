@@ -1,9 +1,65 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-16T18:20:02-05:00",
-  "nuevos_en_esta_corrida": 8,
+  "actualizado": "2026-12-16T22:25:14-05:00",
+  "nuevos_en_esta_corrida": 7,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Prueba de 1.1 millones de BTC desafía la tesis de Benjamin Cowen sobre Bitcoin sin líder",
+        "url": "https://es.finance.yahoo.com/noticias/argumento-benjamin-cowen-bitcoin-ceo-030308452.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "El argumento de Benjamin Cowen sobre Bitcoin sin CEO enfrenta una prueba de 1.1 millones de BTC",
+        "capturado": "2026-12-16T22:25:14-05:00"
+      },
+      {
+        "titulo": "Alza del 8% en títulos de Micron por pacto con Apple genera dudas sobre sus reportes",
+        "url": "https://es.finance.yahoo.com/noticias/acci%C3%B3n-micron-sube-8-acuerdo-021100437.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Acción de Micron sube 8% por acuerdo con Apple, pero ¿los resultados impulsarán el rally o lo hundirán?",
+        "capturado": "2026-12-16T22:25:14-05:00"
+      },
+      {
+        "titulo": "Estudio de inteligencia artificial cuestiona seguridad de Bitcoin mas analistas lo desestiman",
+        "url": "https://es.finance.yahoo.com/noticias/investigaci%C3%B3n-ia-pone-duda-cifrado-015027398.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Nueva investigación de IA pone en duda el cifrado de Bitcoin, pero expertos no ven amenaza",
+        "capturado": "2026-12-16T22:25:14-05:00"
+      },
+      {
+        "titulo": "Jonathan Krinsky de BTIG prevé nivel de 6.600 y descarta un suelo bursátil en el S&P 500",
+        "url": "https://es.finance.yahoo.com/noticias/krinsky-btig-piso-s-p-010500525.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Krinsky de BTIG dice que aún no hay un piso para el S&P 500 y apunta a 6.600",
+        "capturado": "2026-12-16T22:25:14-05:00"
+      },
+      {
+        "titulo": "Bancos frenan caída récord de 12 jornadas pese a persistencia de tendencia bajista",
+        "url": "https://es.finance.yahoo.com/noticias/acciones-bancarias-ponen-racha-r%C3%A9cord-003000151.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Las acciones bancarias ponen fin a una racha récord de 12 días a la baja, pero el mercado bajista continúa",
+        "capturado": "2026-12-16T22:25:14-05:00"
+      },
+      {
+        "titulo": "Estados Unidos quita gravámenes a artículos nacionales al concluir pacto mercantil",
+        "url": "https://es.finance.yahoo.com/noticias/eeuu-elimina-aranceles-productos-colombianos-000649518.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "EEUU elimina aranceles a productos colombianos al cierre de acuerdo comercial",
+        "capturado": "2026-12-16T22:25:14-05:00"
+      },
+      {
+        "titulo": "Anthropic recibe cuestionamientos al tiempo que clientes de Claude denuncian cortes",
+        "url": "https://es.finance.yahoo.com/noticias/anthropic-enfrenta-cr%C3%ADticas-usuarios-claude-234835014.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Anthropic enfrenta críticas mientras usuarios de Claude reportan bloqueos repentinos: ¿qué está pasando?",
+        "capturado": "2026-12-16T22:25:14-05:00"
+      },
       {
         "titulo": "Wall Street sube por alza de fabricantes de chips ante mayores tasas de bonos y fortalecimiento del dólar",
         "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-avanzan-215733262.html",
@@ -427,62 +483,6 @@
         "medio": "BeInCrypto",
         "titulo_fuente": "¿Sigue siendo rentable la minería de Bitcoin? El pago a los mineros acaba de alcanzar un mínimo histórico",
         "capturado": "2026-12-13T03:26:08-05:00"
-      },
-      {
-        "titulo": "The Game Awards inició revelando un spoiler del final de GTA 6 sin previo aviso a tres semanas del lanzamiento",
-        "url": "https://es-us.noticias.yahoo.com/the-game-awards-abri%C3%B3-spoiler-180243665.html",
-        "resumen": "",
-        "medio": "Tarreo",
-        "titulo_fuente": "The Game Awards abrió con un spoiler del último capítulo de GTA 6, sin aviso y a solo tres semanas de su estreno",
-        "capturado": "2026-12-13T03:26:08-05:00"
-      },
-      {
-        "titulo": "Piratas cibernéticos vulneran servidores de Windows mediante falla hallada con IA y fuerzan un segundo parche",
-        "url": "https://es-us.noticias.yahoo.com/hackers-atacan-miles-servidores-windows-162156550.html",
-        "resumen": "",
-        "medio": "Tarreo",
-        "titulo_fuente": "Hackers atacan miles de servidores de Windows con una falla descubierta con IA, y obligan a lanzar una segunda actualización de emergencia",
-        "capturado": "2026-12-13T03:26:08-05:00"
-      },
-      {
-        "titulo": "Por qué CZ alaba a una IA que movió 37,6 millones de dólares en Kaspa KAS",
-        "url": "https://es.finance.yahoo.com/noticias/cz-elogia-agente-ia-movi%C3%B3-170625834.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "¿Por qué CZ elogia a un agente de IA que movió 37.6 millones de dólares en Kaspa (KAS)?",
-        "capturado": "2026-12-12T14:57:27-05:00"
-      },
-      {
-        "titulo": "Eric Trump califica de manipulada la baja del 25 por ciento del crudo desde los comicios de mitad de periodo",
-        "url": "https://es.finance.yahoo.com/noticias/eric-trump-llama-manipulada-ca%C3%ADda-154604289.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Eric Trump llama “manipulada” a la caída del 25% del petróleo desde las elecciones intermedias",
-        "capturado": "2026-12-12T14:57:27-05:00"
-      },
-      {
-        "titulo": "Tiene razón Tom Lee sobre las acciones tecnológicas en 2027 Dos fechas en enero lo comprobarán",
-        "url": "https://es.finance.yahoo.com/noticias/raz%C3%B3n-tom-lee-acciones-tecnol%C3%B3gicas-142313769.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "¿Tiene razón Tom Lee sobre las acciones tecnológicas en 2027? Dos fechas en enero lo pondrán a prueba",
-        "capturado": "2026-12-12T14:57:27-05:00"
-      },
-      {
-        "titulo": "Los inversionistas volcaron 769 millones de dólares al ETF al contado de Bitcoin de Fidelity Tras ello la Fed alzó tipos",
-        "url": "https://es.finance.yahoo.com/noticias/inversores-invirtieron-769-millones-d%C3%B3lares-115051224.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Los inversores invirtieron 769 millones de dólares en el ETF spot de Bitcoin de Fidelity. Luego la Fed subió las tasas.",
-        "capturado": "2026-12-12T14:57:27-05:00"
-      },
-      {
-        "titulo": "Por qué Arthur Hayes adquiere altcoins jornadas más tarde de un incremento de la tasa de la Reserva Federal",
-        "url": "https://es.finance.yahoo.com/noticias/arthur-hayes-comprando-altcoins-d%C3%ADas-102645045.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "¿Por qué Arthur Hayes está comprando altcoins días después de un aumento de la tasa de la Fed?",
-        "capturado": "2026-12-12T14:57:27-05:00"
       }
     ]
   }
