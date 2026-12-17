@@ -1,9 +1,73 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-17T11:48:16-05:00",
+  "actualizado": "2026-12-17T15:58:04-05:00",
   "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Trump expresa frustración con el director del Fed y señala que recortar tipos aliviaría el pasivo",
+        "url": "https://es.finance.yahoo.com/noticias/trump-muestra-decepcionado-jefe-fed-204710793.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Trump se muestra \"decepcionado hasta ahora\" con jefe de la Fed, dice baja tasas podrían ayudar a reducir deuda",
+        "capturado": "2026-12-17T15:58:04-05:00"
+      },
+      {
+        "titulo": "Perú y Corea del Sur suscriben pactos de colaboración en industria, defensa y minerales esenciales",
+        "url": "https://es.finance.yahoo.com/noticias/per%C3%BA-corea-sur-firman-acuerdos-195745721.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Perú y Corea del Sur firman acuerdos de cooperación industrial, defensa y minerales críticos",
+        "capturado": "2026-12-17T15:58:04-05:00"
+      },
+      {
+        "titulo": "El ochenta por ciento de la modernización poscuántica de Binance culminó, con un factor norteamericano",
+        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-poscu%C3%A1ntica-binance-completada-80-195405753.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "La actualización poscuántica de Binance está completada en un 80%, con un comodín estadounidense",
+        "capturado": "2026-12-17T15:58:04-05:00"
+      },
+      {
+        "titulo": "Titular de Comercio de EE UU busca evadir la responsabilidad por el asunto Nvidia frente al Congreso",
+        "url": "https://es.finance.yahoo.com/noticias/secretario-comercio-eeuu-molestia-congreso-190759810.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Secretario Comercio EEUU, ante molestia en el Congreso, intenta desviar la culpa por caso Nvidia",
+        "capturado": "2026-12-17T15:58:04-05:00"
+      },
+      {
+        "titulo": "Modificación: Las empresas de semiconductores elevan las bolsas de EE UU con poco volumen y alza de bonos",
+        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-fabricantes-chips-impulsan-alza-190438388.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Actualización: Los fabricantes de chips impulsan al alza los índices bursátiles estadounidenses en medio de bajos volúmenes de negociación y el aumento vertiginoso de los rendimientos de los bonos del Tesoro.",
+        "capturado": "2026-12-17T15:58:04-05:00"
+      },
+      {
+        "titulo": "Menor impuesto de Brasil a compras baratas fomenta el comercio digital pese a trabas",
+        "url": "https://es.finance.yahoo.com/noticias/rebaja-fiscal-brasil-importaciones-costo-183345186.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Rebaja fiscal de Brasil a importaciones de bajo costo impulsa ventas en línea en medio de restricciones",
+        "capturado": "2026-12-17T15:58:04-05:00"
+      },
+      {
+        "titulo": "Los ETF repuntan mientras los títulos de EE. UU. ganan terreno pasada la mitad del día",
+        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-suben-medida-181413717.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Los fondos cotizados en bolsa suben a medida que las acciones estadounidenses avanzan después del mediodía.",
+        "capturado": "2026-12-17T15:58:04-05:00"
+      },
+      {
+        "titulo": "EE. UU. reporta la menor alza poblacional histórica tras la política migratoria de Trump",
+        "url": "https://es.finance.yahoo.com/noticias/ee-uu-registra-menor-crecimiento-175533142.html",
+        "resumen": "",
+        "medio": "Bloomberg",
+        "titulo_fuente": "EE.UU. registra el menor crecimiento demográfico de su historia tras la ofensiva migratoria de Trump",
+        "capturado": "2026-12-17T15:58:04-05:00"
+      },
       {
         "titulo": "IKEA inaugurará hasta 300 locales compactos en centros comerciales europeos",
         "url": "https://es.finance.yahoo.com/noticias/ikea-abrir%C3%A1-300-tiendas-peque%C3%B1as-145514017.html",
@@ -419,70 +483,6 @@
         "medio": "Reuters",
         "titulo_fuente": "Arabia Saudita dice que OPEP+ fijará cuotas de producción cuando se resuelvan problemas de seguridad",
         "capturado": "2026-12-15T06:51:42-05:00"
-      },
-      {
-        "titulo": "Petróleo cae por temores de sobreoferta, a pesar de la reducción de bombeo saudí",
-        "url": "https://es.finance.yahoo.com/noticias/crudo-baja-preocupaciones-excedente-pese-102229541.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Crudo baja por preocupaciones sobre excedente, pese a recorte de producción saudí",
-        "capturado": "2026-12-15T06:51:42-05:00"
-      },
-      {
-        "titulo": "Por qué Litecoin resiste mejor que Bitcoin durante diciembre",
-        "url": "https://es.finance.yahoo.com/noticias/litecoin-mantiene-bitcoin-diciembre-095725875.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "¿Por qué Litecoin se mantiene mejor que Bitcoin en diciembre?",
-        "capturado": "2026-12-15T06:51:42-05:00"
-      },
-      {
-        "titulo": "Blanca Juti: Por qué la estética trasciende lo superficial para ser bienestar y cultura",
-        "url": "https://es.finance.yahoo.com/noticias/blanca-juti-belleza-all%C3%A1-superficial-171244648.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Blanca Juti: Por qué la belleza va más allá de lo superficial y se convierte en salud y cultura",
-        "capturado": "2026-12-15T06:51:42-05:00"
-      },
-      {
-        "titulo": "Filial de Ecopetrol informa dos ataques contra los oleoductos Bicentenario y Caño Limón-Coveñas",
-        "url": "https://es.finance.yahoo.com/noticias/filial-colombiano-ecopetrol-reporta-atentados-141710062.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Filial de colombiano Ecopetrol reporta dos atentados a oleoductos Bicentenario y Caño Limón-Coveñas",
-        "capturado": "2026-12-14T09:42:34-05:00"
-      },
-      {
-        "titulo": "Futuros accionarios de EE. UU. suben levemente antes de abrir tras evaluar la caída por IA",
-        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-futuros-acciones-estadounidenses-suben-135249063.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Actualización: Los futuros de las acciones estadounidenses suben ligeramente antes de la apertura mientras los operadores evalúan la caída relacionada con la IA de la semana pasada.",
-        "capturado": "2026-12-14T09:42:34-05:00"
-      },
-      {
-        "titulo": "ETFs repuntan y futuros accionarios muestran cifras mixtas al abrir el lunes por rebote global",
-        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-suben-futuros-133033361.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Los fondos cotizados en bolsa suben, los futuros de renta variable presentan resultados mixtos antes de la apertura del lunes en medio de la recuperación de las bolsas mundiales.",
-        "capturado": "2026-12-14T09:42:34-05:00"
-      },
-      {
-        "titulo": "MicroStrategy adquiere más Bitcoin bajo los 48.000 dólares pese a un déficit contable de 24 mil millones",
-        "url": "https://es.finance.yahoo.com/noticias/microstrategy-compra-bitcoin-debajo-48-130910416.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "MicroStrategy compra más Bitcoin por debajo de 48.000 dólares a pesar de una pérdida contable de 24 mil millones de dólares",
-        "capturado": "2026-12-14T09:42:34-05:00"
-      },
-      {
-        "titulo": "Bank of America proyecta un fuerte 2027 para Airbus gracias al incremento en su fabricación",
-        "url": "https://es.finance.yahoo.com/noticias/bank-of-america-prev%C3%A9-s%C3%B3lido-130406120.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Bank of America prevé un \"sólido\" año 2027 para Airbus en medio del aumento de la producción.",
-        "capturado": "2026-12-14T09:42:34-05:00"
       }
     ]
   }
