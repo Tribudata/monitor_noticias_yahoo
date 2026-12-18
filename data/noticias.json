@@ -1,9 +1,73 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-18T07:03:23-05:00",
-  "nuevos_en_esta_corrida": 7,
+  "actualizado": "2026-12-18T12:48:01-05:00",
+  "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Pacto comercial de autos eléctricos entre UE y Reino Unido demoraría dos años",
+        "url": "https://es.finance.yahoo.com/noticias/ue-reino-unido-aplazar-a%C3%B1os-165212797.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "UE y Reino Unido podrían aplazar dos años acuerdo comercial sobre vehículos eléctricos: fuentes",
+        "capturado": "2026-12-18T12:48:01-05:00"
+      },
+      {
+        "titulo": "Asiático Tipco procura pacto para traer petróleo venezolano",
+        "url": "https://es.finance.yahoo.com/noticias/tailand%C3%A9s-tipco-busca-acuerdo-importar-165122604.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Tailandés Tipco busca un acuerdo para importar crudo venezolano: fuentes",
+        "capturado": "2026-12-18T12:48:01-05:00"
+      },
+      {
+        "titulo": "Indicador de actividad en Argentina seguiría a la baja en octubre",
+        "url": "https://es.finance.yahoo.com/noticias/actividad-econ%C3%B3mica-argentina-mantendr%C3%ADa-racha-164825641.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Actividad económica de Argentina mantendría racha negativa en octubre",
+        "capturado": "2026-12-18T12:48:01-05:00"
+      },
+      {
+        "titulo": "Causas del alza en la cotización de Initia en el mercado de futuros",
+        "url": "https://es.finance.yahoo.com/noticias/subi%C3%B3-precio-initia-init-semana-164758012.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "¿Por qué subió el precio de Initia (INIT) esta semana? Mira el mercado de futuros",
+        "capturado": "2026-12-18T12:48:01-05:00"
+      },
+      {
+        "titulo": "Coinbase reporta nueva filtración de información",
+        "url": "https://es.finance.yahoo.com/noticias/coinbase-sufre-filtraci%C3%B3n-datos-164413018.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Coinbase sufre otra filtración de datos",
+        "capturado": "2026-12-18T12:48:01-05:00"
+      },
+      {
+        "titulo": "El costo del crédito bajó 75 % en el cuarto trimestre y esto continuaba cancelándose de forma digital",
+        "url": "https://es.finance.yahoo.com/noticias/tasas-financiaci%C3%B3n-cayeron-75-cuarto-164051183.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Las tasas de financiación cayeron 75 % en el cuarto trimestre. Esto es lo que aún pagaba on-chain",
+        "capturado": "2026-12-18T12:48:01-05:00"
+      },
+      {
+        "titulo": "Duda entre rapidez y claridad: TxFlow, DefiLlama y ETHGlobal discuten la infraestructura descentralizada",
+        "url": "https://es.finance.yahoo.com/noticias/velocidad-transparencia-txflow-defillama-ethglobal-162145979.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "¿Velocidad o transparencia? TxFlow, DefiLlama y ETHGlobal sobre la Trust Stack de las finanzas on-chain",
+        "capturado": "2026-12-18T12:48:01-05:00"
+      },
+      {
+        "titulo": "Fuentes señalan que oficiales de EE UU buscaron cuestionar a un socio de Lutnick por tráfico de chips",
+        "url": "https://es.finance.yahoo.com/noticias/funcionarios-eeuu-intentaron-interrogar-colaborador-151809848.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Funcionarios EEUU intentaron interrogar a colaborador de Lutnick sobre contrabando de chips: fuentes",
+        "capturado": "2026-12-18T12:48:01-05:00"
+      },
       {
         "titulo": "Indra sella alianza con Rheinmetall para entregar más de 200 camiones a tropas españolas",
         "url": "https://es.finance.yahoo.com/noticias/indra-firma-acuerdo-rheinmetall-suministrar-114307933.html",
@@ -419,70 +483,6 @@
         "medio": "Reuters",
         "titulo_fuente": "EEUU elimina aranceles a productos colombianos al cierre de acuerdo comercial",
         "capturado": "2026-12-16T22:25:14-05:00"
-      },
-      {
-        "titulo": "Anthropic recibe cuestionamientos al tiempo que clientes de Claude denuncian cortes",
-        "url": "https://es.finance.yahoo.com/noticias/anthropic-enfrenta-cr%C3%ADticas-usuarios-claude-234835014.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Anthropic enfrenta críticas mientras usuarios de Claude reportan bloqueos repentinos: ¿qué está pasando?",
-        "capturado": "2026-12-16T22:25:14-05:00"
-      },
-      {
-        "titulo": "Wall Street sube por alza de fabricantes de chips ante mayores tasas de bonos y fortalecimiento del dólar",
-        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-avanzan-215733262.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses avanzan gracias al repunte de los fabricantes de chips en medio del aumento de los rendimientos de los bonos del Tesoro y la apreciación del dólar.",
-        "capturado": "2026-12-16T18:20:02-05:00"
-      },
-      {
-        "titulo": "Carney señala que Canadá y EE UU dialogarán sobre pacto comercial en los próximos días",
-        "url": "https://es.finance.yahoo.com/noticias/carney-afirma-canad%C3%A1-eeuu-mantendr%C3%A1n-212342246.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Carney afirma que Canadá y EEUU mantendrán conversaciones sobre acuerdo comercial los próximos días",
-        "capturado": "2026-12-16T18:20:02-05:00"
-      },
-      {
-        "titulo": "Bitcoin y Nvidia alcanzan máximos históricos con un único precedente recordado por los inversores",
-        "url": "https://es.finance.yahoo.com/noticias/bitcoin-nvidia-registran-cifras-hist%C3%B3ricas-211006213.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Bitcoin y Nvidia registran cifras históricas, con solo un precedente que los inversores recuerdan",
-        "capturado": "2026-12-16T18:20:02-05:00"
-      },
-      {
-        "titulo": "Parlamento argentino avala la suspensión de primarias impulsada por Milei",
-        "url": "https://es.finance.yahoo.com/noticias/congreso-argentino-aprueba-suspensi%C3%B3n-primarias-203811872.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Congreso argentino aprueba suspensión de primarias propuesta por Milei",
-        "capturado": "2026-12-16T18:20:02-05:00"
-      },
-      {
-        "titulo": "Acciones de Stellantis bajan 9% en Milán por reportes de demora en pagos a proveedores",
-        "url": "https://es.finance.yahoo.com/noticias/stellantis-cae-9-bolsa-mil%C3%A1n-182844969.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Stellantis cae un 9% en la Bolsa de Milán tras las informaciones de retrasos en los pagos a proveedores",
-        "capturado": "2026-12-16T18:20:02-05:00"
-      },
-      {
-        "titulo": "Retornan fallas de seguridad en Bybit por brecha en pasarela de pagos que reveló información de clientes",
-        "url": "https://es.finance.yahoo.com/noticias/vuelven-problemas-seguridad-bybit-filtraci%C3%B3n-200816945.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Vuelven los problemas de seguridad en Bybit tras una filtración en el procesador de tarjetas que expuso datos de usuarios",
-        "capturado": "2026-12-16T18:20:02-05:00"
-      },
-      {
-        "titulo": "Secretario del Tesoro de EE UU confía en que la Fed evite excesos en el incremento de tipos de interés",
-        "url": "https://es.finance.yahoo.com/noticias/secretario-tesoro-eeuu-espera-reserva-195821914.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Secretario Tesoro EEUU espera que a la Reserva Federal no se le pase la mano con las alzas de tasas",
-        "capturado": "2026-12-16T18:20:02-05:00"
       }
     ]
   }
