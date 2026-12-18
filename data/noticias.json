@@ -1,9 +1,65 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-17T15:58:04-05:00",
-  "nuevos_en_esta_corrida": 8,
+  "actualizado": "2026-12-17T19:22:13-05:00",
+  "nuevos_en_esta_corrida": 7,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Secretario de Energía dice que EE. UU. dialoga de forma previa para mandar crudo a refinar a China",
+        "url": "https://es.finance.yahoo.com/noticias/estados-unidos-mantiene-conversaciones-preliminares-223500020.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Estados Unidos mantiene conversaciones preliminares para enviar petróleo a China para su refinación: secretario de Energía",
+        "capturado": "2026-12-17T19:22:13-05:00"
+      },
+      {
+        "titulo": "Bolsas de EE. UU. suben por papeles de semiconductores, bonos del Tesoro y petróleo al alza",
+        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-repuntan-221258427.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses repuntan gracias al alza de las megacapitalizaciones de semiconductores en medio de las ganancias en los rendimientos de los bonos del Tesoro y el petróleo crudo.",
+        "capturado": "2026-12-17T19:22:13-05:00"
+      },
+      {
+        "titulo": "Dudan si ya se debe comprar a Nvidia y se jugarán otra movida del CEO Jensen Huang",
+        "url": "https://es.finance.yahoo.com/noticias/demasiado-pronto-comprar-acciones-nvidia-220000625.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "¿Es demasiado pronto para comprar acciones de Nvidia? Inversores apuestan por otra salida del CEO Jensen Huang",
+        "capturado": "2026-12-17T19:22:13-05:00"
+      },
+      {
+        "titulo": "Micron cede 5% pese a trimestre récord y recompra de 36 mil millones de dólares",
+        "url": "https://es.finance.yahoo.com/noticias/acciones-micron-caen-5-trimestre-211333731.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Las acciones de Micron caen 5% a pesar de un trimestre récord y recompra de 36 mil millones de dólares",
+        "capturado": "2026-12-17T19:22:13-05:00"
+      },
+      {
+        "titulo": "Tres motivos del alza cripto actual mientras el Bitcoin gana 8%",
+        "url": "https://es.finance.yahoo.com/noticias/3-razones-detr%C3%A1s-rally-cripto-210355493.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "3 razones detrás del rally cripto de hoy mientras Bitcoin sube 8%",
+        "capturado": "2026-12-17T19:22:13-05:00"
+      },
+      {
+        "titulo": "Samsung pondrá fin a la fabricación de hornos en suelo mexicano por decisión de la Suprema Corte",
+        "url": "https://es.finance.yahoo.com/noticias/samsung-cerrar%C3%A1-producci%C3%B3n-hornos-m%C3%A9xico-203044765.html",
+        "resumen": "",
+        "medio": "Bloomberg",
+        "titulo_fuente": "Samsung cerrará su producción de hornos en México tras fallo de la Suprema Corte",
+        "capturado": "2026-12-17T19:22:13-05:00"
+      },
+      {
+        "titulo": "La Ethereum Foundation frena un ataque devastador contra las bases matemáticas de Bitcoin",
+        "url": "https://es.finance.yahoo.com/noticias/ethereum-foundation-detiene-ataque-devastador-200000060.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "La Ethereum Foundation detiene un ataque «más devastador» contra las matemáticas detrás de Bitcoin",
+        "capturado": "2026-12-17T19:22:13-05:00"
+      },
       {
         "titulo": "Trump expresa frustración con el director del Fed y señala que recortar tipos aliviaría el pasivo",
         "url": "https://es.finance.yahoo.com/noticias/trump-muestra-decepcionado-jefe-fed-204710793.html",
@@ -427,62 +483,6 @@
         "medio": "BeInCrypto",
         "titulo_fuente": "Stakers de Ethereum enfrentan una espera de salida de 26 días y la solución no llegará a tiempo",
         "capturado": "2026-12-16T00:37:32-05:00"
-      },
-      {
-        "titulo": "Títulos del Tesoro superan a las acciones y la ratio del S&P 500 toca fondo desde junio",
-        "url": "https://es.finance.yahoo.com/noticias/bonos-tesoro-superan-acciones-relaci%C3%B3n-020000482.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Los bonos del Tesoro superan a las acciones mientras la relación del S&P 500 alcanza su nivel más bajo desde junio",
-        "capturado": "2026-12-16T00:37:32-05:00"
-      },
-      {
-        "titulo": "Fondos cotizados de Bitcoin acumulan 50 mil millones en aportes netos pese a baja del 65%",
-        "url": "https://es.finance.yahoo.com/noticias/etf-bitcoin-mantienen-50-mil-011319615.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Los ETF de Bitcoin mantienen 50 mil millones de dólares en entradas netas a pesar de una caída del 65%",
-        "capturado": "2026-12-16T00:37:32-05:00"
-      },
-      {
-        "titulo": "Una entidad cooperativa vienesa ya supera a JPMorgan en el sector cripto",
-        "url": "https://es.finance.yahoo.com/noticias/banco-cooperativo-viena-supera-jpmorgan-112315426.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Un banco cooperativo de Viena ahora supera a JPMorgan en la banca cripto",
-        "capturado": "2026-12-15T06:51:42-05:00"
-      },
-      {
-        "titulo": "Redsys de España asegura que un ciberataque impactó medio millón de tarjetas",
-        "url": "https://es.finance.yahoo.com/noticias/espa%C3%B1ola-redsys-ciberataque-afect%C3%B3-500-110817895.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "La española Redsys dice que un ciberataque afectó a 500.000 tarjetas bancarias",
-        "capturado": "2026-12-15T06:51:42-05:00"
-      },
-      {
-        "titulo": "La tecnología de manejo asistido de Tesla recibe aprobación en toda la UE",
-        "url": "https://es.finance.yahoo.com/noticias/sistema-conducci%C3%B3n-asistida-tesla-obtiene-110329616.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "El sistema de conducción asistida de Tesla obtiene la homologación en toda la UE",
-        "capturado": "2026-12-15T06:51:42-05:00"
-      },
-      {
-        "titulo": "Vlad Tenev, líder de Robinhood, obsequia acciones de HOOD por 69 millones de dólares",
-        "url": "https://es.finance.yahoo.com/noticias/ceo-robinhood-vlad-tenev-regala-105354928.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "El CEO de Robinhood, Vlad Tenev, regala acciones de HOOD por 69 millones de dólares",
-        "capturado": "2026-12-15T06:51:42-05:00"
-      },
-      {
-        "titulo": "Arabia Saudita afirma que OPEP+ fijará cuotas al resolverse temas de seguridad",
-        "url": "https://es.finance.yahoo.com/noticias/arabia-saudita-opep-fijar%C3%A1-cuotas-104937240.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Arabia Saudita dice que OPEP+ fijará cuotas de producción cuando se resuelvan problemas de seguridad",
-        "capturado": "2026-12-15T06:51:42-05:00"
       }
     ]
   }
