@@ -1,9 +1,65 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-18T00:45:27-05:00",
-  "nuevos_en_esta_corrida": 8,
+  "actualizado": "2026-12-18T07:03:23-05:00",
+  "nuevos_en_esta_corrida": 7,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Indra sella alianza con Rheinmetall para entregar más de 200 camiones a tropas españolas",
+        "url": "https://es.finance.yahoo.com/noticias/indra-firma-acuerdo-rheinmetall-suministrar-114307933.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Indra firma un acuerdo con Rheinmetall para suministrar más de 200 camiones al ejército español",
+        "capturado": "2026-12-18T07:03:23-05:00"
+      },
+      {
+        "titulo": "Títulos de Nvidia trepan cerca de 12% luego de que Lutnick descarte cargos contra Jensen Huang",
+        "url": "https://es.finance.yahoo.com/noticias/nvidia-sube-12-lutnick-cree-113602325.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Las acciones de Nvidia suben casi un 12% tras decir Lutnick que Jensen Huang no debe ser imputado",
+        "capturado": "2026-12-18T07:03:23-05:00"
+      },
+      {
+        "titulo": "World Liberty, aliada de Trump, pagará costos legales de Justin Sun tras aviso tardío en EAU",
+        "url": "https://es.finance.yahoo.com/noticias/world-liberty-respaldada-trump-cubrir%C3%A1-112535115.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "World Liberty, respaldada por Trump, cubrirá los gastos legales de Justin Sun tras una revelación tardía en Emiratos Árabes Unidos",
+        "capturado": "2026-12-18T07:03:23-05:00"
+      },
+      {
+        "titulo": "Parlamento brasileño avala gasto 2027 con superávit primario por encima de la meta fiscal",
+        "url": "https://es.finance.yahoo.com/noticias/congreso-brasil-aprueba-presupuesto-2027-112054356.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Congreso de Brasil aprueba presupuesto 2027 con un superávit primario superior al objetivo fiscal",
+        "capturado": "2026-12-18T07:03:23-05:00"
+      },
+      {
+        "titulo": "Kazimir, del BCE, señala que haría falta una política monetaria más restrictiva",
+        "url": "https://es.finance.yahoo.com/noticias/kazimir-bce-afirma-ser-necesario-105907346.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Kazimir, del BCE, afirma que podría ser necesario un mayor endurecimiento de la política monetaria",
+        "capturado": "2026-12-18T07:03:23-05:00"
+      },
+      {
+        "titulo": "India analiza proyecto de 3.600 millones de dólares para incentivar compra de aeronaves nacionales",
+        "url": "https://es.finance.yahoo.com/noticias/india-eval%C3%BAa-plan-3-600-105211071.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "India evalúa plan de 3.600 millones de dólares para que aerolíneas compren aviones hechos en el país",
+        "capturado": "2026-12-18T07:03:23-05:00"
+      },
+      {
+        "titulo": "Congreso estadounidense prohíbe por 15 años autos chinos y favorece a Mercedes-Benz",
+        "url": "https://es.finance.yahoo.com/noticias/congreso-ee-uu-veta-15-095954243.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "El Congreso de EE.UU. veta durante 15 años los coches chinos y beneficia a Mercedes-Benz",
+        "capturado": "2026-12-18T07:03:23-05:00"
+      },
       {
         "titulo": "El Banco de Japón eleva la tasa cerca del 1,5% para frenar la inflación, pico de 31 años",
         "url": "https://es.finance.yahoo.com/noticias/banco-jap%C3%B3n-sube-tipo-torno-053430755.html",
@@ -427,62 +483,6 @@
         "medio": "Reuters",
         "titulo_fuente": "Secretario Tesoro EEUU espera que a la Reserva Federal no se le pase la mano con las alzas de tasas",
         "capturado": "2026-12-16T18:20:02-05:00"
-      },
-      {
-        "titulo": "Molinos harineros de Brasil afrontan problemas logísticos al tiempo que las compras externas llegan a máximo",
-        "url": "https://es.finance.yahoo.com/noticias/molinos-harineros-brasil-enfrentan-crisis-195317533.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Molinos harineros Brasil se enfrentan a crisis logística mientras importaciones alcanzan niveles récord",
-        "capturado": "2026-12-16T18:20:02-05:00"
-      },
-      {
-        "titulo": "Superávit comercial argentino se mantiene sólido",
-        "url": "https://es.finance.yahoo.com/noticias/balanza-comercial-argentina-sostiene-firme-155326107.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Balanza comercial de Argentina sostiene firme superávit",
-        "capturado": "2026-12-16T11:45:10-05:00"
-      },
-      {
-        "titulo": "Fabricación industrial estadounidense baja en noviembre",
-        "url": "https://es.finance.yahoo.com/noticias/producci%C3%B3n-manufacturera-eeuu-cae-noviembre-154927807.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Producción manufacturera de EEUU cae en noviembre",
-        "capturado": "2026-12-16T11:45:10-05:00"
-      },
-      {
-        "titulo": "Volkswagen aprueba nueva planta de Audi en EE UU pese a controversia por evento con Trump",
-        "url": "https://es.finance.yahoo.com/noticias/vw-aprueba-planta-audi-georgia-143439689.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Volkswagen da luz verde a la nueva planta de Audi en Estados Unidos pese a la polémica del acto con Trump",
-        "capturado": "2026-12-16T11:45:10-05:00"
-      },
-      {
-        "titulo": "Acción de MU sube por pacto con Apple, pero opciones prevén movimiento del 8% en utilidades de Micron",
-        "url": "https://es.finance.yahoo.com/noticias/acci%C3%B3n-mu-sube-acuerdo-apple-153726360.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "La acción de MU sube por nuevo acuerdo con Apple, pero opciones anticipan un movimiento de 8% en ganancias de Micron",
-        "capturado": "2026-12-16T11:45:10-05:00"
-      },
-      {
-        "titulo": "Fiscalía de Nueva York indaga conocimiento de junta de Nvidia sobre amoríos de Huang, según fuente",
-        "url": "https://es.finance.yahoo.com/noticias/fiscal-general-york-investiga-sab%C3%ADa-153254581.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Fiscal general Nueva York investiga qué sabía directorio de Nvidia sobre amoríos de Huang: fuente",
-        "capturado": "2026-12-16T11:45:10-05:00"
-      },
-      {
-        "titulo": "En diciembre baja al punto de los últimos 15 años el optimismo de los constructores de casas en EE UU",
-        "url": "https://es.finance.yahoo.com/noticias/confianza-constructores-viviendas-eeuu-cae-152615692.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Confianza de constructores de viviendas en EEUU cae en diciembre a nivel más bajo en últimos 15 años",
-        "capturado": "2026-12-16T11:45:10-05:00"
       }
     ]
   }
