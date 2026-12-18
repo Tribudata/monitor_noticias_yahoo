@@ -1,9 +1,73 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-17T19:22:13-05:00",
-  "nuevos_en_esta_corrida": 7,
+  "actualizado": "2026-12-18T00:45:27-05:00",
+  "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "El Banco de Japón eleva la tasa cerca del 1,5% para frenar la inflación, pico de 31 años",
+        "url": "https://es.finance.yahoo.com/noticias/banco-jap%C3%B3n-sube-tipo-torno-053430755.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "El Banco de Japón sube el tipo en torno al 1,5% para estabilizar la inflación, máximo en 31 años",
+        "capturado": "2026-12-18T00:45:27-05:00"
+      },
+      {
+        "titulo": "Sueldos de EE.UU. ante Europa: mayores anuales, mas la distancia por hora disminuye",
+        "url": "https://es.finance.yahoo.com/noticias/salarios-ee-uu-frente-europa-050823412.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Salarios en EE.UU. frente a Europa: más altos al año, pero la brecha por hora se reduce",
+        "capturado": "2026-12-18T00:45:27-05:00"
+      },
+      {
+        "titulo": "Cramer ve a Jensen Huang sin líos tras cita de Lutnick, mas senadores piden mas",
+        "url": "https://es.finance.yahoo.com/noticias/cramer-jensen-huang-libre-problemas-033000155.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Cramer dice que Jensen Huang está libre de problemas tras la audiencia de Lutnick, pero los senadores quieren más",
+        "capturado": "2026-12-18T00:45:27-05:00"
+      },
+      {
+        "titulo": "Toomey de Morgan Stanley menciona bajón extremo cuando la Fed prevé mas alzas de tipos",
+        "url": "https://es.finance.yahoo.com/noticias/toomey-morgan-stanley-habla-pesimismo-030200666.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Toomey de Morgan Stanley habla de pesimismo máximo mientras la Fed proyecta más subidas de tasas",
+        "capturado": "2026-12-18T00:45:27-05:00"
+      },
+      {
+        "titulo": "Yardeni ve factible un incremento extra de tasas de la Fed, pero duda el organismo",
+        "url": "https://es.finance.yahoo.com/noticias/yardeni-1-subida-tasa-inter%C3%A9s-023728536.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Yardeni dice que 1 subida más de la tasa de interés de la Fed podría ser suficiente, pero ¿está de acuerdo la Fed?",
+        "capturado": "2026-12-18T00:45:27-05:00"
+      },
+      {
+        "titulo": "La inflación subyacente japonesa alcanza el 2,6% previo al incremento de tipos del BOJ y dudan del yen",
+        "url": "https://es.finance.yahoo.com/noticias/inflaci%C3%B3n-subyacente-jap%C3%B3n-llega-2-023000132.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "La inflación subyacente de Japón llega a 2.6% antes de la subida de tasas del BOJ: ¿se recuperará el yen?",
+        "capturado": "2026-12-18T00:45:27-05:00"
+      },
+      {
+        "titulo": "El administrador de fondos Mark Yusko califica la cotización de Bitcoin como zona de compra imperdible",
+        "url": "https://es.finance.yahoo.com/noticias/gestor-fondos-cobertura-mark-yusko-020000841.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "El gestor de fondos de cobertura Mark Yusko llama al precio de Bitcoin “zona de compra imperdible”",
+        "capturado": "2026-12-18T00:45:27-05:00"
+      },
+      {
+        "titulo": "Los ensayos poscuánticos en XRP Ledger progresan con cuatro esquemas activos en AlphaNet",
+        "url": "https://es.finance.yahoo.com/noticias/pruebas-poscu%C3%A1nticas-xrp-ledger-avanzan-013544152.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Pruebas poscuánticas de XRP Ledger avanzan con 4 esquemas ejecutándose en AlphaNet",
+        "capturado": "2026-12-18T00:45:27-05:00"
+      },
       {
         "titulo": "Secretario de Energía dice que EE. UU. dialoga de forma previa para mandar crudo a refinar a China",
         "url": "https://es.finance.yahoo.com/noticias/estados-unidos-mantiene-conversaciones-preliminares-223500020.html",
@@ -419,70 +483,6 @@
         "medio": "Reuters",
         "titulo_fuente": "Confianza de constructores de viviendas en EEUU cae en diciembre a nivel más bajo en últimos 15 años",
         "capturado": "2026-12-16T11:45:10-05:00"
-      },
-      {
-        "titulo": "Brasil dará a conocer su programa anual de endeudamiento en una fecha anterior a la programada",
-        "url": "https://es.finance.yahoo.com/noticias/brasil-publicar%C3%A1-previsto-plan-anual-151251375.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Brasil publicará antes de lo previsto su plan anual de endeudamiento",
-        "capturado": "2026-12-16T11:45:10-05:00"
-      },
-      {
-        "titulo": "El CEO de Enagás afirma que España acogerá el veto al gas ruso y tarifas bajarán hacia 2028",
-        "url": "https://es.finance.yahoo.com/noticias/espa%C3%B1a-preparada-prohibici%C3%B3n-gas-ruso-150020255.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "España está preparada para prohibición de gas ruso; precios se moderarán en 2028: CEO de Enagás",
-        "capturado": "2026-12-16T11:45:10-05:00"
-      },
-      {
-        "titulo": "Bloomberg afirma que ciertos inversores antiguos de Bitcoin ya están cansados",
-        "url": "https://es.finance.yahoo.com/noticias/bloomberg-creyentes-bitcoin-tiempo-suficiente-050323297.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Bloomberg dice que algunos creyentes de Bitcoin de hace tiempo ya han tenido suficiente",
-        "capturado": "2026-12-16T00:37:32-05:00"
-      },
-      {
-        "titulo": "El significado de un mínimo de 79 años laboral para la historia de la productividad de la IA",
-        "url": "https://es.finance.yahoo.com/noticias/significa-m%C3%ADnimo-79-a%C3%B1os-participaci%C3%B3n-050000473.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Lo que significa un mínimo de 79 años en la participación de los trabajadores para la historia de la productividad de la IA",
-        "capturado": "2026-12-16T00:37:32-05:00"
-      },
-      {
-        "titulo": "Mike Wilson de Morgan Stanley aconseja comprar al bajar mientras el tono duro de la Fed llega al pico",
-        "url": "https://es.finance.yahoo.com/noticias/mike-wilson-morgan-stanley-compres-040000187.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Mike Wilson de Morgan Stanley dice que compres en la caída mientras la postura agresiva de la Fed alcanza su punto máximo",
-        "capturado": "2026-12-16T00:37:32-05:00"
-      },
-      {
-        "titulo": "El S&P 500 se halla a 48 puntos de cerrar en negativo a dos meses de su techo histórico",
-        "url": "https://es.finance.yahoo.com/noticias/s-p-500-48-puntos-033000542.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "El S&P 500 está a 48 puntos de un año en rojo, dos meses después de su máximo histórico",
-        "capturado": "2026-12-16T00:37:32-05:00"
-      },
-      {
-        "titulo": "La reaparición de la ballena con un largo de Bitcoin por 68 millones de dólares pese a perder 34 millones",
-        "url": "https://es.finance.yahoo.com/noticias/retorno-ballena-long-bitcoin-68-024500244.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "El retorno de la ballena con un long de Bitcoin de 68 millones de dólares, a pesar de pérdidas de 34 millones de dólares",
-        "capturado": "2026-12-16T00:37:32-05:00"
-      },
-      {
-        "titulo": "Demora de salida llega a 26 días para los validadores de Ethereum y la solución tardará",
-        "url": "https://es.finance.yahoo.com/noticias/stakers-ethereum-enfrentan-espera-salida-022649005.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Stakers de Ethereum enfrentan una espera de salida de 26 días y la solución no llegará a tiempo",
-        "capturado": "2026-12-16T00:37:32-05:00"
       }
     ]
   }
