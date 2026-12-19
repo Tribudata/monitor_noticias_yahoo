@@ -1,9 +1,57 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-19T01:45:28-05:00",
-  "nuevos_en_esta_corrida": 1,
+  "actualizado": "2026-12-19T07:57:58-05:00",
+  "nuevos_en_esta_corrida": 6,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Vertimientos industriales de la producción de tequila en México contaminan cuerpos de agua",
+        "url": "https://es.finance.yahoo.com/noticias/auge-tequila-m%C3%A9xico-contamina-r%C3%ADos-120937213.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Auge del tequila en México contamina ríos y arroyos con desechos industriales",
+        "capturado": "2026-12-19T07:57:58-05:00"
+      },
+      {
+        "titulo": "Francia saca adelante el presupuesto de 2027 luego de superar mociones de censura",
+        "url": "https://es.finance.yahoo.com/noticias/francia-aprueba-presupuesto-2027-rechazo-083548000.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Francia aprueba el presupuesto de 2027 tras el rechazo de las últimas mociones de censura",
+        "capturado": "2026-12-19T07:57:58-05:00"
+      },
+      {
+        "titulo": "EEUU busca rentabilidad y diversificación: la expansión no depende solo de la IA",
+        "url": "https://es.finance.yahoo.com/noticias/eeuu-generar-rentabilidad-diversificaci%C3%B3n-resistir-063000043.html",
+        "resumen": "",
+        "medio": "Estrategias de inversión",
+        "titulo_fuente": "EEUU para generar rentabilidad y diversificación para resistir: \"El crecimiento no depende exclusivamente de la IA\"",
+        "capturado": "2026-12-19T07:57:58-05:00"
+      },
+      {
+        "titulo": "Alejandro Betancourt es el designado por Trump para reactivar el crudo venezolano",
+        "url": "https://es.finance.yahoo.com/noticias/alejandro-betancourt-hombre-elegido-trump-060000245.html",
+        "resumen": "",
+        "medio": "Estrategias de inversión",
+        "titulo_fuente": "Alejandro Betancourt, el hombre elegido por Trump para resucitar el petróleo venezolano",
+        "capturado": "2026-12-19T07:57:58-05:00"
+      },
+      {
+        "titulo": "Cuando la salvaguarda ya no basta y la prioridad es asegurar la continuidad operativa",
+        "url": "https://es.finance.yahoo.com/noticias/proteger-suficiente-prioridad-garantizar-continuidad-050000936.html",
+        "resumen": "",
+        "medio": "Estrategias de inversión",
+        "titulo_fuente": "Cuando proteger ya no es suficiente y la prioridad es garantizar la continuidad del negocio",
+        "capturado": "2026-12-19T07:57:58-05:00"
+      },
+      {
+        "titulo": "Nexus Mods insta a aguardar el lanzamiento oficial de GTA 6 en PC pese a que su port ilegal supera 2 millones de bajadas",
+        "url": "https://es-us.noticias.yahoo.com/nexus-mods-pide-jugadores-esperen-205137617.html",
+        "resumen": "",
+        "medio": "Tarreo",
+        "titulo_fuente": "Nexus Mods pide a los jugadores que esperen la versión oficial de GTA 6 en PC, mientras su port no oficial más usado supera los 2 millones de descargas",
+        "capturado": "2026-12-19T07:57:58-05:00"
+      },
       {
         "titulo": "Inversionistas de China contratan jóvenes africanos por diez horas diarias para jugar y obtienen 154 dólares al mes, superando el salario base de su nación",
         "url": "https://es-us.noticias.yahoo.com/jugadores-chinos-pagan-j%C3%B3venes-%C3%A1frica-182531605.html",
@@ -435,54 +483,6 @@
         "medio": "Reuters",
         "titulo_fuente": "Los precios de importación de EEUU suben inesperadamente en noviembre",
         "capturado": "2026-12-17T11:48:16-05:00"
-      },
-      {
-        "titulo": "Pekín habilita indagaciones sobre ayudas foráneas a firmas comunitarias",
-        "url": "https://es.finance.yahoo.com/noticias/china-abre-puerta-investigaciones-subsidios-095158544.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "China abre la puerta a investigaciones sobre subsidios extranjeros a empresas de la UE",
-        "capturado": "2026-12-17T05:19:22-05:00"
-      },
-      {
-        "titulo": "Pekín afirma que China y Estados Unidos buscarán extender la tregua comercial",
-        "url": "https://es.finance.yahoo.com/noticias/china-eeuu-trabajar%C3%A1n-prorrogar-tregua-095002409.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "China y EEUU trabajarán para prorrogar la tregua comercial, según Pekín",
-        "capturado": "2026-12-17T05:19:22-05:00"
-      },
-      {
-        "titulo": "Tres altcoins repuntan con fuerza al entrar en Upbit y una salta un 140%",
-        "url": "https://es.finance.yahoo.com/noticias/3-altcoins-suben-fuerza-listado-094302251.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "3 altcoins suben con fuerza tras su listado en Upbit y una se dispara un 140%",
-        "capturado": "2026-12-17T05:19:22-05:00"
-      },
-      {
-        "titulo": "El Banco Central Europeo elevará los tipos al 2.75% en su tercer incremento y el euro decae",
-        "url": "https://es.finance.yahoo.com/noticias/bce-subir%C3%A1-tasas-2-75-092501223.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "El BCE subirá las tasas al 2.75% en la tercera alza mientras el euro se debilita",
-        "capturado": "2026-12-17T05:19:22-05:00"
-      },
-      {
-        "titulo": "Grandes inversores de XRP caen a mínimos de 2020 en Binance. ¿Quién queda para comprar?",
-        "url": "https://es.finance.yahoo.com/noticias/ballenas-xrp-retroceden-niveles-2020-090000720.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Ballenas de XRP retroceden a niveles de 2020 en Binance. ¿Quién queda para comprar?",
-        "capturado": "2026-12-17T05:19:22-05:00"
-      },
-      {
-        "titulo": "Circle encabeza las stablecoins mas se rezaga ante competidores donde el USDC muestra uso real",
-        "url": "https://es.finance.yahoo.com/noticias/circle-lidera-stablecoins-queda-atr%C3%A1s-083309864.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Circle lidera las stablecoins pero queda atrás frente a sus rivales en donde USDC realmente se está utilizando",
-        "capturado": "2026-12-17T05:19:22-05:00"
       }
     ]
   }
