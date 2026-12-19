@@ -1,9 +1,17 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-18T20:01:36-05:00",
+  "actualizado": "2026-12-19T01:45:28-05:00",
   "nuevos_en_esta_corrida": 1,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Inversionistas de China contratan jóvenes africanos por diez horas diarias para jugar y obtienen 154 dólares al mes, superando el salario base de su nación",
+        "url": "https://es-us.noticias.yahoo.com/jugadores-chinos-pagan-j%C3%B3venes-%C3%A1frica-182531605.html",
+        "resumen": "",
+        "medio": "Tarreo",
+        "titulo_fuente": "Jugadores chinos pagan a jóvenes de África para que jueguen por ellos en turnos de 10 horas, y ganan $154 al mes, más que el sueldo mínimo de su país",
+        "capturado": "2026-12-19T01:45:28-05:00"
+      },
       {
         "titulo": "Wall Street repunta por el impulso del software tecnológico pese al alza en bonos y dólar",
         "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-repuntan-213652909.html",
@@ -474,14 +482,6 @@
         "resumen": "",
         "medio": "BeInCrypto",
         "titulo_fuente": "Circle lidera las stablecoins pero queda atrás frente a sus rivales en donde USDC realmente se está utilizando",
-        "capturado": "2026-12-17T05:19:22-05:00"
-      },
-      {
-        "titulo": "Mandatarios europeos ratifican la designacion de Hernandez de Cos al frente del BCE",
-        "url": "https://es.finance.yahoo.com/noticias/l%C3%ADderes-ue-confirman-nombramiento-hern%C3%A1ndez-073821934.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Los líderes de la UE confirman el nombramiento de Hernández de Cos como presidente del BCE",
         "capturado": "2026-12-17T05:19:22-05:00"
       }
     ]
