@@ -1,9 +1,17 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-18T16:38:46-05:00",
-  "nuevos_en_esta_corrida": 6,
+  "actualizado": "2026-12-18T20:01:36-05:00",
+  "nuevos_en_esta_corrida": 1,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Wall Street repunta por el impulso del software tecnológico pese al alza en bonos y dólar",
+        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-repuntan-213652909.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses repuntan gracias al impulso del software de las grandes tecnológicas, que ayuda a contrarrestar el aumento de los rendimientos de los bonos del Tesoro y la fortaleza del dólar.",
+        "capturado": "2026-12-18T20:01:36-05:00"
+      },
       {
         "titulo": "Wall Street asciende esta semana impulsado por tecnológicas frente a altos bonos y dólar récord",
         "url": "https://es.finance.yahoo.com/noticias/%C3%ADndices-burs%C3%A1tiles-estadounidenses-suben-semana-211621166.html",
@@ -474,14 +482,6 @@
         "resumen": "",
         "medio": "Euronews",
         "titulo_fuente": "Los líderes de la UE confirman el nombramiento de Hernández de Cos como presidente del BCE",
-        "capturado": "2026-12-17T05:19:22-05:00"
-      },
-      {
-        "titulo": "La capitulacion de Bitcoin enfrenta un dilema inflacionario ausente en 2018, senala Cowen",
-        "url": "https://es.finance.yahoo.com/noticias/capitulaci%C3%B3n-bitcoin-problema-inflaci%C3%B3n-2018-080000867.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Esta capitulación de Bitcoin tiene un problema de inflación que en 2018 no existía, dice Cowen",
         "capturado": "2026-12-17T05:19:22-05:00"
       }
     ]
