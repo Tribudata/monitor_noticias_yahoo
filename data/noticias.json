@@ -1,9 +1,17 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-19T12:30:03-05:00",
-  "nuevos_en_esta_corrida": 4,
+  "actualizado": "2026-12-19T15:28:36-05:00",
+  "nuevos_en_esta_corrida": 1,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "China lograría vencer en la pugna de inteligencia artificial y los títulos estadounidenses correrán más peligro en 2027",
+        "url": "https://es.finance.yahoo.com/noticias/china-ganar-carrera-ia-acciones-182049414.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "China podría ganar la carrera de IA mientras las acciones de Estados Unidos enfrentan mayor riesgo en 2027",
+        "capturado": "2026-12-19T15:28:36-05:00"
+      },
       {
         "titulo": "Podria Marco Rubio ser un mejor presidente procrypto que Trump en 2029",
         "url": "https://es.finance.yahoo.com/noticias/marco-rubio-ser-presidente-pro-153844010.html",
@@ -474,14 +482,6 @@
         "resumen": "",
         "medio": "BeInCrypto",
         "titulo_fuente": "Nvidia suma 300 mil millones de dólares después de que la audiencia de Lutnick disipa un temor clave sobre chips en China",
-        "capturado": "2026-12-17T11:48:16-05:00"
-      },
-      {
-        "titulo": "Un reloj de 10 mil millones de dólares desafía la estrategia de Bitcoin de MicroStrategy",
-        "url": "https://es.finance.yahoo.com/noticias/reloj-10-mil-millones-d%C3%B3lares-150000220.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Un reloj de 10 mil millones de dólares avanza en contra del plan de Bitcoin de MicroStrategy",
         "capturado": "2026-12-17T11:48:16-05:00"
       }
     ]
