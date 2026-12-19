@@ -1,9 +1,41 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-19T07:57:58-05:00",
-  "nuevos_en_esta_corrida": 6,
+  "actualizado": "2026-12-19T12:30:03-05:00",
+  "nuevos_en_esta_corrida": 4,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Podria Marco Rubio ser un mejor presidente procrypto que Trump en 2029",
+        "url": "https://es.finance.yahoo.com/noticias/marco-rubio-ser-presidente-pro-153844010.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "¿Podría Marco Rubio ser un mejor presidente pro-cripto que Trump en 2029?",
+        "capturado": "2026-12-19T12:30:03-05:00"
+      },
+      {
+        "titulo": "Congreso de Colombia aprueba ley fiscal debil insuficiente para ordenar las finanzas publicas",
+        "url": "https://es.finance.yahoo.com/noticias/congreso-colombia-aprueba-diluida-ley-134057566.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Congreso de Colombia aprueba diluida ley fiscal, insuficiente para poner en orden las finanzas públicas",
+        "capturado": "2026-12-19T12:30:03-05:00"
+      },
+      {
+        "titulo": "Soldado estadounidense es condenado luego de apostar 400000 dolares en Polymarket",
+        "url": "https://es.finance.yahoo.com/noticias/soldado-estadounidense-condenado-apostar-400-130936863.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "El soldado estadounidense es condenado tras apostar 400.000 dólares en Polymarket",
+        "capturado": "2026-12-19T12:30:03-05:00"
+      },
+      {
+        "titulo": "Crecimiento del tequila en Mexico ensucia rios y arroyos con residuos industriales",
+        "url": "https://es.finance.yahoo.com/noticias/auge-tequila-m%C3%A9xico-contamina-r%C3%ADos-125804554.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Auge del tequila en México contamina ríos y arroyos con desechos industriales",
+        "capturado": "2026-12-19T12:30:03-05:00"
+      },
       {
         "titulo": "Vertimientos industriales de la producción de tequila en México contaminan cuerpos de agua",
         "url": "https://es.finance.yahoo.com/noticias/auge-tequila-m%C3%A9xico-contamina-r%C3%ADos-120937213.html",
@@ -450,38 +482,6 @@
         "resumen": "",
         "medio": "BeInCrypto",
         "titulo_fuente": "Un reloj de 10 mil millones de dólares avanza en contra del plan de Bitcoin de MicroStrategy",
-        "capturado": "2026-12-17T11:48:16-05:00"
-      },
-      {
-        "titulo": "La libra baja y Bitcoin y oro fluctúan tras distanciamiento del Banco de Inglaterra de la Fed",
-        "url": "https://es.finance.yahoo.com/noticias/libra-cae-bitcoin-oro-oscilan-144030577.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "La libra cae y Bitcoin y el oro oscilan después de que el Banco de Inglaterra se aparta de la Fed",
-        "capturado": "2026-12-17T11:48:16-05:00"
-      },
-      {
-        "titulo": "Pospuestas las elecciones primarias en Argentina estimulan los mercados financieros",
-        "url": "https://es.finance.yahoo.com/noticias/suspensi%C3%B3n-elecciones-primarias-argentina-alienta-142744499.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Suspensión de elecciones primarias en Argentina alienta negocios financieros",
-        "capturado": "2026-12-17T11:48:16-05:00"
-      },
-      {
-        "titulo": "El BCE incrementa las tasas por tercera vez en 2026 debido a la inflación energética",
-        "url": "https://es.finance.yahoo.com/noticias/bce-sube-tipos-2026-inflaci%C3%B3n-133332464.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "El BCE sube los tipos por tercera vez en 2026 por la inflación del choque energético",
-        "capturado": "2026-12-17T11:48:16-05:00"
-      },
-      {
-        "titulo": "Las tarifas de importación en EE UU aumentan de forma imprevista en noviembre",
-        "url": "https://es.finance.yahoo.com/noticias/precios-importaci%C3%B3n-eeuu-suben-inesperadamente-142502772.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Los precios de importación de EEUU suben inesperadamente en noviembre",
         "capturado": "2026-12-17T11:48:16-05:00"
       }
     ]
