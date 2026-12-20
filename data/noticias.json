@@ -1,9 +1,17 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-19T18:22:24-05:00",
-  "nuevos_en_esta_corrida": 3,
+  "actualizado": "2026-12-19T21:08:45-05:00",
+  "nuevos_en_esta_corrida": 1,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Francia quita de su presupuesto 2027 los controvertidos proyectos de gravámenes a los activos digitales",
+        "url": "https://es.finance.yahoo.com/noticias/francia-elimina-pol%C3%A9micos-planes-impuestos-223826579.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Francia elimina polémicos planes de impuestos a las criptomonedas de su presupuesto 2027",
+        "capturado": "2026-12-19T21:08:45-05:00"
+      },
       {
         "titulo": "Fuentes señalan que la brasileña Raizen usará a Moelis y Citigroup para vender su unidad de distribución",
         "url": "https://es.finance.yahoo.com/noticias/brasile%C3%B1a-raizen-recurrir%C3%A1-moelis-citigroup-210153104.html",
@@ -474,14 +482,6 @@
         "resumen": "",
         "medio": "MT Newswires",
         "titulo_fuente": "Los fondos cotizados en bolsa suben a medida que las acciones estadounidenses avanzan después del mediodía.",
-        "capturado": "2026-12-17T15:58:04-05:00"
-      },
-      {
-        "titulo": "EE. UU. reporta la menor alza poblacional histórica tras la política migratoria de Trump",
-        "url": "https://es.finance.yahoo.com/noticias/ee-uu-registra-menor-crecimiento-175533142.html",
-        "resumen": "",
-        "medio": "Bloomberg",
-        "titulo_fuente": "EE.UU. registra el menor crecimiento demográfico de su historia tras la ofensiva migratoria de Trump",
         "capturado": "2026-12-17T15:58:04-05:00"
       }
     ]
