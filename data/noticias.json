@@ -1,9 +1,33 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-20T10:04:07-05:00",
-  "nuevos_en_esta_corrida": 7,
+  "actualizado": "2026-12-20T14:28:11-05:00",
+  "nuevos_en_esta_corrida": 3,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "BitGo aventaja por 0.8 puntos a Coinbase, encargado de la custodia del Bitcoin de BlackRock",
+        "url": "https://es.finance.yahoo.com/noticias/bitgo-supera-coinbase-custodio-bitcoin-182600727.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "BitGo supera a Coinbase, custodio de Bitcoin de BlackRock, por 0.8 puntos",
+        "capturado": "2026-12-20T14:28:11-05:00"
+      },
+      {
+        "titulo": "Reino Unido frena: bajan ventas vehiculares y el Banco de Inglaterra analiza otra alza de tasas",
+        "url": "https://es.finance.yahoo.com/noticias/reino-unido-estanca-caen-ventas-113406290.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Reino Unido se estanca: caen ventas de coches y el Banco de Inglaterra sopesa otra subida de tipos",
+        "capturado": "2026-12-20T14:28:11-05:00"
+      },
+      {
+        "titulo": "Fuentes informan que un dron impacta dos buques petroleros en terminales iraquíes de Basora",
+        "url": "https://es.finance.yahoo.com/noticias/petroleros-alcanzados-dron-puertos-iraqu%C3%ADes-150623630.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Dos petroleros son alcanzados por un dron en puertos iraquíes de Basora, dicen fuentes",
+        "capturado": "2026-12-20T14:28:11-05:00"
+      },
       {
         "titulo": "Analistas dudan del valor del oro para 2027 y estos son los motivos",
         "url": "https://es.finance.yahoo.com/noticias/expertos-optimistas-precio-oro-2027-124244649.html",
@@ -458,30 +482,6 @@
         "resumen": "",
         "medio": "Reuters",
         "titulo_fuente": "Estados Unidos mantiene conversaciones preliminares para enviar petróleo a China para su refinación: secretario de Energía",
-        "capturado": "2026-12-17T19:22:13-05:00"
-      },
-      {
-        "titulo": "Bolsas de EE. UU. suben por papeles de semiconductores, bonos del Tesoro y petróleo al alza",
-        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-repuntan-221258427.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses repuntan gracias al alza de las megacapitalizaciones de semiconductores en medio de las ganancias en los rendimientos de los bonos del Tesoro y el petróleo crudo.",
-        "capturado": "2026-12-17T19:22:13-05:00"
-      },
-      {
-        "titulo": "Dudan si ya se debe comprar a Nvidia y se jugarán otra movida del CEO Jensen Huang",
-        "url": "https://es.finance.yahoo.com/noticias/demasiado-pronto-comprar-acciones-nvidia-220000625.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "¿Es demasiado pronto para comprar acciones de Nvidia? Inversores apuestan por otra salida del CEO Jensen Huang",
-        "capturado": "2026-12-17T19:22:13-05:00"
-      },
-      {
-        "titulo": "Micron cede 5% pese a trimestre récord y recompra de 36 mil millones de dólares",
-        "url": "https://es.finance.yahoo.com/noticias/acciones-micron-caen-5-trimestre-211333731.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Las acciones de Micron caen 5% a pesar de un trimestre récord y recompra de 36 mil millones de dólares",
         "capturado": "2026-12-17T19:22:13-05:00"
       }
     ]
