@@ -1,9 +1,33 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-19T21:08:45-05:00",
-  "nuevos_en_esta_corrida": 1,
+  "actualizado": "2026-12-20T03:36:07-05:00",
+  "nuevos_en_esta_corrida": 3,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Bitcoin exhibe una inusual señal previa a un alza de fin de año del 26 por ciento",
+        "url": "https://es.finance.yahoo.com/noticias/bitcoin-mostrando-se%C3%B1al-com%C3%BAn-antecedi%C3%B3-063029561.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Bitcoin está mostrando una señal poco común que antecedió a un rally navideño del 26%",
+        "capturado": "2026-12-20T03:36:07-05:00"
+      },
+      {
+        "titulo": "Disponible gratis la nueva versión 3D de Dune 2 de 1992 con cambio gráfico táctil",
+        "url": "https://es-us.noticias.yahoo.com/descarga-gratis-remake-3d-dune-203123735.html",
+        "resumen": "",
+        "medio": "Tarreo",
+        "titulo_fuente": "Descarga gratis el remake en 3D de Dune 2, que reconstruye el juego de estrategia de 1992 y cambia a sus gráficos originales con solo apretar una tecla",
+        "capturado": "2026-12-20T03:36:07-05:00"
+      },
+      {
+        "titulo": "Japón formará un grupo jurídico global para detener la piratería de juegos y manga",
+        "url": "https://es-us.noticias.yahoo.com/aumento-pirater%C3%ADa-videojuegos-anime-manga-171059848.html",
+        "resumen": "",
+        "medio": "Tarreo",
+        "titulo_fuente": "Ante el aumento de la piratería de videojuegos, anime y manga, Japón creará un equipo legal que frene el robo digital en todo el mundo",
+        "capturado": "2026-12-20T03:36:07-05:00"
+      },
       {
         "titulo": "Francia quita de su presupuesto 2027 los controvertidos proyectos de gravámenes a los activos digitales",
         "url": "https://es.finance.yahoo.com/noticias/francia-elimina-pol%C3%A9micos-planes-impuestos-223826579.html",
@@ -458,30 +482,6 @@
         "resumen": "",
         "medio": "Reuters",
         "titulo_fuente": "Secretario Comercio EEUU, ante molestia en el Congreso, intenta desviar la culpa por caso Nvidia",
-        "capturado": "2026-12-17T15:58:04-05:00"
-      },
-      {
-        "titulo": "Modificación: Las empresas de semiconductores elevan las bolsas de EE UU con poco volumen y alza de bonos",
-        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-fabricantes-chips-impulsan-alza-190438388.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Actualización: Los fabricantes de chips impulsan al alza los índices bursátiles estadounidenses en medio de bajos volúmenes de negociación y el aumento vertiginoso de los rendimientos de los bonos del Tesoro.",
-        "capturado": "2026-12-17T15:58:04-05:00"
-      },
-      {
-        "titulo": "Menor impuesto de Brasil a compras baratas fomenta el comercio digital pese a trabas",
-        "url": "https://es.finance.yahoo.com/noticias/rebaja-fiscal-brasil-importaciones-costo-183345186.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Rebaja fiscal de Brasil a importaciones de bajo costo impulsa ventas en línea en medio de restricciones",
-        "capturado": "2026-12-17T15:58:04-05:00"
-      },
-      {
-        "titulo": "Los ETF repuntan mientras los títulos de EE. UU. ganan terreno pasada la mitad del día",
-        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-suben-medida-181413717.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Los fondos cotizados en bolsa suben a medida que las acciones estadounidenses avanzan después del mediodía.",
         "capturado": "2026-12-17T15:58:04-05:00"
       }
     ]
