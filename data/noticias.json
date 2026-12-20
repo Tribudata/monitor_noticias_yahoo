@@ -1,9 +1,65 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-20T03:36:07-05:00",
-  "nuevos_en_esta_corrida": 3,
+  "actualizado": "2026-12-20T10:04:07-05:00",
+  "nuevos_en_esta_corrida": 7,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Analistas dudan del valor del oro para 2027 y estos son los motivos",
+        "url": "https://es.finance.yahoo.com/noticias/expertos-optimistas-precio-oro-2027-124244649.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Los expertos no son optimistas sobre el precio del oro en 2027. Aquí te explicamos por qué",
+        "capturado": "2026-12-20T10:04:07-05:00"
+      },
+      {
+        "titulo": "Baja la compra de soja de China a Brasil en noviembre por poca demanda",
+        "url": "https://es.finance.yahoo.com/noticias/importaciones-chinas-soja-procedentes-brasil-124214307.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Las importaciones chinas de soja procedentes de Brasil caen en noviembre debido a escasa demanda",
+        "capturado": "2026-12-20T10:04:07-05:00"
+      },
+      {
+        "titulo": "Egipto levanta ruta comercial en el Sinaí que conecta Europa con Jordania, Irak y Siria",
+        "url": "https://es.finance.yahoo.com/noticias/egipto-construye-corredor-comercial-sina%C3%AD-115154702.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Egipto construye un nuevo corredor comercial en el Sinaí para unir Europa con Jordania, Irak y Siria",
+        "capturado": "2026-12-20T10:04:07-05:00"
+      },
+      {
+        "titulo": "Bitcoin sufre gran migración cuántica y su exposición baja del 30 por ciento",
+        "url": "https://es.finance.yahoo.com/noticias/bitcoin-registra-migraci%C3%B3n-cu%C3%A1ntica-exposici%C3%B3n-101614850.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Bitcoin registra la mayor migración cuántica, exposición cae por debajo del 30%",
+        "capturado": "2026-12-20T10:04:07-05:00"
+      },
+      {
+        "titulo": "Medidas fiscales de la OCDE para abaratar vivienda que España no usa",
+        "url": "https://es.finance.yahoo.com/noticias/intentan-abaratar-vivienda-pa%C3%ADses-ocde-060000146.html",
+        "resumen": "",
+        "medio": "Estrategias de inversión",
+        "titulo_fuente": "Así intentan abaratar la vivienda otros países de la OCDE con medidas fiscales que España no aplica",
+        "capturado": "2026-12-20T10:04:07-05:00"
+      },
+      {
+        "titulo": "Adquirir, aguardar o vender Aplícalo antes de invertir capital",
+        "url": "https://es.finance.yahoo.com/noticias/comprar-esperar-salir-pract%C3%ADcalo-dinero-060000151.html",
+        "resumen": "",
+        "medio": "Estrategias de inversión",
+        "titulo_fuente": "¿Comprar, esperar o salir? Practícalo antes de poner dinero",
+        "capturado": "2026-12-20T10:04:07-05:00"
+      },
+      {
+        "titulo": "Se concretó el fracaso sin prima en Acciona Energía y ni los fondos oportunistas logran ganancias",
+        "url": "https://es.finance.yahoo.com/noticias/consum%C3%B3-desastre-prima-acciona-energ%C3%ADa-060000352.html",
+        "resumen": "",
+        "medio": "Estrategias de inversión",
+        "titulo_fuente": "Se consumó el desastre “sin prima” en Acciona Energía: ni siquiera los fondos oportunistas sacan partido",
+        "capturado": "2026-12-20T10:04:07-05:00"
+      },
       {
         "titulo": "Bitcoin exhibe una inusual señal previa a un alza de fin de año del 26 por ciento",
         "url": "https://es.finance.yahoo.com/noticias/bitcoin-mostrando-se%C3%B1al-com%C3%BAn-antecedi%C3%B3-063029561.html",
@@ -427,62 +483,6 @@
         "medio": "BeInCrypto",
         "titulo_fuente": "Las acciones de Micron caen 5% a pesar de un trimestre récord y recompra de 36 mil millones de dólares",
         "capturado": "2026-12-17T19:22:13-05:00"
-      },
-      {
-        "titulo": "Tres motivos del alza cripto actual mientras el Bitcoin gana 8%",
-        "url": "https://es.finance.yahoo.com/noticias/3-razones-detr%C3%A1s-rally-cripto-210355493.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "3 razones detrás del rally cripto de hoy mientras Bitcoin sube 8%",
-        "capturado": "2026-12-17T19:22:13-05:00"
-      },
-      {
-        "titulo": "Samsung pondrá fin a la fabricación de hornos en suelo mexicano por decisión de la Suprema Corte",
-        "url": "https://es.finance.yahoo.com/noticias/samsung-cerrar%C3%A1-producci%C3%B3n-hornos-m%C3%A9xico-203044765.html",
-        "resumen": "",
-        "medio": "Bloomberg",
-        "titulo_fuente": "Samsung cerrará su producción de hornos en México tras fallo de la Suprema Corte",
-        "capturado": "2026-12-17T19:22:13-05:00"
-      },
-      {
-        "titulo": "La Ethereum Foundation frena un ataque devastador contra las bases matemáticas de Bitcoin",
-        "url": "https://es.finance.yahoo.com/noticias/ethereum-foundation-detiene-ataque-devastador-200000060.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "La Ethereum Foundation detiene un ataque «más devastador» contra las matemáticas detrás de Bitcoin",
-        "capturado": "2026-12-17T19:22:13-05:00"
-      },
-      {
-        "titulo": "Trump expresa frustración con el director del Fed y señala que recortar tipos aliviaría el pasivo",
-        "url": "https://es.finance.yahoo.com/noticias/trump-muestra-decepcionado-jefe-fed-204710793.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Trump se muestra \"decepcionado hasta ahora\" con jefe de la Fed, dice baja tasas podrían ayudar a reducir deuda",
-        "capturado": "2026-12-17T15:58:04-05:00"
-      },
-      {
-        "titulo": "Perú y Corea del Sur suscriben pactos de colaboración en industria, defensa y minerales esenciales",
-        "url": "https://es.finance.yahoo.com/noticias/per%C3%BA-corea-sur-firman-acuerdos-195745721.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Perú y Corea del Sur firman acuerdos de cooperación industrial, defensa y minerales críticos",
-        "capturado": "2026-12-17T15:58:04-05:00"
-      },
-      {
-        "titulo": "El ochenta por ciento de la modernización poscuántica de Binance culminó, con un factor norteamericano",
-        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-poscu%C3%A1ntica-binance-completada-80-195405753.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "La actualización poscuántica de Binance está completada en un 80%, con un comodín estadounidense",
-        "capturado": "2026-12-17T15:58:04-05:00"
-      },
-      {
-        "titulo": "Titular de Comercio de EE UU busca evadir la responsabilidad por el asunto Nvidia frente al Congreso",
-        "url": "https://es.finance.yahoo.com/noticias/secretario-comercio-eeuu-molestia-congreso-190759810.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Secretario Comercio EEUU, ante molestia en el Congreso, intenta desviar la culpa por caso Nvidia",
-        "capturado": "2026-12-17T15:58:04-05:00"
       }
     ]
   }
