@@ -1,9 +1,25 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-20T14:28:11-05:00",
-  "nuevos_en_esta_corrida": 3,
+  "actualizado": "2026-12-20T17:42:11-05:00",
+  "nuevos_en_esta_corrida": 2,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "SpaceX pospone prueba de vuelo del Starship por desperfecto en base de lanzamiento",
+        "url": "https://es.finance.yahoo.com/noticias/spacex-aplaza-vuelo-prueba-starship-214703236.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "SpaceX aplaza el vuelo de prueba de Starship debido a fallo en plataforma de lanzamiento",
+        "capturado": "2026-12-20T17:42:11-05:00"
+      },
+      {
+        "titulo": "Senado estadounidense avala norma sobre venta al exterior por inquietudes con Nvidia",
+        "url": "https://es.finance.yahoo.com/noticias/senado-eeuu-aprueba-ley-control-202909205.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "El Senado de EEUU aprueba una ley de control de exportaciones ante preocupaciones sobre Nvidia",
+        "capturado": "2026-12-20T17:42:11-05:00"
+      },
       {
         "titulo": "BitGo aventaja por 0.8 puntos a Coinbase, encargado de la custodia del Bitcoin de BlackRock",
         "url": "https://es.finance.yahoo.com/noticias/bitgo-supera-coinbase-custodio-bitcoin-182600727.html",
@@ -467,22 +483,6 @@
         "medio": "BeInCrypto",
         "titulo_fuente": "El gestor de fondos de cobertura Mark Yusko llama al precio de Bitcoin “zona de compra imperdible”",
         "capturado": "2026-12-18T00:45:27-05:00"
-      },
-      {
-        "titulo": "Los ensayos poscuánticos en XRP Ledger progresan con cuatro esquemas activos en AlphaNet",
-        "url": "https://es.finance.yahoo.com/noticias/pruebas-poscu%C3%A1nticas-xrp-ledger-avanzan-013544152.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Pruebas poscuánticas de XRP Ledger avanzan con 4 esquemas ejecutándose en AlphaNet",
-        "capturado": "2026-12-18T00:45:27-05:00"
-      },
-      {
-        "titulo": "Secretario de Energía dice que EE. UU. dialoga de forma previa para mandar crudo a refinar a China",
-        "url": "https://es.finance.yahoo.com/noticias/estados-unidos-mantiene-conversaciones-preliminares-223500020.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Estados Unidos mantiene conversaciones preliminares para enviar petróleo a China para su refinación: secretario de Energía",
-        "capturado": "2026-12-17T19:22:13-05:00"
       }
     ]
   }
