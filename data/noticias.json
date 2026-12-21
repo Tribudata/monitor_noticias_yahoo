@@ -1,9 +1,73 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-21T03:28:13-05:00",
+  "actualizado": "2026-12-21T13:08:26-05:00",
   "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Putin destaca gran depósito gasífero ártico previsto antes para mandar a China",
+        "url": "https://es.finance.yahoo.com/noticias/putin-elogia-enorme-yacimiento-gas-170437143.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Putin elogia enorme yacimiento de gas del Ártico que en su día estaba destinado a exportaciones a China",
+        "capturado": "2026-12-21T13:08:26-05:00"
+      },
+      {
+        "titulo": "Congreso estadounidense avala usar nombres de quesos y vinos italianos como marcas genéricas",
+        "url": "https://es.finance.yahoo.com/noticias/parmigiano-mortadela-farm-bill-ee-154511301.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "El Congreso de EE.UU. aprueba usar nombres de quesos y vinos italianos como marcas genéricas en sus productos",
+        "capturado": "2026-12-21T13:08:26-05:00"
+      },
+      {
+        "titulo": "Bolsa de Nueva York avanza mientras títulos grandes suben a pesar de debilidad en semiconductores",
+        "url": "https://es.finance.yahoo.com/noticias/wall-street-sube-acciones-megacapitalizaci%C3%B3n-154332502.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Wall Street sube, ya que acciones de megacapitalización amplían alza pese a debilidad de los chips",
+        "capturado": "2026-12-21T13:08:26-05:00"
+      },
+      {
+        "titulo": "Moscú veto ingreso de semillas de cosechas clave para fomentar el agro interno",
+        "url": "https://es.finance.yahoo.com/noticias/rusia-proh%C3%ADbe-importaci%C3%B3n-semillas-principales-153758171.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Rusia prohíbe importación de semillas de principales cultivos en intento por impulsar producción local",
+        "capturado": "2026-12-21T13:08:26-05:00"
+      },
+      {
+        "titulo": "Eslovenia encabeza en 2026 el ranking económico de la OCDE según The Economist",
+        "url": "https://es.finance.yahoo.com/noticias/slovenia-lidera-2026-clasificaci%C3%B3n-econom%C3%ADas-143053762.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Eslovenia lidera en 2026 la clasificación de economías de la OCDE de 'The Economist'",
+        "capturado": "2026-12-21T13:08:26-05:00"
+      },
+      {
+        "titulo": "OpenAI suministra avanzados modelos de IA a ciertas firmas tras fallas con agentes",
+        "url": "https://es.finance.yahoo.com/noticias/openai-ofrece-potentes-modelos-ia-143651339.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "OpenAI ofrece potentes modelos IA a algunas empreasas, días después de problemas con agentes",
+        "capturado": "2026-12-21T13:08:26-05:00"
+      },
+      {
+        "titulo": "Ministro: Argentina avala plan de inversión de la petrolera Vista en Vaca Muerta por 5.800 millones de dólares",
+        "url": "https://es.finance.yahoo.com/noticias/argentina-aprueba-plan-inversi%C3%B3n-petrolera-143255335.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Argentina aprueba plan de inversión de petrolera Vista en Vaca Muerta por 5.800 million $: ministro",
+        "capturado": "2026-12-21T13:08:26-05:00"
+      },
+      {
+        "titulo": "Bolsas argentinas suben al tiempo que el Ejecutivo comunica inyección de divisas por swap con China",
+        "url": "https://es.finance.yahoo.com/noticias/mercados-financieros-argentina-alza-gobierno-142502651.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Mercados financieros de Argentina en alza, Gobierno anuncia desembolso de divisas de \"swap\" con China",
+        "capturado": "2026-12-21T13:08:26-05:00"
+      },
       {
         "titulo": "Ajax Resources conversa sobre modificar las condiciones del pacto para su yacimiento cuprífero español",
         "url": "https://es.finance.yahoo.com/noticias/ajax-resources-negocia-revisi%C3%B3n-t%C3%A9rminos-081609113.html",
@@ -419,70 +483,6 @@
         "medio": "BeInCrypto",
         "titulo_fuente": "¿Por qué subió el precio de Initia (INIT) esta semana? Mira el mercado de futuros",
         "capturado": "2026-12-18T12:48:01-05:00"
-      },
-      {
-        "titulo": "Coinbase reporta nueva filtración de información",
-        "url": "https://es.finance.yahoo.com/noticias/coinbase-sufre-filtraci%C3%B3n-datos-164413018.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Coinbase sufre otra filtración de datos",
-        "capturado": "2026-12-18T12:48:01-05:00"
-      },
-      {
-        "titulo": "El costo del crédito bajó 75 % en el cuarto trimestre y esto continuaba cancelándose de forma digital",
-        "url": "https://es.finance.yahoo.com/noticias/tasas-financiaci%C3%B3n-cayeron-75-cuarto-164051183.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Las tasas de financiación cayeron 75 % en el cuarto trimestre. Esto es lo que aún pagaba on-chain",
-        "capturado": "2026-12-18T12:48:01-05:00"
-      },
-      {
-        "titulo": "Duda entre rapidez y claridad: TxFlow, DefiLlama y ETHGlobal discuten la infraestructura descentralizada",
-        "url": "https://es.finance.yahoo.com/noticias/velocidad-transparencia-txflow-defillama-ethglobal-162145979.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "¿Velocidad o transparencia? TxFlow, DefiLlama y ETHGlobal sobre la Trust Stack de las finanzas on-chain",
-        "capturado": "2026-12-18T12:48:01-05:00"
-      },
-      {
-        "titulo": "Fuentes señalan que oficiales de EE UU buscaron cuestionar a un socio de Lutnick por tráfico de chips",
-        "url": "https://es.finance.yahoo.com/noticias/funcionarios-eeuu-intentaron-interrogar-colaborador-151809848.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Funcionarios EEUU intentaron interrogar a colaborador de Lutnick sobre contrabando de chips: fuentes",
-        "capturado": "2026-12-18T12:48:01-05:00"
-      },
-      {
-        "titulo": "Indra sella alianza con Rheinmetall para entregar más de 200 camiones a tropas españolas",
-        "url": "https://es.finance.yahoo.com/noticias/indra-firma-acuerdo-rheinmetall-suministrar-114307933.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Indra firma un acuerdo con Rheinmetall para suministrar más de 200 camiones al ejército español",
-        "capturado": "2026-12-18T07:03:23-05:00"
-      },
-      {
-        "titulo": "Títulos de Nvidia trepan cerca de 12% luego de que Lutnick descarte cargos contra Jensen Huang",
-        "url": "https://es.finance.yahoo.com/noticias/nvidia-sube-12-lutnick-cree-113602325.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Las acciones de Nvidia suben casi un 12% tras decir Lutnick que Jensen Huang no debe ser imputado",
-        "capturado": "2026-12-18T07:03:23-05:00"
-      },
-      {
-        "titulo": "World Liberty, aliada de Trump, pagará costos legales de Justin Sun tras aviso tardío en EAU",
-        "url": "https://es.finance.yahoo.com/noticias/world-liberty-respaldada-trump-cubrir%C3%A1-112535115.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "World Liberty, respaldada por Trump, cubrirá los gastos legales de Justin Sun tras una revelación tardía en Emiratos Árabes Unidos",
-        "capturado": "2026-12-18T07:03:23-05:00"
-      },
-      {
-        "titulo": "Parlamento brasileño avala gasto 2027 con superávit primario por encima de la meta fiscal",
-        "url": "https://es.finance.yahoo.com/noticias/congreso-brasil-aprueba-presupuesto-2027-112054356.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Congreso de Brasil aprueba presupuesto 2027 con un superávit primario superior al objetivo fiscal",
-        "capturado": "2026-12-18T07:03:23-05:00"
       }
     ]
   }
