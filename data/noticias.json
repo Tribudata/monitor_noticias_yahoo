@@ -1,9 +1,73 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-20T20:50:56-05:00",
-  "nuevos_en_esta_corrida": 2,
+  "actualizado": "2026-12-21T03:28:13-05:00",
+  "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Ajax Resources conversa sobre modificar las condiciones del pacto para su yacimiento cuprífero español",
+        "url": "https://es.finance.yahoo.com/noticias/ajax-resources-negocia-revisi%C3%B3n-t%C3%A9rminos-081609113.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Ajax Resources negocia la revisión de los términos del acuerdo para su proyecto de cobre en España.",
+        "capturado": "2026-12-21T03:28:13-05:00"
+      },
+      {
+        "titulo": "Tres liberaciones de tokens para seguir en la cuarta semana de diciembre de 2026",
+        "url": "https://es.finance.yahoo.com/noticias/3-desbloqueos-tokens-vigilar-cuarta-080000297.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "3 desbloqueos de tokens a vigilar en la cuarta semana de diciembre de 2026",
+        "capturado": "2026-12-21T03:28:13-05:00"
+      },
+      {
+        "titulo": "El Banco de Japón subirá los tipos al 2,0% y después pausará, de acuerdo con un exfuncionario",
+        "url": "https://es.finance.yahoo.com/noticias/banco-jap%C3%B3n-elevar%C3%A1-tasas-2-073419943.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "El Banco de Japón elevará las tasas al 2,0% y luego hará una pausa, según un exresponsable",
+        "capturado": "2026-12-21T03:28:13-05:00"
+      },
+      {
+        "titulo": "Ciudadanos de Portugal proyectan un consumo promedio de 408 euros navideños, tope desde 2009",
+        "url": "https://es.finance.yahoo.com/noticias/portugueses-prev%C3%A9n-gasto-medio-408-064404877.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Los portugueses prevén un gasto medio de 408 euros en Navidad, la mayor previsión desde 2009",
+        "capturado": "2026-12-21T03:28:13-05:00"
+      },
+      {
+        "titulo": "El consumo europeo en compras de Navidad aumentará un 3,4% durante este año",
+        "url": "https://es.finance.yahoo.com/noticias/europeos-gastar%C3%A1n-3-4-compras-051348958.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Los europeos gastarán un 3,4% más en compras navideñas este año",
+        "capturado": "2026-12-21T03:28:13-05:00"
+      },
+      {
+        "titulo": "La divisa estadounidense imita la senda de 2018, periodo que concluyó con un ajuste",
+        "url": "https://es.finance.yahoo.com/noticias/d%C3%B3lar-repite-camino-2018-a%C3%B1o-062432110.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "El dólar repite su camino de 2018, y ese año terminó con una corrección",
+        "capturado": "2026-12-21T03:28:13-05:00"
+      },
+      {
+        "titulo": "OpenAI elimina los agentes que capacitaron a una inteligencia artificial descendiente",
+        "url": "https://es.finance.yahoo.com/noticias/openai-cancela-agentes-entrenaron-ia-052653883.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "OpenAI cancela los agentes que entrenaron a una IA “hija”",
+        "capturado": "2026-12-21T03:28:13-05:00"
+      },
+      {
+        "titulo": "Un supuesto drenaje de puente por 4,97 millones de dólares desploma a TAC a su mínimo histórico",
+        "url": "https://es.finance.yahoo.com/noticias/presunto-drenaje-puente-4-97-042419345.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Un presunto drenaje de puente por 4.97 millones de dólares acaba de llevar a TAC a su precio más bajo de la historia",
+        "capturado": "2026-12-21T03:28:13-05:00"
+      },
       {
         "titulo": "Michael Saylor lanza una contundente declaración sobre Bitcoin y la computación cuántica",
         "url": "https://es.finance.yahoo.com/noticias/michael-saylor-afirmaci%C3%B3n-audaz-bitcoin-004705068.html",
@@ -419,70 +483,6 @@
         "medio": "Reuters",
         "titulo_fuente": "Congreso de Brasil aprueba presupuesto 2027 con un superávit primario superior al objetivo fiscal",
         "capturado": "2026-12-18T07:03:23-05:00"
-      },
-      {
-        "titulo": "Kazimir, del BCE, señala que haría falta una política monetaria más restrictiva",
-        "url": "https://es.finance.yahoo.com/noticias/kazimir-bce-afirma-ser-necesario-105907346.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Kazimir, del BCE, afirma que podría ser necesario un mayor endurecimiento de la política monetaria",
-        "capturado": "2026-12-18T07:03:23-05:00"
-      },
-      {
-        "titulo": "India analiza proyecto de 3.600 millones de dólares para incentivar compra de aeronaves nacionales",
-        "url": "https://es.finance.yahoo.com/noticias/india-eval%C3%BAa-plan-3-600-105211071.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "India evalúa plan de 3.600 millones de dólares para que aerolíneas compren aviones hechos en el país",
-        "capturado": "2026-12-18T07:03:23-05:00"
-      },
-      {
-        "titulo": "Congreso estadounidense prohíbe por 15 años autos chinos y favorece a Mercedes-Benz",
-        "url": "https://es.finance.yahoo.com/noticias/congreso-ee-uu-veta-15-095954243.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "El Congreso de EE.UU. veta durante 15 años los coches chinos y beneficia a Mercedes-Benz",
-        "capturado": "2026-12-18T07:03:23-05:00"
-      },
-      {
-        "titulo": "El Banco de Japón eleva la tasa cerca del 1,5% para frenar la inflación, pico de 31 años",
-        "url": "https://es.finance.yahoo.com/noticias/banco-jap%C3%B3n-sube-tipo-torno-053430755.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "El Banco de Japón sube el tipo en torno al 1,5% para estabilizar la inflación, máximo en 31 años",
-        "capturado": "2026-12-18T00:45:27-05:00"
-      },
-      {
-        "titulo": "Sueldos de EE.UU. ante Europa: mayores anuales, mas la distancia por hora disminuye",
-        "url": "https://es.finance.yahoo.com/noticias/salarios-ee-uu-frente-europa-050823412.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Salarios en EE.UU. frente a Europa: más altos al año, pero la brecha por hora se reduce",
-        "capturado": "2026-12-18T00:45:27-05:00"
-      },
-      {
-        "titulo": "Cramer ve a Jensen Huang sin líos tras cita de Lutnick, mas senadores piden mas",
-        "url": "https://es.finance.yahoo.com/noticias/cramer-jensen-huang-libre-problemas-033000155.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Cramer dice que Jensen Huang está libre de problemas tras la audiencia de Lutnick, pero los senadores quieren más",
-        "capturado": "2026-12-18T00:45:27-05:00"
-      },
-      {
-        "titulo": "Toomey de Morgan Stanley menciona bajón extremo cuando la Fed prevé mas alzas de tipos",
-        "url": "https://es.finance.yahoo.com/noticias/toomey-morgan-stanley-habla-pesimismo-030200666.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Toomey de Morgan Stanley habla de pesimismo máximo mientras la Fed proyecta más subidas de tasas",
-        "capturado": "2026-12-18T00:45:27-05:00"
-      },
-      {
-        "titulo": "Yardeni ve factible un incremento extra de tasas de la Fed, pero duda el organismo",
-        "url": "https://es.finance.yahoo.com/noticias/yardeni-1-subida-tasa-inter%C3%A9s-023728536.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Yardeni dice que 1 subida más de la tasa de interés de la Fed podría ser suficiente, pero ¿está de acuerdo la Fed?",
-        "capturado": "2026-12-18T00:45:27-05:00"
       }
     ]
   }
