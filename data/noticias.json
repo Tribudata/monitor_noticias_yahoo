@@ -1,9 +1,25 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-20T17:42:11-05:00",
+  "actualizado": "2026-12-20T20:50:56-05:00",
   "nuevos_en_esta_corrida": 2,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Michael Saylor lanza una contundente declaración sobre Bitcoin y la computación cuántica",
+        "url": "https://es.finance.yahoo.com/noticias/michael-saylor-afirmaci%C3%B3n-audaz-bitcoin-004705068.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Michael Saylor hace una afirmación audaz sobre Bitcoin y la computación cuántica",
+        "capturado": "2026-12-20T20:50:56-05:00"
+      },
+      {
+        "titulo": "Analizamos el enigmático mensaje de Robert Kiyosaki posterior a su retiro de las criptomonedas",
+        "url": "https://es.finance.yahoo.com/noticias/desciframos-publicaci%C3%B3n-cr%C3%ADptica-robert-kiyosaki-220908262.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Desciframos la publicación críptica de Robert Kiyosaki tras su salida de las criptomonedas",
+        "capturado": "2026-12-20T20:50:56-05:00"
+      },
       {
         "titulo": "SpaceX pospone prueba de vuelo del Starship por desperfecto en base de lanzamiento",
         "url": "https://es.finance.yahoo.com/noticias/spacex-aplaza-vuelo-prueba-starship-214703236.html",
@@ -466,22 +482,6 @@
         "resumen": "",
         "medio": "BeInCrypto",
         "titulo_fuente": "Yardeni dice que 1 subida más de la tasa de interés de la Fed podría ser suficiente, pero ¿está de acuerdo la Fed?",
-        "capturado": "2026-12-18T00:45:27-05:00"
-      },
-      {
-        "titulo": "La inflación subyacente japonesa alcanza el 2,6% previo al incremento de tipos del BOJ y dudan del yen",
-        "url": "https://es.finance.yahoo.com/noticias/inflaci%C3%B3n-subyacente-jap%C3%B3n-llega-2-023000132.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "La inflación subyacente de Japón llega a 2.6% antes de la subida de tasas del BOJ: ¿se recuperará el yen?",
-        "capturado": "2026-12-18T00:45:27-05:00"
-      },
-      {
-        "titulo": "El administrador de fondos Mark Yusko califica la cotización de Bitcoin como zona de compra imperdible",
-        "url": "https://es.finance.yahoo.com/noticias/gestor-fondos-cobertura-mark-yusko-020000841.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "El gestor de fondos de cobertura Mark Yusko llama al precio de Bitcoin “zona de compra imperdible”",
         "capturado": "2026-12-18T00:45:27-05:00"
       }
     ]
