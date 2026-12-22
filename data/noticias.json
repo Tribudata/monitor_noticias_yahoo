@@ -1,9 +1,73 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-21T13:08:26-05:00",
+  "actualizado": "2026-12-21T19:56:47-05:00",
   "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Wall Street sube impulsado por comunicación y alza de bonos pese a baja en chips",
+        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-avanzan-220701708.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses avanzan gracias a que los servicios de comunicación compensan las caídas de los fabricantes de chips, mientras que los rendimientos de los bonos del Tesoro suben.",
+        "capturado": "2026-12-21T19:56:47-05:00"
+      },
+      {
+        "titulo": "Ley sobre exportación de semiconductores recibe visto bueno de la Cámara baja de EE UU",
+        "url": "https://es.finance.yahoo.com/noticias/c%C3%A1mara-representantes-eeuu-aprueba-legislaci%C3%B3n-220609035.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Cámara de Representantes de EEUU aprueba legislación de control de exportaciones de chips",
+        "capturado": "2026-12-21T19:56:47-05:00"
+      },
+      {
+        "titulo": "Títulos de SpaceX alcanzan a 9,2 millones de menores al crecer finanzas de Trump",
+        "url": "https://es.finance.yahoo.com/noticias/acciones-spacex-llegan-9-2-215048766.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Las acciones de SpaceX llegan a 9.2 millones de niños mientras las cuentas de Trump se expanden",
+        "capturado": "2026-12-21T19:56:47-05:00"
+      },
+      {
+        "titulo": "Auxilio de la Casa Blanca a firma de EAU ligada a la familia Trump genera pugna por mina aurífera en Venezuela",
+        "url": "https://es.finance.yahoo.com/noticias/ayuda-casa-blanca-empresa-eau-214306776.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Ayuda Casa Blanca a empresa EAU con vínculos con familia Trump desata disputa sobre mina oro Venezuela",
+        "capturado": "2026-12-21T19:56:47-05:00"
+      },
+      {
+        "titulo": "Coinbase abandonaría las altcoins tras insinuación de su director sobre giro comercial",
+        "url": "https://es.finance.yahoo.com/noticias/coinbase-rindiendo-altcoins-ceo-insin%C3%BAa-201538927.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "¿Coinbase se está rindiendo con las altcoins? El CEO insinúa un cambio importante en el negocio",
+        "capturado": "2026-12-21T19:56:47-05:00"
+      },
+      {
+        "titulo": "Anglo American atraviesa una grave emergencia ambiental en Santiago por filtraciones mineras",
+        "url": "https://es.finance.yahoo.com/noticias/anglo-american-enfrenta-peores-crisis-201528179.html",
+        "resumen": "",
+        "medio": "Bloomberg",
+        "titulo_fuente": "Anglo American enfrenta una de las peores crisis ambientales de Santiago por derrames mineros",
+        "capturado": "2026-12-21T19:56:47-05:00"
+      },
+      {
+        "titulo": "Jensen Huang ofrece disculpas al personal de Nvidia tras varias semanas de inestabilidad",
+        "url": "https://es.finance.yahoo.com/noticias/jensen-huang-pide-disculpas-empleados-185357037.html",
+        "resumen": "",
+        "medio": "Bloomberg",
+        "titulo_fuente": "Jensen Huang pide disculpas a los empleados de Nvidia tras semanas de turbulencias",
+        "capturado": "2026-12-21T19:56:47-05:00"
+      },
+      {
+        "titulo": "Actualización: Las bolsas de EE UU extienden su tendencia positiva pese a las trabas para exportar chips de IA",
+        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-prolongan-185220757.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses prolongan su racha alcista a pesar de las restricciones a la exportación de chips de IA.",
+        "capturado": "2026-12-21T19:56:47-05:00"
+      },
       {
         "titulo": "Putin destaca gran depósito gasífero ártico previsto antes para mandar a China",
         "url": "https://es.finance.yahoo.com/noticias/putin-elogia-enorme-yacimiento-gas-170437143.html",
@@ -419,70 +483,6 @@
         "medio": "BeInCrypto",
         "titulo_fuente": "Usuarios de Binance en 4 países de la UE tienen 13 días antes de que cierren sus cuentas",
         "capturado": "2026-12-18T16:38:46-05:00"
-      },
-      {
-        "titulo": "Magistrado español suspende temporalmente indagación al venezolano Betancourt por ausencia de testimonio",
-        "url": "https://es.finance.yahoo.com/noticias/juez-espa%C3%B1ol-archiva-investigaci%C3%B3n-venezolano-194219781.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Juez español archiva, por el momento, investigación a venezolano Betancourt por falta de testimonio",
-        "capturado": "2026-12-18T16:38:46-05:00"
-      },
-      {
-        "titulo": "Actualización: Las bolsas de EE UU trepan por la extensión del alza en consumo e industria",
-        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-suben-184733745.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses suben gracias a la prolongación del repunte en los sectores de consumo discrecional e industrial.",
-        "capturado": "2026-12-18T16:38:46-05:00"
-      },
-      {
-        "titulo": "Los ETF progresan conforme los títulos norteamericanos trepan pasada la mitad del día",
-        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-avanzan-medida-180811379.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Los fondos cotizados en bolsa avanzan a medida que las acciones estadounidenses suben después del mediodía.",
-        "capturado": "2026-12-18T16:38:46-05:00"
-      },
-      {
-        "titulo": "Anthropic llega a su pico récord con Wall Street a la baja, previo a una compra bursátil de 18.7 mil millones",
-        "url": "https://es.finance.yahoo.com/noticias/anthropic-alcanza-m%C3%A1ximo-hist%C3%B3rico-wall-174916723.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Anthropic alcanza máximo histórico mientras Wall Street cae, horas antes de una compra en el índice de 18.7 mil millones de dólares",
-        "capturado": "2026-12-18T16:38:46-05:00"
-      },
-      {
-        "titulo": "Pacto comercial de autos eléctricos entre UE y Reino Unido demoraría dos años",
-        "url": "https://es.finance.yahoo.com/noticias/ue-reino-unido-aplazar-a%C3%B1os-165212797.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "UE y Reino Unido podrían aplazar dos años acuerdo comercial sobre vehículos eléctricos: fuentes",
-        "capturado": "2026-12-18T12:48:01-05:00"
-      },
-      {
-        "titulo": "Asiático Tipco procura pacto para traer petróleo venezolano",
-        "url": "https://es.finance.yahoo.com/noticias/tailand%C3%A9s-tipco-busca-acuerdo-importar-165122604.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Tailandés Tipco busca un acuerdo para importar crudo venezolano: fuentes",
-        "capturado": "2026-12-18T12:48:01-05:00"
-      },
-      {
-        "titulo": "Indicador de actividad en Argentina seguiría a la baja en octubre",
-        "url": "https://es.finance.yahoo.com/noticias/actividad-econ%C3%B3mica-argentina-mantendr%C3%ADa-racha-164825641.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Actividad económica de Argentina mantendría racha negativa en octubre",
-        "capturado": "2026-12-18T12:48:01-05:00"
-      },
-      {
-        "titulo": "Causas del alza en la cotización de Initia en el mercado de futuros",
-        "url": "https://es.finance.yahoo.com/noticias/subi%C3%B3-precio-initia-init-semana-164758012.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "¿Por qué subió el precio de Initia (INIT) esta semana? Mira el mercado de futuros",
-        "capturado": "2026-12-18T12:48:01-05:00"
       }
     ]
   }
