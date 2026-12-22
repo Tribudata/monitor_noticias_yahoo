@@ -1,9 +1,73 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-22T02:24:27-05:00",
+  "actualizado": "2026-12-22T10:13:34-05:00",
   "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Noruega ensayará en 2027 uno de los pioneros centros de datos flotantes",
+        "url": "https://es.finance.yahoo.com/noticias/noruega-probar%C3%A1-2027-centros-datos-151026558.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Noruega probará en 2027 uno de los primeros centros de datos flotantes",
+        "capturado": "2026-12-22T10:13:34-05:00"
+      },
+      {
+        "titulo": "Rumores del mercado: Banco Santander obligado a pagar a Andrea Orcel 41 millones de euros por retirar su oferta de CEO",
+        "url": "https://es.finance.yahoo.com/noticias/rumores-mercado-banco-santander-condenado-143747650.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Rumores del mercado: Banco Santander condenado a pagar a Andrea Orcel 41 millones de euros por retirar la oferta de trabajo como CEO.",
+        "capturado": "2026-12-22T10:13:34-05:00"
+      },
+      {
+        "titulo": "Bolsa argentina avanza y encadena cuatro jornadas seguidas al alza",
+        "url": "https://es.finance.yahoo.com/noticias/bolsa-argentina-sube-acumula-cuarta-142952956.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Bolsa argentina sube y acumula cuarta sesión consecutiva en alza",
+        "capturado": "2026-12-22T10:13:34-05:00"
+      },
+      {
+        "titulo": "EEUU otorga trámite prioritario a la vacuna oncológica personalizada de Merck y Moderna",
+        "url": "https://es.finance.yahoo.com/noticias/eeuu-concede-revisi%C3%B3n-prioritaria-vacuna-142927323.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "EEUU concede una revisión prioritaria a la vacuna personalizada contra el cáncer de Merck y Moderna",
+        "capturado": "2026-12-22T10:13:34-05:00"
+      },
+      {
+        "titulo": "Entidad china de semiconductores solicita respuestas tras medida de EEUU",
+        "url": "https://es.finance.yahoo.com/noticias/organismo-chino-semiconductores-pide-contramedidas-142559871.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Organismo chino de semiconductores pide contramedidas tras decisión de EEUU",
+        "capturado": "2026-12-22T10:13:34-05:00"
+      },
+      {
+        "titulo": "ETF caen y futuros bursátiles mixtos este martes antes de abrir, y acciones de chips bajan por restricciones",
+        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-bajan-futuros-141329352.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Los fondos cotizados en bolsa bajan y los futuros de renta variable presentan resultados mixtos antes de la apertura del mercado el martes, mientras que las acciones de semiconductores caen en medio de las restricciones a las exportaciones.",
+        "capturado": "2026-12-22T10:13:34-05:00"
+      },
+      {
+        "titulo": "Firmas chinas podrían adquirir próximamente procesadores de inteligencia artificial de Intel en vez de Nvidia",
+        "url": "https://es.finance.yahoo.com/noticias/compa%C3%B1%C3%ADas-chinas-pronto-comprar-chips-141148344.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Compañías chinas podrían pronto comprar chips de IA de Intel en lugar de los de Nvidia",
+        "capturado": "2026-12-22T10:13:34-05:00"
+      },
+      {
+        "titulo": "Irán anuncia represalias tras responsabilizar a Estados Unidos por ofensiva letal en territorio iraquí",
+        "url": "https://es.finance.yahoo.com/noticias/ir%C3%A1n-promete-venganza-atribuir-ee-140233314.html",
+        "resumen": "",
+        "medio": "Bloomberg",
+        "titulo_fuente": "Irán promete venganza tras atribuir a EE.UU. un ataque mortal en Irak",
+        "capturado": "2026-12-22T10:13:34-05:00"
+      },
       {
         "titulo": "Aumenta la venta de carros en Europa al tiempo que el sector fabril atraviesa dificultades",
         "url": "https://es.finance.yahoo.com/noticias/mercado-autom%C3%B3vil-crece-europa-industria-065827536.html",
@@ -419,70 +483,6 @@
         "medio": "BeInCrypto",
         "titulo_fuente": "Los ETF de XRP registran su peor mes. ¿Bajará más el precio?",
         "capturado": "2026-12-19T18:22:24-05:00"
-      },
-      {
-        "titulo": "Anglo American frena mina chilena de cobre Los Bronces luego de un fallo de las autoridades",
-        "url": "https://es.finance.yahoo.com/noticias/anglo-american-detiene-mina-chilena-203944427.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Anglo American dice detiene mina chilena de cobre Los Bronces tras resolución de autoridades",
-        "capturado": "2026-12-19T18:22:24-05:00"
-      },
-      {
-        "titulo": "China lograría vencer en la pugna de inteligencia artificial y los títulos estadounidenses correrán más peligro en 2027",
-        "url": "https://es.finance.yahoo.com/noticias/china-ganar-carrera-ia-acciones-182049414.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "China podría ganar la carrera de IA mientras las acciones de Estados Unidos enfrentan mayor riesgo en 2027",
-        "capturado": "2026-12-19T15:28:36-05:00"
-      },
-      {
-        "titulo": "Podria Marco Rubio ser un mejor presidente procrypto que Trump en 2029",
-        "url": "https://es.finance.yahoo.com/noticias/marco-rubio-ser-presidente-pro-153844010.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "¿Podría Marco Rubio ser un mejor presidente pro-cripto que Trump en 2029?",
-        "capturado": "2026-12-19T12:30:03-05:00"
-      },
-      {
-        "titulo": "Congreso de Colombia aprueba ley fiscal debil insuficiente para ordenar las finanzas publicas",
-        "url": "https://es.finance.yahoo.com/noticias/congreso-colombia-aprueba-diluida-ley-134057566.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Congreso de Colombia aprueba diluida ley fiscal, insuficiente para poner en orden las finanzas públicas",
-        "capturado": "2026-12-19T12:30:03-05:00"
-      },
-      {
-        "titulo": "Soldado estadounidense es condenado luego de apostar 400000 dolares en Polymarket",
-        "url": "https://es.finance.yahoo.com/noticias/soldado-estadounidense-condenado-apostar-400-130936863.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "El soldado estadounidense es condenado tras apostar 400.000 dólares en Polymarket",
-        "capturado": "2026-12-19T12:30:03-05:00"
-      },
-      {
-        "titulo": "Crecimiento del tequila en Mexico ensucia rios y arroyos con residuos industriales",
-        "url": "https://es.finance.yahoo.com/noticias/auge-tequila-m%C3%A9xico-contamina-r%C3%ADos-125804554.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Auge del tequila en México contamina ríos y arroyos con desechos industriales",
-        "capturado": "2026-12-19T12:30:03-05:00"
-      },
-      {
-        "titulo": "Vertimientos industriales de la producción de tequila en México contaminan cuerpos de agua",
-        "url": "https://es.finance.yahoo.com/noticias/auge-tequila-m%C3%A9xico-contamina-r%C3%ADos-120937213.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Auge del tequila en México contamina ríos y arroyos con desechos industriales",
-        "capturado": "2026-12-19T07:57:58-05:00"
-      },
-      {
-        "titulo": "Francia saca adelante el presupuesto de 2027 luego de superar mociones de censura",
-        "url": "https://es.finance.yahoo.com/noticias/francia-aprueba-presupuesto-2027-rechazo-083548000.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Francia aprueba el presupuesto de 2027 tras el rechazo de las últimas mociones de censura",
-        "capturado": "2026-12-19T07:57:58-05:00"
       }
     ]
   }
