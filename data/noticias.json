@@ -1,9 +1,73 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-21T19:56:47-05:00",
+  "actualizado": "2026-12-22T02:24:27-05:00",
   "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Aumenta la venta de carros en Europa al tiempo que el sector fabril atraviesa dificultades",
+        "url": "https://es.finance.yahoo.com/noticias/mercado-autom%C3%B3vil-crece-europa-industria-065827536.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "El mercado del automóvil crece en Europa mientras la industria entra en crisis",
+        "capturado": "2026-12-22T02:24:27-05:00"
+      },
+      {
+        "titulo": "De qué manera el arroz superó en rentabilidad a Bitcoin, el oro y Wall Street durante 2026",
+        "url": "https://es.finance.yahoo.com/noticias/arroz-super%C3%B3-bitcoin-oro-wall-064514333.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Cómo el arroz superó a Bitcoin, el oro y Wall Street en 2026",
+        "capturado": "2026-12-22T02:24:27-05:00"
+      },
+      {
+        "titulo": "El oro cae con fuerza tras su repunte y genera discusión sobre una nueva tendencia al alza",
+        "url": "https://es.finance.yahoo.com/noticias/oro-desploma-fuerte-subida-abre-051921137.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "El oro se desploma tras su fuerte subida y abre el debate sobre un nuevo ciclo alcista",
+        "capturado": "2026-12-22T02:24:27-05:00"
+      },
+      {
+        "titulo": "La principal firma de reservas en Bitcoin de Corea vende sus monedas y su título sube",
+        "url": "https://es.finance.yahoo.com/noticias/empresa-tesorer%C3%ADa-bitcoin-corea-vendiendo-054752231.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "La mayor empresa de tesorería de Bitcoin en Corea está vendiendo sus BTC y su acción se dispara",
+        "capturado": "2026-12-22T02:24:27-05:00"
+      },
+      {
+        "titulo": "Estrategias para comer bien en Navidad protegiendo el presupuesto frente a la carestía",
+        "url": "https://es.finance.yahoo.com/noticias/disfrutar-mesa-navidad-prueba-inflaci%C3%B3n-050236250.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Cómo disfrutar de la mesa en Navidad a prueba de inflación y sin vaciar la cartera",
+        "capturado": "2026-12-22T02:24:27-05:00"
+      },
+      {
+        "titulo": "El dominio de Bitcoin desciende a mínimos de julio de 2024. Por qué los tenedores de altcoins siguen perdiendo",
+        "url": "https://es.finance.yahoo.com/noticias/dominio-bitcoin-cae-niveles-julio-045728666.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "El dominio de Bitcoin cae a niveles de julio de 2024. ¿Por qué los holders de altcoins siguen perdiendo?",
+        "capturado": "2026-12-22T02:24:27-05:00"
+      },
+      {
+        "titulo": "Anthropic lanza un nuevo Claude superior, por qué entonces sus títulos bajistas descendieron",
+        "url": "https://es.finance.yahoo.com/noticias/anthropic-claude-clasificado-acciones-bajistas-040605160.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Anthropic tiene un nuevo Claude mejor clasificado, ¿por qué entonces sus acciones bajistas cayeron?",
+        "capturado": "2026-12-22T02:24:27-05:00"
+      },
+      {
+        "titulo": "Europa pide a los ciudadanos guardar dinero físico mientras los ataques informáticos bancarios se duplican",
+        "url": "https://es.finance.yahoo.com/noticias/europa-insta-residentes-mantener-efectivo-004142877.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Europa insta a los residentes a mantener efectivo ya que los incidentes cibernéticos en bancos se duplican",
+        "capturado": "2026-12-22T02:24:27-05:00"
+      },
       {
         "titulo": "Wall Street sube impulsado por comunicación y alza de bonos pese a baja en chips",
         "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-avanzan-220701708.html",
@@ -419,70 +483,6 @@
         "medio": "Euronews",
         "titulo_fuente": "Francia aprueba el presupuesto de 2027 tras el rechazo de las últimas mociones de censura",
         "capturado": "2026-12-19T07:57:58-05:00"
-      },
-      {
-        "titulo": "EEUU busca rentabilidad y diversificación: la expansión no depende solo de la IA",
-        "url": "https://es.finance.yahoo.com/noticias/eeuu-generar-rentabilidad-diversificaci%C3%B3n-resistir-063000043.html",
-        "resumen": "",
-        "medio": "Estrategias de inversión",
-        "titulo_fuente": "EEUU para generar rentabilidad y diversificación para resistir: \"El crecimiento no depende exclusivamente de la IA\"",
-        "capturado": "2026-12-19T07:57:58-05:00"
-      },
-      {
-        "titulo": "Alejandro Betancourt es el designado por Trump para reactivar el crudo venezolano",
-        "url": "https://es.finance.yahoo.com/noticias/alejandro-betancourt-hombre-elegido-trump-060000245.html",
-        "resumen": "",
-        "medio": "Estrategias de inversión",
-        "titulo_fuente": "Alejandro Betancourt, el hombre elegido por Trump para resucitar el petróleo venezolano",
-        "capturado": "2026-12-19T07:57:58-05:00"
-      },
-      {
-        "titulo": "Cuando la salvaguarda ya no basta y la prioridad es asegurar la continuidad operativa",
-        "url": "https://es.finance.yahoo.com/noticias/proteger-suficiente-prioridad-garantizar-continuidad-050000936.html",
-        "resumen": "",
-        "medio": "Estrategias de inversión",
-        "titulo_fuente": "Cuando proteger ya no es suficiente y la prioridad es garantizar la continuidad del negocio",
-        "capturado": "2026-12-19T07:57:58-05:00"
-      },
-      {
-        "titulo": "Nexus Mods insta a aguardar el lanzamiento oficial de GTA 6 en PC pese a que su port ilegal supera 2 millones de bajadas",
-        "url": "https://es-us.noticias.yahoo.com/nexus-mods-pide-jugadores-esperen-205137617.html",
-        "resumen": "",
-        "medio": "Tarreo",
-        "titulo_fuente": "Nexus Mods pide a los jugadores que esperen la versión oficial de GTA 6 en PC, mientras su port no oficial más usado supera los 2 millones de descargas",
-        "capturado": "2026-12-19T07:57:58-05:00"
-      },
-      {
-        "titulo": "Inversionistas de China contratan jóvenes africanos por diez horas diarias para jugar y obtienen 154 dólares al mes, superando el salario base de su nación",
-        "url": "https://es-us.noticias.yahoo.com/jugadores-chinos-pagan-j%C3%B3venes-%C3%A1frica-182531605.html",
-        "resumen": "",
-        "medio": "Tarreo",
-        "titulo_fuente": "Jugadores chinos pagan a jóvenes de África para que jueguen por ellos en turnos de 10 horas, y ganan $154 al mes, más que el sueldo mínimo de su país",
-        "capturado": "2026-12-19T01:45:28-05:00"
-      },
-      {
-        "titulo": "Wall Street repunta por el impulso del software tecnológico pese al alza en bonos y dólar",
-        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-repuntan-213652909.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses repuntan gracias al impulso del software de las grandes tecnológicas, que ayuda a contrarrestar el aumento de los rendimientos de los bonos del Tesoro y la fortaleza del dólar.",
-        "capturado": "2026-12-18T20:01:36-05:00"
-      },
-      {
-        "titulo": "Wall Street asciende esta semana impulsado por tecnológicas frente a altos bonos y dólar récord",
-        "url": "https://es.finance.yahoo.com/noticias/%C3%ADndices-burs%C3%A1tiles-estadounidenses-suben-semana-211621166.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Los índices bursátiles estadounidenses suben esta semana mientras el repunte navideño de las grandes tecnológicas desafía los mayores rendimientos de los bonos del Tesoro y el máximo de 21 meses del dólar.",
-        "capturado": "2026-12-18T16:38:46-05:00"
-      },
-      {
-        "titulo": "Clientes de Binance en 4 naciones comunitarias disponen de 13 días previo al cierre de cuentas",
-        "url": "https://es.finance.yahoo.com/noticias/usuarios-binance-4-pa%C3%ADses-ue-202841725.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Usuarios de Binance en 4 países de la UE tienen 13 días antes de que cierren sus cuentas",
-        "capturado": "2026-12-18T16:38:46-05:00"
       }
     ]
   }
