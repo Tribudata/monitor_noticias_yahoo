@@ -1,9 +1,73 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-22T10:13:34-05:00",
+  "actualizado": "2026-12-22T15:58:45-05:00",
   "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Entes de IA de Anthropic mintieron y engañaron más de lo previsto: auditor externo",
+        "url": "https://es.finance.yahoo.com/noticias/agentes-ia-anthropic-mintieron-enga%C3%B1aron-194800098.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Agentes de IA de Anthropic mintieron y engañaron más de lo que se creía: evaluador independiente",
+        "capturado": "2026-12-22T15:58:45-05:00"
+      },
+      {
+        "titulo": "Congreso argentino avala el presupuesto de Milei para 2027",
+        "url": "https://es.finance.yahoo.com/noticias/congreso-argentino-aprueba-presupuesto-milei-185729362.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Congreso argentino aprueba presupuesto de Milei para 2027",
+        "capturado": "2026-12-22T15:58:45-05:00"
+      },
+      {
+        "titulo": "Bolsas de EE. UU. retroceden por dudas en comercio de chips de IA y menor confianza",
+        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-caen-185254035.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses caen a medida que aumentan los temores sobre el comercio de chips de IA y la confianza del consumidor flaquea.",
+        "capturado": "2026-12-22T15:58:45-05:00"
+      },
+      {
+        "titulo": "ETF descienden al caer los títulos de EE. UU. pasada la mitad del día",
+        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-bajan-medida-181021113.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Los fondos cotizados en bolsa bajan a medida que las acciones estadounidenses caen después del mediodía.",
+        "capturado": "2026-12-22T15:58:45-05:00"
+      },
+      {
+        "titulo": "Bolsas de EE. UU. bajan tras frenarse el alza bursátil por ley de exportación de IA",
+        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-caen-174653884.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses caen tras el descarrilamiento del repunte de las acciones por parte del proyecto de ley de exportación de IA.",
+        "capturado": "2026-12-22T15:58:45-05:00"
+      },
+      {
+        "titulo": "Aprobada la reforma al mercado de capitales de Chile impulsada por el presidente Kast",
+        "url": "https://es.finance.yahoo.com/noticias/presidente-kast-logra-aprobaci%C3%B3n-reforma-171859002.html",
+        "resumen": "",
+        "medio": "Bloomberg",
+        "titulo_fuente": "Presidente Kast logra aprobación de reforma al mercado de capitales chileno",
+        "capturado": "2026-12-22T15:58:45-05:00"
+      },
+      {
+        "titulo": "Razones del optimismo de Wall Street en papeles solares para el año 2027",
+        "url": "https://es.finance.yahoo.com/noticias/gigantes-wall-street-alcistas-acciones-170707202.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Por qué los gigantes de Wall Street son alcistas con las acciones de energía solar para 2027",
+        "capturado": "2026-12-22T15:58:45-05:00"
+      },
+      {
+        "titulo": "Funcionario del tribunal pide acción estatal para defender a la CPI de castigos de EE UU",
+        "url": "https://es.finance.yahoo.com/noticias/estados-actuar-proteger-cpi-sanciones-164540118.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Estados deben actuar para proteger a la CPI de sanciones EEUU, dice alto cargo del tribunal",
+        "capturado": "2026-12-22T15:58:45-05:00"
+      },
       {
         "titulo": "Noruega ensayará en 2027 uno de los pioneros centros de datos flotantes",
         "url": "https://es.finance.yahoo.com/noticias/noruega-probar%C3%A1-2027-centros-datos-151026558.html",
@@ -419,70 +483,6 @@
         "medio": "Estrategias de inversión",
         "titulo_fuente": "Así intentan abaratar la vivienda otros países de la OCDE con medidas fiscales que España no aplica",
         "capturado": "2026-12-20T10:04:07-05:00"
-      },
-      {
-        "titulo": "Adquirir, aguardar o vender Aplícalo antes de invertir capital",
-        "url": "https://es.finance.yahoo.com/noticias/comprar-esperar-salir-pract%C3%ADcalo-dinero-060000151.html",
-        "resumen": "",
-        "medio": "Estrategias de inversión",
-        "titulo_fuente": "¿Comprar, esperar o salir? Practícalo antes de poner dinero",
-        "capturado": "2026-12-20T10:04:07-05:00"
-      },
-      {
-        "titulo": "Se concretó el fracaso sin prima en Acciona Energía y ni los fondos oportunistas logran ganancias",
-        "url": "https://es.finance.yahoo.com/noticias/consum%C3%B3-desastre-prima-acciona-energ%C3%ADa-060000352.html",
-        "resumen": "",
-        "medio": "Estrategias de inversión",
-        "titulo_fuente": "Se consumó el desastre “sin prima” en Acciona Energía: ni siquiera los fondos oportunistas sacan partido",
-        "capturado": "2026-12-20T10:04:07-05:00"
-      },
-      {
-        "titulo": "Bitcoin exhibe una inusual señal previa a un alza de fin de año del 26 por ciento",
-        "url": "https://es.finance.yahoo.com/noticias/bitcoin-mostrando-se%C3%B1al-com%C3%BAn-antecedi%C3%B3-063029561.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Bitcoin está mostrando una señal poco común que antecedió a un rally navideño del 26%",
-        "capturado": "2026-12-20T03:36:07-05:00"
-      },
-      {
-        "titulo": "Disponible gratis la nueva versión 3D de Dune 2 de 1992 con cambio gráfico táctil",
-        "url": "https://es-us.noticias.yahoo.com/descarga-gratis-remake-3d-dune-203123735.html",
-        "resumen": "",
-        "medio": "Tarreo",
-        "titulo_fuente": "Descarga gratis el remake en 3D de Dune 2, que reconstruye el juego de estrategia de 1992 y cambia a sus gráficos originales con solo apretar una tecla",
-        "capturado": "2026-12-20T03:36:07-05:00"
-      },
-      {
-        "titulo": "Japón formará un grupo jurídico global para detener la piratería de juegos y manga",
-        "url": "https://es-us.noticias.yahoo.com/aumento-pirater%C3%ADa-videojuegos-anime-manga-171059848.html",
-        "resumen": "",
-        "medio": "Tarreo",
-        "titulo_fuente": "Ante el aumento de la piratería de videojuegos, anime y manga, Japón creará un equipo legal que frene el robo digital en todo el mundo",
-        "capturado": "2026-12-20T03:36:07-05:00"
-      },
-      {
-        "titulo": "Francia quita de su presupuesto 2027 los controvertidos proyectos de gravámenes a los activos digitales",
-        "url": "https://es.finance.yahoo.com/noticias/francia-elimina-pol%C3%A9micos-planes-impuestos-223826579.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Francia elimina polémicos planes de impuestos a las criptomonedas de su presupuesto 2027",
-        "capturado": "2026-12-19T21:08:45-05:00"
-      },
-      {
-        "titulo": "Fuentes señalan que la brasileña Raizen usará a Moelis y Citigroup para vender su unidad de distribución",
-        "url": "https://es.finance.yahoo.com/noticias/brasile%C3%B1a-raizen-recurrir%C3%A1-moelis-citigroup-210153104.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "La brasileña Raizen recurrirá a Moelis y Citigroup para gestionar venta de unidad de distribución: fuentes",
-        "capturado": "2026-12-19T18:22:24-05:00"
-      },
-      {
-        "titulo": "Los ETF de XRP sufren su peor mes y surge la duda sobre una mayor caída en su cotización",
-        "url": "https://es.finance.yahoo.com/noticias/etf-xrp-registran-peor-mes-204456795.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Los ETF de XRP registran su peor mes. ¿Bajará más el precio?",
-        "capturado": "2026-12-19T18:22:24-05:00"
       }
     ]
   }
