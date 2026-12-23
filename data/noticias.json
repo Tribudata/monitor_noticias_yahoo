@@ -1,9 +1,73 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-23T02:39:34-05:00",
-  "nuevos_en_esta_corrida": 5,
+  "actualizado": "2026-12-23T10:32:18-05:00",
+  "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Blindaje financiero para Argentina impulsa activos argentinos",
+        "url": "https://es.finance.yahoo.com/noticias/blindaje-financiero-argentina-impulsa-activos-144723818.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Blindaje financiero para Argentina impulsa activos argentinos",
+        "capturado": "2026-12-23T10:32:18-05:00"
+      },
+      {
+        "titulo": "Expansión del PIB estadounidense en el tercer trimestre sigue sin modificaciones en 4,3%",
+        "url": "https://es.finance.yahoo.com/noticias/crecimiento-pib-eeuu-tercer-trimestre-144004141.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Crecimiento del PIB de EEUU en el tercer trimestre se mantiene sin revisiones en 4,3%",
+        "capturado": "2026-12-23T10:32:18-05:00"
+      },
+      {
+        "titulo": "Gafas inteligentes de Meta podrían ser prohibidas en Países Bajos por peligros de privacidad",
+        "url": "https://es.finance.yahoo.com/noticias/gafas-inteligentes-meta-enfrentar-prohibici%C3%B3n-143741658.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Gafas inteligentes de Meta podrían enfrentar prohibición en Países Bajos por riesgos sobre privacidad",
+        "capturado": "2026-12-23T10:32:18-05:00"
+      },
+      {
+        "titulo": "Alza de precios de alimentos ubica la inflación anual de Brasil sobre el 5% a mitad de diciembre",
+        "url": "https://es.finance.yahoo.com/noticias/inflaci%C3%B3n-anual-brasil-supera-5-143139720.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Inflación anual de Brasil supera el 5% a mediados de diciembre por aumento de precios de los alimentos",
+        "capturado": "2026-12-23T10:32:18-05:00"
+      },
+      {
+        "titulo": "Bienes de capital subyacentes de EE UU descienden de forma imprevista en noviembre",
+        "url": "https://es.finance.yahoo.com/noticias/bienes-capital-subyacentes-eeuu-caen-141838386.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Bienes de capital subyacentes de EEUU caen inesperadamente en noviembre",
+        "capturado": "2026-12-23T10:32:18-05:00"
+      },
+      {
+        "titulo": "Variación dispar en los futuros accionarios de EE UU por inquietudes sobre inflación y microchips",
+        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-futuros-renta-variable-estadounidense-141647033.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Actualización: Los futuros de renta variable estadounidense presentan resultados mixtos debido a la preocupación por los chips y los informes de inflación.",
+        "capturado": "2026-12-23T10:32:18-05:00"
+      },
+      {
+        "titulo": "Motivos del endurecimiento normativo cripto en Corea del Sur ante próxima revisión global en 2028",
+        "url": "https://es.finance.yahoo.com/noticias/corea-sur-endureciendo-reglas-criptomonedas-141613895.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "¿Por qué Corea del Sur está endureciendo las reglas para las criptomonedas ahora? Se avecina una revisión global en 2028",
+        "capturado": "2026-12-23T10:32:18-05:00"
+      },
+      {
+        "titulo": "Alza en ETF y futuros bursátiles el miércoles previo a abrirse la bolsa y conocerse datos inflacionarios",
+        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-futuros-renta-140653337.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Los fondos cotizados en bolsa y los futuros de renta variable subieron el miércoles antes de la apertura del mercado tras la publicación de nuevos datos de inflación.",
+        "capturado": "2026-12-23T10:32:18-05:00"
+      },
       {
         "titulo": "Discrepancia entre la historia, la Reserva Federal y el S&P 500 para 2027",
         "url": "https://es.finance.yahoo.com/noticias/subir%C3%A1-s-p-500-2027-070000469.html",
@@ -419,70 +483,6 @@
         "medio": "Reuters",
         "titulo_fuente": "Mercados financieros de Argentina en alza, Gobierno anuncia desembolso de divisas de \"swap\" con China",
         "capturado": "2026-12-21T13:08:26-05:00"
-      },
-      {
-        "titulo": "Ajax Resources conversa sobre modificar las condiciones del pacto para su yacimiento cuprífero español",
-        "url": "https://es.finance.yahoo.com/noticias/ajax-resources-negocia-revisi%C3%B3n-t%C3%A9rminos-081609113.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Ajax Resources negocia la revisión de los términos del acuerdo para su proyecto de cobre en España.",
-        "capturado": "2026-12-21T03:28:13-05:00"
-      },
-      {
-        "titulo": "Tres liberaciones de tokens para seguir en la cuarta semana de diciembre de 2026",
-        "url": "https://es.finance.yahoo.com/noticias/3-desbloqueos-tokens-vigilar-cuarta-080000297.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "3 desbloqueos de tokens a vigilar en la cuarta semana de diciembre de 2026",
-        "capturado": "2026-12-21T03:28:13-05:00"
-      },
-      {
-        "titulo": "El Banco de Japón subirá los tipos al 2,0% y después pausará, de acuerdo con un exfuncionario",
-        "url": "https://es.finance.yahoo.com/noticias/banco-jap%C3%B3n-elevar%C3%A1-tasas-2-073419943.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "El Banco de Japón elevará las tasas al 2,0% y luego hará una pausa, según un exresponsable",
-        "capturado": "2026-12-21T03:28:13-05:00"
-      },
-      {
-        "titulo": "Ciudadanos de Portugal proyectan un consumo promedio de 408 euros navideños, tope desde 2009",
-        "url": "https://es.finance.yahoo.com/noticias/portugueses-prev%C3%A9n-gasto-medio-408-064404877.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Los portugueses prevén un gasto medio de 408 euros en Navidad, la mayor previsión desde 2009",
-        "capturado": "2026-12-21T03:28:13-05:00"
-      },
-      {
-        "titulo": "El consumo europeo en compras de Navidad aumentará un 3,4% durante este año",
-        "url": "https://es.finance.yahoo.com/noticias/europeos-gastar%C3%A1n-3-4-compras-051348958.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Los europeos gastarán un 3,4% más en compras navideñas este año",
-        "capturado": "2026-12-21T03:28:13-05:00"
-      },
-      {
-        "titulo": "La divisa estadounidense imita la senda de 2018, periodo que concluyó con un ajuste",
-        "url": "https://es.finance.yahoo.com/noticias/d%C3%B3lar-repite-camino-2018-a%C3%B1o-062432110.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "El dólar repite su camino de 2018, y ese año terminó con una corrección",
-        "capturado": "2026-12-21T03:28:13-05:00"
-      },
-      {
-        "titulo": "OpenAI elimina los agentes que capacitaron a una inteligencia artificial descendiente",
-        "url": "https://es.finance.yahoo.com/noticias/openai-cancela-agentes-entrenaron-ia-052653883.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "OpenAI cancela los agentes que entrenaron a una IA “hija”",
-        "capturado": "2026-12-21T03:28:13-05:00"
-      },
-      {
-        "titulo": "Un supuesto drenaje de puente por 4,97 millones de dólares desploma a TAC a su mínimo histórico",
-        "url": "https://es.finance.yahoo.com/noticias/presunto-drenaje-puente-4-97-042419345.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Un presunto drenaje de puente por 4.97 millones de dólares acaba de llevar a TAC a su precio más bajo de la historia",
-        "capturado": "2026-12-21T03:28:13-05:00"
       }
     ]
   }
