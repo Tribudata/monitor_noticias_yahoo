@@ -1,9 +1,49 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-22T20:13:03-05:00",
-  "nuevos_en_esta_corrida": 7,
+  "actualizado": "2026-12-23T02:39:34-05:00",
+  "nuevos_en_esta_corrida": 5,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Discrepancia entre la historia, la Reserva Federal y el S&P 500 para 2027",
+        "url": "https://es.finance.yahoo.com/noticias/subir%C3%A1-s-p-500-2027-070000469.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "¿Subirá el S&P 500 en 2027? La historia y la Fed no están de acuerdo",
+        "capturado": "2026-12-23T02:39:34-05:00"
+      },
+      {
+        "titulo": "Inflación en Europa para 2027: ¿se logrará frenar?",
+        "url": "https://es.finance.yahoo.com/noticias/europa-2027-defensa-energ%C3%ADa-ia-054744151.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Europa en 2027: ¿Conseguirá moderarse la inflación?",
+        "capturado": "2026-12-23T02:39:34-05:00"
+      },
+      {
+        "titulo": "Arthur Hayes suma un cuarto activo tras el éxito de sus tres previas compras",
+        "url": "https://es.finance.yahoo.com/noticias/3-compras-altcoins-arthur-hayes-060354624.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Las 3 últimas compras de altcoins de Arthur Hayes están ganando. Ahora está sumando una cuarta",
+        "capturado": "2026-12-23T02:39:34-05:00"
+      },
+      {
+        "titulo": "Este título del S&P 500 trepó 745% este año sin producir semiconductores",
+        "url": "https://es.finance.yahoo.com/noticias/acci%C3%B3n-s-p-500-subido-052008637.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Esta acción del S&P 500 ha subido 745% en 2026 y no fabrica chips",
+        "capturado": "2026-12-23T02:39:34-05:00"
+      },
+      {
+        "titulo": "Tres alertas para Ethereum al cierre de un difícil 2026",
+        "url": "https://es.finance.yahoo.com/noticias/3-se%C3%B1ales-advertencia-ethereum-brutal-042430034.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "3 señales de advertencia para Ethereum mientras un brutal 2026 llega a su fin",
+        "capturado": "2026-12-23T02:39:34-05:00"
+      },
       {
         "titulo": "Bitcoin gana 10% luego de liquidaciones criptográficas por 600 millones de dólares",
         "url": "https://es.finance.yahoo.com/noticias/precio-bitcoin-sube-10-ola-235503352.html",
@@ -443,46 +483,6 @@
         "medio": "BeInCrypto",
         "titulo_fuente": "Un presunto drenaje de puente por 4.97 millones de dólares acaba de llevar a TAC a su precio más bajo de la historia",
         "capturado": "2026-12-21T03:28:13-05:00"
-      },
-      {
-        "titulo": "Michael Saylor lanza una contundente declaración sobre Bitcoin y la computación cuántica",
-        "url": "https://es.finance.yahoo.com/noticias/michael-saylor-afirmaci%C3%B3n-audaz-bitcoin-004705068.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Michael Saylor hace una afirmación audaz sobre Bitcoin y la computación cuántica",
-        "capturado": "2026-12-20T20:50:56-05:00"
-      },
-      {
-        "titulo": "Analizamos el enigmático mensaje de Robert Kiyosaki posterior a su retiro de las criptomonedas",
-        "url": "https://es.finance.yahoo.com/noticias/desciframos-publicaci%C3%B3n-cr%C3%ADptica-robert-kiyosaki-220908262.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Desciframos la publicación críptica de Robert Kiyosaki tras su salida de las criptomonedas",
-        "capturado": "2026-12-20T20:50:56-05:00"
-      },
-      {
-        "titulo": "SpaceX pospone prueba de vuelo del Starship por desperfecto en base de lanzamiento",
-        "url": "https://es.finance.yahoo.com/noticias/spacex-aplaza-vuelo-prueba-starship-214703236.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "SpaceX aplaza el vuelo de prueba de Starship debido a fallo en plataforma de lanzamiento",
-        "capturado": "2026-12-20T17:42:11-05:00"
-      },
-      {
-        "titulo": "Senado estadounidense avala norma sobre venta al exterior por inquietudes con Nvidia",
-        "url": "https://es.finance.yahoo.com/noticias/senado-eeuu-aprueba-ley-control-202909205.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "El Senado de EEUU aprueba una ley de control de exportaciones ante preocupaciones sobre Nvidia",
-        "capturado": "2026-12-20T17:42:11-05:00"
-      },
-      {
-        "titulo": "BitGo aventaja por 0.8 puntos a Coinbase, encargado de la custodia del Bitcoin de BlackRock",
-        "url": "https://es.finance.yahoo.com/noticias/bitgo-supera-coinbase-custodio-bitcoin-182600727.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "BitGo supera a Coinbase, custodio de Bitcoin de BlackRock, por 0.8 puntos",
-        "capturado": "2026-12-20T14:28:11-05:00"
       }
     ]
   }
