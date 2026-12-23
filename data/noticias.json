@@ -1,9 +1,73 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-23T10:32:18-05:00",
+  "actualizado": "2026-12-23T16:06:09-05:00",
   "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Shiba Inu efectúa la primera transferencia sin coste de gas por 402 dólares en Shibarium",
+        "url": "https://es.finance.yahoo.com/noticias/shiba-inu-completa-pago-comisiones-201742228.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Shiba Inu completa el primer pago sin comisiones de gas por 402 dólares en la red Shibarium",
+        "capturado": "2026-12-23T16:06:09-05:00"
+      },
+      {
+        "titulo": "Standard Chartered roza el top 5 de entidades cripto durante despido de 7.000 trabajadores",
+        "url": "https://es.finance.yahoo.com/noticias/standard-chartered-acerca-top-5-185238516.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Standard Chartered se acerca al top 5 de bancos cripto en medio de recorte de 7.000 puestos de trabajo",
+        "capturado": "2026-12-23T16:06:09-05:00"
+      },
+      {
+        "titulo": "Tras lío Nvidia, Trump debe sancionar, vetar o pasar por alto límites a venta de chips IA",
+        "url": "https://es.finance.yahoo.com/noticias/esc%C3%A1ndalo-nvidia-trump-firmar-vetar-184733398.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Tras escándalo Nvidia, Trump debe firmar, vetar o ignorar restricciones a exportación chips de IA",
+        "capturado": "2026-12-23T16:06:09-05:00"
+      },
+      {
+        "titulo": "Bolsas de EE. UU. trepan al evaluar baja de inflación y roces comerciales de IA con China",
+        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-suben-184442126.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses suben mientras los mercados sopesan la desaceleración de la inflación de noviembre frente a las tensiones comerciales en el sector de la IA con China.",
+        "capturado": "2026-12-23T16:06:09-05:00"
+      },
+      {
+        "titulo": "Los ETF avanzan cuando los títulos valores de EE. UU. repuntan pasada la meridiana",
+        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-suben-medida-181130451.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Los fondos cotizados en bolsa suben a medida que las acciones estadounidenses repuntan después del mediodía.",
+        "capturado": "2026-12-23T16:06:09-05:00"
+      },
+      {
+        "titulo": "Trump pone en duda los límites a microchips y China analiza medidas de respuesta",
+        "url": "https://es.finance.yahoo.com/noticias/trump-expresa-dudas-restricciones-chips-175221745.html",
+        "resumen": "",
+        "medio": "Bloomberg",
+        "titulo_fuente": "Trump expresa dudas sobre las restricciones a chips mientras China evalúa represalias",
+        "capturado": "2026-12-23T16:06:09-05:00"
+      },
+      {
+        "titulo": "Netflix quiere transformar el triunfo de Las guerreras k-pop en un emporio de ventas",
+        "url": "https://es.finance.yahoo.com/noticias/netflix-busca-convertir-%C3%A9xito-guerreras-171814698.html",
+        "resumen": "",
+        "medio": "Bloomberg",
+        "titulo_fuente": "Netflix busca convertir el éxito de Las guerreras k-pop en un imperio comercial",
+        "capturado": "2026-12-23T16:06:09-05:00"
+      },
+      {
+        "titulo": "Exministro de Economía de Bolsonaro es imputado por un supuesto fraude en criptomonedas",
+        "url": "https://es.finance.yahoo.com/noticias/exministro-econom%C3%ADa-bolsonaro-acusado-presunto-171539664.html",
+        "resumen": "",
+        "medio": "Bloomberg",
+        "titulo_fuente": "Exministro de Economía de Bolsonaro es acusado por un presunto fraude con criptomonedas",
+        "capturado": "2026-12-23T16:06:09-05:00"
+      },
       {
         "titulo": "Blindaje financiero para Argentina impulsa activos argentinos",
         "url": "https://es.finance.yahoo.com/noticias/blindaje-financiero-argentina-impulsa-activos-144723818.html",
@@ -419,70 +483,6 @@
         "medio": "MT Newswires",
         "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses prolongan su racha alcista a pesar de las restricciones a la exportación de chips de IA.",
         "capturado": "2026-12-21T19:56:47-05:00"
-      },
-      {
-        "titulo": "Putin destaca gran depósito gasífero ártico previsto antes para mandar a China",
-        "url": "https://es.finance.yahoo.com/noticias/putin-elogia-enorme-yacimiento-gas-170437143.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Putin elogia enorme yacimiento de gas del Ártico que en su día estaba destinado a exportaciones a China",
-        "capturado": "2026-12-21T13:08:26-05:00"
-      },
-      {
-        "titulo": "Congreso estadounidense avala usar nombres de quesos y vinos italianos como marcas genéricas",
-        "url": "https://es.finance.yahoo.com/noticias/parmigiano-mortadela-farm-bill-ee-154511301.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "El Congreso de EE.UU. aprueba usar nombres de quesos y vinos italianos como marcas genéricas en sus productos",
-        "capturado": "2026-12-21T13:08:26-05:00"
-      },
-      {
-        "titulo": "Bolsa de Nueva York avanza mientras títulos grandes suben a pesar de debilidad en semiconductores",
-        "url": "https://es.finance.yahoo.com/noticias/wall-street-sube-acciones-megacapitalizaci%C3%B3n-154332502.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Wall Street sube, ya que acciones de megacapitalización amplían alza pese a debilidad de los chips",
-        "capturado": "2026-12-21T13:08:26-05:00"
-      },
-      {
-        "titulo": "Moscú veto ingreso de semillas de cosechas clave para fomentar el agro interno",
-        "url": "https://es.finance.yahoo.com/noticias/rusia-proh%C3%ADbe-importaci%C3%B3n-semillas-principales-153758171.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Rusia prohíbe importación de semillas de principales cultivos en intento por impulsar producción local",
-        "capturado": "2026-12-21T13:08:26-05:00"
-      },
-      {
-        "titulo": "Eslovenia encabeza en 2026 el ranking económico de la OCDE según The Economist",
-        "url": "https://es.finance.yahoo.com/noticias/slovenia-lidera-2026-clasificaci%C3%B3n-econom%C3%ADas-143053762.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Eslovenia lidera en 2026 la clasificación de economías de la OCDE de 'The Economist'",
-        "capturado": "2026-12-21T13:08:26-05:00"
-      },
-      {
-        "titulo": "OpenAI suministra avanzados modelos de IA a ciertas firmas tras fallas con agentes",
-        "url": "https://es.finance.yahoo.com/noticias/openai-ofrece-potentes-modelos-ia-143651339.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "OpenAI ofrece potentes modelos IA a algunas empreasas, días después de problemas con agentes",
-        "capturado": "2026-12-21T13:08:26-05:00"
-      },
-      {
-        "titulo": "Ministro: Argentina avala plan de inversión de la petrolera Vista en Vaca Muerta por 5.800 millones de dólares",
-        "url": "https://es.finance.yahoo.com/noticias/argentina-aprueba-plan-inversi%C3%B3n-petrolera-143255335.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Argentina aprueba plan de inversión de petrolera Vista en Vaca Muerta por 5.800 million $: ministro",
-        "capturado": "2026-12-21T13:08:26-05:00"
-      },
-      {
-        "titulo": "Bolsas argentinas suben al tiempo que el Ejecutivo comunica inyección de divisas por swap con China",
-        "url": "https://es.finance.yahoo.com/noticias/mercados-financieros-argentina-alza-gobierno-142502651.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Mercados financieros de Argentina en alza, Gobierno anuncia desembolso de divisas de \"swap\" con China",
-        "capturado": "2026-12-21T13:08:26-05:00"
       }
     ]
   }
