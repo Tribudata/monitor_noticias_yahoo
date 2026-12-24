@@ -1,9 +1,41 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-23T16:06:09-05:00",
-  "nuevos_en_esta_corrida": 8,
+  "actualizado": "2026-12-23T20:41:33-05:00",
+  "nuevos_en_esta_corrida": 4,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "El peor diciembre taiwanés en 26 años advertiría dificultades a Nvidia",
+        "url": "https://es.finance.yahoo.com/noticias/peor-diciembre-taiw%C3%A1n-26-a%C3%B1os-003133764.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "El peor diciembre de Taiwán en 26 años podría señalar problemas para Nvidia",
+        "capturado": "2026-12-23T20:41:33-05:00"
+      },
+      {
+        "titulo": "El Tesoro estadounidense define ruta estatal para emisores de stablecoins con ley GENIUS",
+        "url": "https://es.finance.yahoo.com/noticias/tesoro-estados-unidos-aclara-camino-001921544.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "El Tesoro de Estados Unidos aclara el camino estatal para los emisores de stablecoins bajo la ley GENIUS",
+        "capturado": "2026-12-23T20:41:33-05:00"
+      },
+      {
+        "titulo": "Bolsas de EE UU al alza tras prórroga de seis meses a tregua comercial con China por Trump",
+        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-suben-215459828.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses suben mientras la administración Trump extiende la tregua comercial con China por 6 meses para evitar perturbaciones económicas.",
+        "capturado": "2026-12-23T20:41:33-05:00"
+      },
+      {
+        "titulo": "Catherine Pollard al frente de la ONU por dos meses por bloqueo para elegir nuevo jefe",
+        "url": "https://es.finance.yahoo.com/noticias/catherine-pollard-dirigir%C3%A1-onu-meses-204723903.html",
+        "resumen": "",
+        "medio": "Bloomberg",
+        "titulo_fuente": "Catherine Pollard dirigirá la ONU durante dos meses ante el bloqueo para elegir un nuevo líder",
+        "capturado": "2026-12-23T20:41:33-05:00"
+      },
       {
         "titulo": "Shiba Inu efectúa la primera transferencia sin coste de gas por 402 dólares en Shibarium",
         "url": "https://es.finance.yahoo.com/noticias/shiba-inu-completa-pago-comisiones-201742228.html",
@@ -450,38 +482,6 @@
         "resumen": "",
         "medio": "Reuters",
         "titulo_fuente": "Ayuda Casa Blanca a empresa EAU con vínculos con familia Trump desata disputa sobre mina oro Venezuela",
-        "capturado": "2026-12-21T19:56:47-05:00"
-      },
-      {
-        "titulo": "Coinbase abandonaría las altcoins tras insinuación de su director sobre giro comercial",
-        "url": "https://es.finance.yahoo.com/noticias/coinbase-rindiendo-altcoins-ceo-insin%C3%BAa-201538927.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "¿Coinbase se está rindiendo con las altcoins? El CEO insinúa un cambio importante en el negocio",
-        "capturado": "2026-12-21T19:56:47-05:00"
-      },
-      {
-        "titulo": "Anglo American atraviesa una grave emergencia ambiental en Santiago por filtraciones mineras",
-        "url": "https://es.finance.yahoo.com/noticias/anglo-american-enfrenta-peores-crisis-201528179.html",
-        "resumen": "",
-        "medio": "Bloomberg",
-        "titulo_fuente": "Anglo American enfrenta una de las peores crisis ambientales de Santiago por derrames mineros",
-        "capturado": "2026-12-21T19:56:47-05:00"
-      },
-      {
-        "titulo": "Jensen Huang ofrece disculpas al personal de Nvidia tras varias semanas de inestabilidad",
-        "url": "https://es.finance.yahoo.com/noticias/jensen-huang-pide-disculpas-empleados-185357037.html",
-        "resumen": "",
-        "medio": "Bloomberg",
-        "titulo_fuente": "Jensen Huang pide disculpas a los empleados de Nvidia tras semanas de turbulencias",
-        "capturado": "2026-12-21T19:56:47-05:00"
-      },
-      {
-        "titulo": "Actualización: Las bolsas de EE UU extienden su tendencia positiva pese a las trabas para exportar chips de IA",
-        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-prolongan-185220757.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses prolongan su racha alcista a pesar de las restricciones a la exportación de chips de IA.",
         "capturado": "2026-12-21T19:56:47-05:00"
       }
     ]
