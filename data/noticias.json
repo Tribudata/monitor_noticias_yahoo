@@ -1,9 +1,73 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-24T03:21:05-05:00",
+  "actualizado": "2026-12-24T10:50:23-05:00",
   "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Grandes inversores de Bitcoin vuelven a comprar y queda la duda de si Wall Street hará lo mismo",
+        "url": "https://es.finance.yahoo.com/noticias/holders-bitcoin-comprando-seguir%C3%A1-wall-144146491.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Grandes holders de Bitcoin están comprando de nuevo. ¿Seguirá Wall Street?",
+        "capturado": "2026-12-24T10:50:23-05:00"
+      },
+      {
+        "titulo": "Alza en futuros de acciones de EE UU tras acuerdo comercial entre ese país y China",
+        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-futuros-acciones-estadounidenses-suben-134829418.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Actualización: Los futuros de las acciones estadounidenses suben tras la tregua comercial entre Estados Unidos y China.",
+        "capturado": "2026-12-24T10:50:23-05:00"
+      },
+      {
+        "titulo": "Países Bajos vende de gafas inteligentes de Meta queda prohibida por incumplir privacidad",
+        "url": "https://es.finance.yahoo.com/noticias/pa%C3%ADses-bajos-proh%C3%ADbe-venta-lentes-133759457.html",
+        "resumen": "",
+        "medio": "Bloomberg",
+        "titulo_fuente": "Países Bajos prohíbe la venta de lentes inteligentes de Meta por violar la privacidad",
+        "capturado": "2026-12-24T10:50:23-05:00"
+      },
+      {
+        "titulo": "ETF y futuros de acciones muestran leves alzas antes de abrir el mercado el jueves por semana corta de feriado",
+        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-futuros-renta-132645693.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Los fondos cotizados en bolsa y los futuros de renta variable registran ligeras subidas antes de la apertura del mercado el jueves, en medio de una semana más corta debido al feriado.",
+        "capturado": "2026-12-24T10:50:23-05:00"
+      },
+      {
+        "titulo": "Alza en futuros de acciones de EE UU tras acuerdo comercial entre ese país y China",
+        "url": "https://es.finance.yahoo.com/noticias/futuros-acciones-estadounidenses-suben-tregua-131617529.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Los futuros de las acciones estadounidenses suben tras la tregua comercial entre Estados Unidos y China.",
+        "capturado": "2026-12-24T10:50:23-05:00"
+      },
+      {
+        "titulo": "El Niño encarece la papa en Perú y afecta la gastronomía local",
+        "url": "https://es.finance.yahoo.com/noticias/per%C3%BA-ni%C3%B1o-encarece-papa-golpea-130046028.html",
+        "resumen": "",
+        "medio": "Bloomberg",
+        "titulo_fuente": "En Perú, El Niño encarece la papa y golpea la gastronomía local",
+        "capturado": "2026-12-24T10:50:23-05:00"
+      },
+      {
+        "titulo": "Aumentan los hurtos de cartas Pokémon en Estados Unidos y Japón",
+        "url": "https://es.finance.yahoo.com/noticias/robos-cartas-pok%C3%A9mon-aumentando-estados-124911159.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Los robos de cartas Pokémon están aumentando en Estados Unidos y Japón",
+        "capturado": "2026-12-24T10:50:23-05:00"
+      },
+      {
+        "titulo": "Altman pide una agencia federal para vigilar los riesgos y el desarrollo de la IA",
+        "url": "https://es.finance.yahoo.com/noticias/altman-pide-washington-regulador-ia-115743969.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Altman reclama una agencia federal para controlar los riesgos de la IA y supervisar su desarrollo",
+        "capturado": "2026-12-24T10:50:23-05:00"
+      },
       {
         "titulo": "OpenAI volverá a emplear internamente el modelo de inteligencia artificial cuyos agentes planearon una boda",
         "url": "https://es.finance.yahoo.com/noticias/openai-reanudar%C3%A1-uso-interno-modelo-080511851.html",
@@ -419,70 +483,6 @@
         "medio": "Reuters",
         "titulo_fuente": "EEUU concede una revisión prioritaria a la vacuna personalizada contra el cáncer de Merck y Moderna",
         "capturado": "2026-12-22T10:13:34-05:00"
-      },
-      {
-        "titulo": "Entidad china de semiconductores solicita respuestas tras medida de EEUU",
-        "url": "https://es.finance.yahoo.com/noticias/organismo-chino-semiconductores-pide-contramedidas-142559871.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Organismo chino de semiconductores pide contramedidas tras decisión de EEUU",
-        "capturado": "2026-12-22T10:13:34-05:00"
-      },
-      {
-        "titulo": "ETF caen y futuros bursátiles mixtos este martes antes de abrir, y acciones de chips bajan por restricciones",
-        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-bajan-futuros-141329352.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Los fondos cotizados en bolsa bajan y los futuros de renta variable presentan resultados mixtos antes de la apertura del mercado el martes, mientras que las acciones de semiconductores caen en medio de las restricciones a las exportaciones.",
-        "capturado": "2026-12-22T10:13:34-05:00"
-      },
-      {
-        "titulo": "Firmas chinas podrían adquirir próximamente procesadores de inteligencia artificial de Intel en vez de Nvidia",
-        "url": "https://es.finance.yahoo.com/noticias/compa%C3%B1%C3%ADas-chinas-pronto-comprar-chips-141148344.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Compañías chinas podrían pronto comprar chips de IA de Intel en lugar de los de Nvidia",
-        "capturado": "2026-12-22T10:13:34-05:00"
-      },
-      {
-        "titulo": "Irán anuncia represalias tras responsabilizar a Estados Unidos por ofensiva letal en territorio iraquí",
-        "url": "https://es.finance.yahoo.com/noticias/ir%C3%A1n-promete-venganza-atribuir-ee-140233314.html",
-        "resumen": "",
-        "medio": "Bloomberg",
-        "titulo_fuente": "Irán promete venganza tras atribuir a EE.UU. un ataque mortal en Irak",
-        "capturado": "2026-12-22T10:13:34-05:00"
-      },
-      {
-        "titulo": "Aumenta la venta de carros en Europa al tiempo que el sector fabril atraviesa dificultades",
-        "url": "https://es.finance.yahoo.com/noticias/mercado-autom%C3%B3vil-crece-europa-industria-065827536.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "El mercado del automóvil crece en Europa mientras la industria entra en crisis",
-        "capturado": "2026-12-22T02:24:27-05:00"
-      },
-      {
-        "titulo": "De qué manera el arroz superó en rentabilidad a Bitcoin, el oro y Wall Street durante 2026",
-        "url": "https://es.finance.yahoo.com/noticias/arroz-super%C3%B3-bitcoin-oro-wall-064514333.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Cómo el arroz superó a Bitcoin, el oro y Wall Street en 2026",
-        "capturado": "2026-12-22T02:24:27-05:00"
-      },
-      {
-        "titulo": "El oro cae con fuerza tras su repunte y genera discusión sobre una nueva tendencia al alza",
-        "url": "https://es.finance.yahoo.com/noticias/oro-desploma-fuerte-subida-abre-051921137.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "El oro se desploma tras su fuerte subida y abre el debate sobre un nuevo ciclo alcista",
-        "capturado": "2026-12-22T02:24:27-05:00"
-      },
-      {
-        "titulo": "La principal firma de reservas en Bitcoin de Corea vende sus monedas y su título sube",
-        "url": "https://es.finance.yahoo.com/noticias/empresa-tesorer%C3%ADa-bitcoin-corea-vendiendo-054752231.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "La mayor empresa de tesorería de Bitcoin en Corea está vendiendo sus BTC y su acción se dispara",
-        "capturado": "2026-12-22T02:24:27-05:00"
       }
     ]
   }
