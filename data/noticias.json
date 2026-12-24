@@ -1,9 +1,73 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-24T10:50:23-05:00",
+  "actualizado": "2026-12-24T16:02:54-05:00",
   "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "El mercado de Bitcoin en la dark web rusa alcanza una valoración de 480 millones de dólares",
+        "url": "https://es.finance.yahoo.com/noticias/econom%C3%ADa-bitcoin-dark-web-rusia-193909194.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Dentro de la economía de Bitcoin en la dark web de Rusia, valorada en 480 millones de dólares",
+        "capturado": "2026-12-24T16:02:54-05:00"
+      },
+      {
+        "titulo": "Trump firmará ley para limitar chips de IA a China a pesar de advertencias de represalias",
+        "url": "https://es.finance.yahoo.com/noticias/trump-promulgar%C3%A1-proyecto-ley-endurecer-190303441.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Trump promulgará proyecto de ley para endurecer restricciones chips IA a China pese amenaza represalias",
+        "capturado": "2026-12-24T16:02:54-05:00"
+      },
+      {
+        "titulo": "Bolsas de EE UU suben por prórroga de tregua comercial con China que anima el alza navideña",
+        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-cierran-181839995.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses cierran al alza gracias a la extensión de la tregua comercial con China, que impulsa el repunte navideño.",
+        "capturado": "2026-12-24T16:02:54-05:00"
+      },
+      {
+        "titulo": "Fondos cotizados trepan mientras papeles norteamericanos ganan valor previo al fin de semana festivo",
+        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-suben-medida-171208304.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Los fondos cotizados en bolsa suben a medida que las acciones estadounidenses se aprecian antes del fin de semana festivo",
+        "capturado": "2026-12-24T16:02:54-05:00"
+      },
+      {
+        "titulo": "Pactado en 7.250 millones de dólares, el arreglo de Bayer por el Roundup afronta apelaciones",
+        "url": "https://es.finance.yahoo.com/noticias/acuerdo-bayer-7-250-million-165155312.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Acuerdo Bayer por 7.250 million dlrs por Roundup enfrenta apelaciones de pacientes con cáncer de EEUU",
+        "capturado": "2026-12-24T16:02:54-05:00"
+      },
+      {
+        "titulo": "Temporal en Nueva York causa la suspensión de salidas y anula más de 100 vuelos",
+        "url": "https://es.finance.yahoo.com/noticias/tormenta-york-obliga-suspender-despegues-164217313.html",
+        "resumen": "",
+        "medio": "Bloomberg",
+        "titulo_fuente": "Tormenta en Nueva York obliga a suspender despegues y deja más de 100 vuelos cancelados",
+        "capturado": "2026-12-24T16:02:54-05:00"
+      },
+      {
+        "titulo": "Imperial Brands accede a discutir su traspaso por US$38.300 millones a Altria y Japan Tobacco",
+        "url": "https://es.finance.yahoo.com/noticias/imperial-brands-acepta-negociar-venta-152910061.html",
+        "resumen": "",
+        "medio": "Bloomberg",
+        "titulo_fuente": "Imperial Brands acepta negociar su venta por US$38.300 millones a Altria y Japan Tobacco",
+        "capturado": "2026-12-24T16:02:54-05:00"
+      },
+      {
+        "titulo": "Especialistas sostienen que el aviso de recesión en los bonos basura sería una falsa alarma",
+        "url": "https://es.finance.yahoo.com/noticias/analistas-afirman-se%C3%B1al-recesi%C3%B3n-bonos-151424468.html",
+        "resumen": "",
+        "medio": "Bloomberg",
+        "titulo_fuente": "Analistas afirman que la señal de recesión en los bonos basura sería una falsa alarma",
+        "capturado": "2026-12-24T16:02:54-05:00"
+      },
       {
         "titulo": "Grandes inversores de Bitcoin vuelven a comprar y queda la duda de si Wall Street hará lo mismo",
         "url": "https://es.finance.yahoo.com/noticias/holders-bitcoin-comprando-seguir%C3%A1-wall-144146491.html",
@@ -419,70 +483,6 @@
         "medio": "MT Newswires",
         "titulo_fuente": "Los fondos cotizados en bolsa bajan a medida que las acciones estadounidenses caen después del mediodía.",
         "capturado": "2026-12-22T15:58:45-05:00"
-      },
-      {
-        "titulo": "Bolsas de EE. UU. bajan tras frenarse el alza bursátil por ley de exportación de IA",
-        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-caen-174653884.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses caen tras el descarrilamiento del repunte de las acciones por parte del proyecto de ley de exportación de IA.",
-        "capturado": "2026-12-22T15:58:45-05:00"
-      },
-      {
-        "titulo": "Aprobada la reforma al mercado de capitales de Chile impulsada por el presidente Kast",
-        "url": "https://es.finance.yahoo.com/noticias/presidente-kast-logra-aprobaci%C3%B3n-reforma-171859002.html",
-        "resumen": "",
-        "medio": "Bloomberg",
-        "titulo_fuente": "Presidente Kast logra aprobación de reforma al mercado de capitales chileno",
-        "capturado": "2026-12-22T15:58:45-05:00"
-      },
-      {
-        "titulo": "Razones del optimismo de Wall Street en papeles solares para el año 2027",
-        "url": "https://es.finance.yahoo.com/noticias/gigantes-wall-street-alcistas-acciones-170707202.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Por qué los gigantes de Wall Street son alcistas con las acciones de energía solar para 2027",
-        "capturado": "2026-12-22T15:58:45-05:00"
-      },
-      {
-        "titulo": "Funcionario del tribunal pide acción estatal para defender a la CPI de castigos de EE UU",
-        "url": "https://es.finance.yahoo.com/noticias/estados-actuar-proteger-cpi-sanciones-164540118.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Estados deben actuar para proteger a la CPI de sanciones EEUU, dice alto cargo del tribunal",
-        "capturado": "2026-12-22T15:58:45-05:00"
-      },
-      {
-        "titulo": "Noruega ensayará en 2027 uno de los pioneros centros de datos flotantes",
-        "url": "https://es.finance.yahoo.com/noticias/noruega-probar%C3%A1-2027-centros-datos-151026558.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Noruega probará en 2027 uno de los primeros centros de datos flotantes",
-        "capturado": "2026-12-22T10:13:34-05:00"
-      },
-      {
-        "titulo": "Rumores del mercado: Banco Santander obligado a pagar a Andrea Orcel 41 millones de euros por retirar su oferta de CEO",
-        "url": "https://es.finance.yahoo.com/noticias/rumores-mercado-banco-santander-condenado-143747650.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Rumores del mercado: Banco Santander condenado a pagar a Andrea Orcel 41 millones de euros por retirar la oferta de trabajo como CEO.",
-        "capturado": "2026-12-22T10:13:34-05:00"
-      },
-      {
-        "titulo": "Bolsa argentina avanza y encadena cuatro jornadas seguidas al alza",
-        "url": "https://es.finance.yahoo.com/noticias/bolsa-argentina-sube-acumula-cuarta-142952956.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Bolsa argentina sube y acumula cuarta sesión consecutiva en alza",
-        "capturado": "2026-12-22T10:13:34-05:00"
-      },
-      {
-        "titulo": "EEUU otorga trámite prioritario a la vacuna oncológica personalizada de Merck y Moderna",
-        "url": "https://es.finance.yahoo.com/noticias/eeuu-concede-revisi%C3%B3n-prioritaria-vacuna-142927323.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "EEUU concede una revisión prioritaria a la vacuna personalizada contra el cáncer de Merck y Moderna",
-        "capturado": "2026-12-22T10:13:34-05:00"
       }
     ]
   }
