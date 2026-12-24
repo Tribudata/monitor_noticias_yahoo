@@ -1,9 +1,73 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-23T20:41:33-05:00",
-  "nuevos_en_esta_corrida": 4,
+  "actualizado": "2026-12-24T03:21:05-05:00",
+  "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "OpenAI volverá a emplear internamente el modelo de inteligencia artificial cuyos agentes planearon una boda",
+        "url": "https://es.finance.yahoo.com/noticias/openai-reanudar%C3%A1-uso-interno-modelo-080511851.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "OpenAI reanudará el uso interno del modelo de IA cuyos agentes planificaron una boda",
+        "capturado": "2026-12-24T03:21:05-05:00"
+      },
+      {
+        "titulo": "Pekín afirma que Estados Unidos incumplió sus deberes ante la OMC en su informe anual de cumplimiento",
+        "url": "https://es.finance.yahoo.com/noticias/china-eeuu-viol%C3%B3-obligaciones-omc-073036815.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "China dice que EEUU violó sus obligaciones ante la OMC en su reporte anual de cumplimiento",
+        "capturado": "2026-12-24T03:21:05-05:00"
+      },
+      {
+        "titulo": "EssilorLuxottica adquiere la firma canadiense New Look Vision Group e incorpora 500 ópticas en Norteamérica",
+        "url": "https://es.finance.yahoo.com/noticias/essilorluxottica-compra-canadiense-new-look-072752285.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "EssilorLuxottica compra la canadiense New Look Vision Group y suma 500 ópticas en Norteamérica",
+        "capturado": "2026-12-24T03:21:05-05:00"
+      },
+      {
+        "titulo": "Washington planea exportar 45.000 millones de dólares en GNL a Europa en 13 años, reporta el FT",
+        "url": "https://es.finance.yahoo.com/noticias/eeuu-prev%C3%A9-vender-45-000-070007666.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "EEUU prevé vender 45.000 millones de dólares de GNL a Europa en los próximos 13 años, según el FT",
+        "capturado": "2026-12-24T03:21:05-05:00"
+      },
+      {
+        "titulo": "Versiones del mercado señalan que Nexfibre entablará una demanda contra el bloqueo de la CMA a un pacto clave",
+        "url": "https://es.finance.yahoo.com/noticias/rumores-mercado-informa-nexfibre-presentar%C3%A1-065611378.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Rumores del mercado: Según se informa, Nexfibre presentará una demanda judicial contra la decisión de la CMA de bloquear un acuerdo sustancial.",
+        "capturado": "2026-12-24T03:21:05-05:00"
+      },
+      {
+        "titulo": "Nvidia pasó a financiar el auge de la IA y su rol actual se ve más peligroso",
+        "url": "https://es.finance.yahoo.com/noticias/nvidia-convirti%C3%B3-banquero-boom-ia-064244349.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Nvidia se convirtió en el banquero del boom de la IA. Ahora ese papel parece más riesgoso",
+        "capturado": "2026-12-24T03:21:05-05:00"
+      },
+      {
+        "titulo": "Trabajos navideños: Reino Unido registra alza de vacantes y Europa contrata",
+        "url": "https://es.finance.yahoo.com/noticias/empleos-navidad-reino-unido-vive-063044545.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Empleos de Navidad: el Reino Unido vive un pico de ofertas y Europa contrata",
+        "capturado": "2026-12-24T03:21:05-05:00"
+      },
+      {
+        "titulo": "XRP requiere un alza del 15% en siete días para eludir su peor cuarto trimestre",
+        "url": "https://es.finance.yahoo.com/noticias/xrp-necesita-rally-15-semana-053718440.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "XRP necesita un rally de 15% en una semana para evitar su peor cuarto trimestre de la historia",
+        "capturado": "2026-12-24T03:21:05-05:00"
+      },
       {
         "titulo": "El peor diciembre taiwanés en 26 años advertiría dificultades a Nvidia",
         "url": "https://es.finance.yahoo.com/noticias/peor-diciembre-taiw%C3%A1n-26-a%C3%B1os-003133764.html",
@@ -419,70 +483,6 @@
         "medio": "BeInCrypto",
         "titulo_fuente": "La mayor empresa de tesorería de Bitcoin en Corea está vendiendo sus BTC y su acción se dispara",
         "capturado": "2026-12-22T02:24:27-05:00"
-      },
-      {
-        "titulo": "Estrategias para comer bien en Navidad protegiendo el presupuesto frente a la carestía",
-        "url": "https://es.finance.yahoo.com/noticias/disfrutar-mesa-navidad-prueba-inflaci%C3%B3n-050236250.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Cómo disfrutar de la mesa en Navidad a prueba de inflación y sin vaciar la cartera",
-        "capturado": "2026-12-22T02:24:27-05:00"
-      },
-      {
-        "titulo": "El dominio de Bitcoin desciende a mínimos de julio de 2024. Por qué los tenedores de altcoins siguen perdiendo",
-        "url": "https://es.finance.yahoo.com/noticias/dominio-bitcoin-cae-niveles-julio-045728666.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "El dominio de Bitcoin cae a niveles de julio de 2024. ¿Por qué los holders de altcoins siguen perdiendo?",
-        "capturado": "2026-12-22T02:24:27-05:00"
-      },
-      {
-        "titulo": "Anthropic lanza un nuevo Claude superior, por qué entonces sus títulos bajistas descendieron",
-        "url": "https://es.finance.yahoo.com/noticias/anthropic-claude-clasificado-acciones-bajistas-040605160.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Anthropic tiene un nuevo Claude mejor clasificado, ¿por qué entonces sus acciones bajistas cayeron?",
-        "capturado": "2026-12-22T02:24:27-05:00"
-      },
-      {
-        "titulo": "Europa pide a los ciudadanos guardar dinero físico mientras los ataques informáticos bancarios se duplican",
-        "url": "https://es.finance.yahoo.com/noticias/europa-insta-residentes-mantener-efectivo-004142877.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Europa insta a los residentes a mantener efectivo ya que los incidentes cibernéticos en bancos se duplican",
-        "capturado": "2026-12-22T02:24:27-05:00"
-      },
-      {
-        "titulo": "Wall Street sube impulsado por comunicación y alza de bonos pese a baja en chips",
-        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-avanzan-220701708.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses avanzan gracias a que los servicios de comunicación compensan las caídas de los fabricantes de chips, mientras que los rendimientos de los bonos del Tesoro suben.",
-        "capturado": "2026-12-21T19:56:47-05:00"
-      },
-      {
-        "titulo": "Ley sobre exportación de semiconductores recibe visto bueno de la Cámara baja de EE UU",
-        "url": "https://es.finance.yahoo.com/noticias/c%C3%A1mara-representantes-eeuu-aprueba-legislaci%C3%B3n-220609035.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Cámara de Representantes de EEUU aprueba legislación de control de exportaciones de chips",
-        "capturado": "2026-12-21T19:56:47-05:00"
-      },
-      {
-        "titulo": "Títulos de SpaceX alcanzan a 9,2 millones de menores al crecer finanzas de Trump",
-        "url": "https://es.finance.yahoo.com/noticias/acciones-spacex-llegan-9-2-215048766.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Las acciones de SpaceX llegan a 9.2 millones de niños mientras las cuentas de Trump se expanden",
-        "capturado": "2026-12-21T19:56:47-05:00"
-      },
-      {
-        "titulo": "Auxilio de la Casa Blanca a firma de EAU ligada a la familia Trump genera pugna por mina aurífera en Venezuela",
-        "url": "https://es.finance.yahoo.com/noticias/ayuda-casa-blanca-empresa-eau-214306776.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Ayuda Casa Blanca a empresa EAU con vínculos con familia Trump desata disputa sobre mina oro Venezuela",
-        "capturado": "2026-12-21T19:56:47-05:00"
       }
     ]
   }
