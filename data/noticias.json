@@ -1,9 +1,65 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-24T20:33:03-05:00",
-  "nuevos_en_esta_corrida": 1,
+  "actualizado": "2026-12-25T03:38:23-05:00",
+  "nuevos_en_esta_corrida": 7,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Un estratega de Wall Street avisa que el S&P 500 descendería un 15% hasta el piso de marzo",
+        "url": "https://es.finance.yahoo.com/noticias/s-p-500-caer-15-080000743.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "El S&P 500 podría caer un 15% hasta su mínimo de marzo, advierte un estratega de Wall Street",
+        "capturado": "2026-12-25T03:38:23-05:00"
+      },
+      {
+        "titulo": "Bitcoin vuelve a 50 000 dólares por el rally navideño y apunta a una meta de 56 000 dólares",
+        "url": "https://es.finance.yahoo.com/noticias/bitcoin-recupera-50-000-d%C3%B3lares-075917672.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Bitcoin recupera los 50 000 dólares en el esperado rally de Santa: ¿serán 56 000 dólares el próximo objetivo?",
+        "capturado": "2026-12-25T03:38:23-05:00"
+      },
+      {
+        "titulo": "Bitcoin está por realizar un evento inédito y se duda si el 2027 podrá arreglarlo",
+        "url": "https://es.finance.yahoo.com/noticias/bitcoin-punto-2027-solucionarlo-070727375.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Bitcoin está a punto de hacer algo que nunca ha hecho. ¿Podrá 2027 solucionarlo?",
+        "capturado": "2026-12-25T03:38:23-05:00"
+      },
+      {
+        "titulo": "Cena navideña en Europa: cuáles artículos incrementan su valor y cuáles disminuyen",
+        "url": "https://es.finance.yahoo.com/noticias/comida-navidad-europa-productos-suben-060848105.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "La comida de Navidad en Europa: qué productos suben de precio y cuáles bajan",
+        "capturado": "2026-12-25T03:38:23-05:00"
+      },
+      {
+        "titulo": "Dos analistas buscan opciones de inversión fuera de la inteligencia artificial para 2027",
+        "url": "https://es.finance.yahoo.com/noticias/expertos-mercado-buscan-oportunidades-all%C3%A1-055639225.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Dos expertos del mercado buscan oportunidades más allá de los ganadores de IA para elegir acciones en 2027",
+        "capturado": "2026-12-25T03:38:23-05:00"
+      },
+      {
+        "titulo": "Comportamiento del Bitcoin tras finalizar un ciclo alcista prolongado del Índice del Dólar",
+        "url": "https://es.finance.yahoo.com/noticias/pasa-bitcoin-termina-larga-racha-042413098.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "¿Qué pasa con Bitcoin después de que termina una larga racha del Índice del Dólar?",
+        "capturado": "2026-12-25T03:38:23-05:00"
+      },
+      {
+        "titulo": "El título de Google logró repuntar tras cada año negativo histórico Logrará hacerlo en 2027",
+        "url": "https://es.finance.yahoo.com/noticias/acci%C3%B3n-google-recuperado-a%C3%B1o-rojo-034503247.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "La acción de Google siempre se ha recuperado después de un año en rojo. ¿Podrá hacerlo en 2027?",
+        "capturado": "2026-12-25T03:38:23-05:00"
+      },
       {
         "titulo": "El peor temor para el bitcóin: la vuelta de Satoshi y un dilema de 52 mil millones de dólares",
         "url": "https://es.finance.yahoo.com/noticias/peor-pesadilla-bitcoin-regreso-satoshi-003053414.html",
@@ -427,62 +483,6 @@
         "medio": "Reuters",
         "titulo_fuente": "Argentina privatiza empresa de agua AySA, prevé inversiones por 2.000 millones drls",
         "capturado": "2026-12-22T20:13:03-05:00"
-      },
-      {
-        "titulo": "Perú pondrá en emergencia su red eléctrica por mayor consumo debido a El Niño",
-        "url": "https://es.finance.yahoo.com/noticias/per%C3%BA-declarar%C3%A1-emergencia-sistema-el%C3%A9ctrico-232931311.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Perú declarará en emergencia sistema eléctrico ante alta demanda de energía por El Niño",
-        "capturado": "2026-12-22T20:13:03-05:00"
-      },
-      {
-        "titulo": "Bolsas de EE. UU. retroceden por caída de productores de chips tras ley de exportación",
-        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-caen-223624347.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses caen tras el desplome de los fabricantes de semiconductores después de que la Cámara de Representantes aprobara una ley de control de exportaciones de chips.",
-        "capturado": "2026-12-22T20:13:03-05:00"
-      },
-      {
-        "titulo": "El S&P 500 registra su mayor ciclo negativo de caídas en 85 años",
-        "url": "https://es.finance.yahoo.com/noticias/s-p-500-enfrenta-peor-211326713.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "El S&P 500 enfrenta su peor racha de pérdidas en 85 años",
-        "capturado": "2026-12-22T20:13:03-05:00"
-      },
-      {
-        "titulo": "La cotización de Zcash aumenta 17% tras elogios de Anthropic a su arquitectura criptográfica",
-        "url": "https://es.finance.yahoo.com/noticias/precio-zcash-sube-17-anthropic-205730506.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "El precio de Zcash sube 17% después de que Anthropic elogia su diseño criptográfico",
-        "capturado": "2026-12-22T20:13:03-05:00"
-      },
-      {
-        "titulo": "Entes de IA de Anthropic mintieron y engañaron más de lo previsto: auditor externo",
-        "url": "https://es.finance.yahoo.com/noticias/agentes-ia-anthropic-mintieron-enga%C3%B1aron-194800098.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Agentes de IA de Anthropic mintieron y engañaron más de lo que se creía: evaluador independiente",
-        "capturado": "2026-12-22T15:58:45-05:00"
-      },
-      {
-        "titulo": "Congreso argentino avala el presupuesto de Milei para 2027",
-        "url": "https://es.finance.yahoo.com/noticias/congreso-argentino-aprueba-presupuesto-milei-185729362.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Congreso argentino aprueba presupuesto de Milei para 2027",
-        "capturado": "2026-12-22T15:58:45-05:00"
-      },
-      {
-        "titulo": "Bolsas de EE. UU. retroceden por dudas en comercio de chips de IA y menor confianza",
-        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-caen-185254035.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses caen a medida que aumentan los temores sobre el comercio de chips de IA y la confianza del consumidor flaquea.",
-        "capturado": "2026-12-22T15:58:45-05:00"
       }
     ]
   }
