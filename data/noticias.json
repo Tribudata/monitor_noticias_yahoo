@@ -1,9 +1,41 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-25T11:16:16-05:00",
-  "nuevos_en_esta_corrida": 7,
+  "actualizado": "2026-12-25T16:26:28-05:00",
+  "nuevos_en_esta_corrida": 4,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Cinco títulos valores registran tradicionalmente alzas tras la festividad navideña",
+        "url": "https://es.finance.yahoo.com/noticias/5-acciones-hist%C3%B3ricamente-rally-navidad-163257630.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "5 acciones que históricamente tienen un rally después de Navidad",
+        "capturado": "2026-12-25T16:26:28-05:00"
+      },
+      {
+        "titulo": "Ataque informático al manejo de maletas de Iberia revela información y genera alarma",
+        "url": "https://es.finance.yahoo.com/noticias/ciberataque-sistema-equipajes-iberia-expone-162512689.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Un ciberataque al sistema de equipajes de Iberia expone datos personales y dispara la alerta por fraudes",
+        "capturado": "2026-12-25T16:26:28-05:00"
+      },
+      {
+        "titulo": "Discos compactos reviven al tiempo que jóvenes adquieren melodías sin reproducirlas",
+        "url": "https://es.finance.yahoo.com/noticias/cd-resurgen-generaci%C3%B3n-z-compra-162240268.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Los CD resurgen mientras la \"generación Z\" compra música que quizá nunca reproduzca",
+        "capturado": "2026-12-25T16:26:28-05:00"
+      },
+      {
+        "titulo": "Vulneran Coinbase en Navidad y el perjuicio superaría las utilidades del tercer trimestre",
+        "url": "https://es.finance.yahoo.com/noticias/hackean-coinbase-navidad-p%C3%A9rdida-superar-160237150.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Hackean Coinbase en Navidad; la pérdida podría superar las ganancias del tercer trimestre",
+        "capturado": "2026-12-25T16:26:28-05:00"
+      },
       {
         "titulo": "El paro de domiciliarios en España afecta a Glovo, Uber Eats y Just Eat en Navidad y pone en riesgo Año Nuevo",
         "url": "https://es.finance.yahoo.com/noticias/huelga-repartidores-espa%C3%B1a-altera-glovo-154538242.html",
@@ -451,38 +483,6 @@
         "medio": "Reuters",
         "titulo_fuente": "Bienes de capital subyacentes de EEUU caen inesperadamente en noviembre",
         "capturado": "2026-12-23T10:32:18-05:00"
-      },
-      {
-        "titulo": "Variación dispar en los futuros accionarios de EE UU por inquietudes sobre inflación y microchips",
-        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-futuros-renta-variable-estadounidense-141647033.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Actualización: Los futuros de renta variable estadounidense presentan resultados mixtos debido a la preocupación por los chips y los informes de inflación.",
-        "capturado": "2026-12-23T10:32:18-05:00"
-      },
-      {
-        "titulo": "Motivos del endurecimiento normativo cripto en Corea del Sur ante próxima revisión global en 2028",
-        "url": "https://es.finance.yahoo.com/noticias/corea-sur-endureciendo-reglas-criptomonedas-141613895.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "¿Por qué Corea del Sur está endureciendo las reglas para las criptomonedas ahora? Se avecina una revisión global en 2028",
-        "capturado": "2026-12-23T10:32:18-05:00"
-      },
-      {
-        "titulo": "Alza en ETF y futuros bursátiles el miércoles previo a abrirse la bolsa y conocerse datos inflacionarios",
-        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-futuros-renta-140653337.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Los fondos cotizados en bolsa y los futuros de renta variable subieron el miércoles antes de la apertura del mercado tras la publicación de nuevos datos de inflación.",
-        "capturado": "2026-12-23T10:32:18-05:00"
-      },
-      {
-        "titulo": "Discrepancia entre la historia, la Reserva Federal y el S&P 500 para 2027",
-        "url": "https://es.finance.yahoo.com/noticias/subir%C3%A1-s-p-500-2027-070000469.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "¿Subirá el S&P 500 en 2027? La historia y la Fed no están de acuerdo",
-        "capturado": "2026-12-23T02:39:34-05:00"
       }
     ]
   }
