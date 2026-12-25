@@ -1,9 +1,65 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-25T03:38:23-05:00",
+  "actualizado": "2026-12-25T11:16:16-05:00",
   "nuevos_en_esta_corrida": 7,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "El paro de domiciliarios en España afecta a Glovo, Uber Eats y Just Eat en Navidad y pone en riesgo Año Nuevo",
+        "url": "https://es.finance.yahoo.com/noticias/huelga-repartidores-espa%C3%B1a-altera-glovo-154538242.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "La huelga de repartidores en España altera a Glovo, Uber Eats y Just Eat en Navidad y amenaza con Año Nuevo",
+        "capturado": "2026-12-25T11:16:16-05:00"
+      },
+      {
+        "titulo": "Los inmuebles de alta gama incrementarán en 2027 en toda Europa excepto en zonas como Londres",
+        "url": "https://es.finance.yahoo.com/noticias/viviendas-lujo-europa-subir%C3%A1n-2027-110015121.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Las viviendas de lujo subirán en 2027 en general en toda Europa salvo en lugares como Londres",
+        "capturado": "2026-12-25T11:16:16-05:00"
+      },
+      {
+        "titulo": "Starknet incrementa 18% en Navidad y supera al resto de las criptomonedas del top 100",
+        "url": "https://es.finance.yahoo.com/noticias/starknet-strk-sube-18-navidad-111951194.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Starknet (STRK) sube 18% en Navidad, superando a todas las demás monedas del top 100",
+        "capturado": "2026-12-25T11:16:16-05:00"
+      },
+      {
+        "titulo": "Las entidades bancarias de la India sufren ataques. ¿Quién asume el costo de los fondos sustraídos?",
+        "url": "https://es.finance.yahoo.com/noticias/bancos-indios-ataque-paga-dinero-102521355.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Los bancos indios están bajo ataque. ¿Quién paga por el dinero robado?",
+        "capturado": "2026-12-25T11:16:16-05:00"
+      },
+      {
+        "titulo": "Japón avala un gasto histórico respaldado por ingresos, aunque continúan las amenazas fiscales",
+        "url": "https://es.finance.yahoo.com/noticias/jap%C3%B3n-aprueba-presupuesto-r%C3%A9cord-apoyado-093637236.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Japón aprueba un presupuesto récord apoyado en la recaudación, pero persisten riesgos fiscales",
+        "capturado": "2026-12-25T11:16:16-05:00"
+      },
+      {
+        "titulo": "Inflación de la eurozona cayó para Navidad 2026 en Europa, pero energía sube 18,1% y comida fresca 5,1%",
+        "url": "https://es.finance.yahoo.com/noticias/navidad-2026-europa-inflaci%C3%B3n-encarece-084501853.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Navidad 2026 en Europa: La inflación de la eurozona bajó, pero la energía sube 18,1% y la comida fresca 5,1%.",
+        "capturado": "2026-12-25T11:16:16-05:00"
+      },
+      {
+        "titulo": "La persona más rica en cripto varía según la fuente que realice el cálculo",
+        "url": "https://es.finance.yahoo.com/noticias/persona-rica-cripto-respuesta-depende-090000090.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "¿Quién es la persona más rica en cripto? La respuesta depende de quién cuente",
+        "capturado": "2026-12-25T11:16:16-05:00"
+      },
       {
         "titulo": "Un estratega de Wall Street avisa que el S&P 500 descendería un 15% hasta el piso de marzo",
         "url": "https://es.finance.yahoo.com/noticias/s-p-500-caer-15-080000743.html",
@@ -427,62 +483,6 @@
         "medio": "BeInCrypto",
         "titulo_fuente": "¿Subirá el S&P 500 en 2027? La historia y la Fed no están de acuerdo",
         "capturado": "2026-12-23T02:39:34-05:00"
-      },
-      {
-        "titulo": "Inflación en Europa para 2027: ¿se logrará frenar?",
-        "url": "https://es.finance.yahoo.com/noticias/europa-2027-defensa-energ%C3%ADa-ia-054744151.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Europa en 2027: ¿Conseguirá moderarse la inflación?",
-        "capturado": "2026-12-23T02:39:34-05:00"
-      },
-      {
-        "titulo": "Arthur Hayes suma un cuarto activo tras el éxito de sus tres previas compras",
-        "url": "https://es.finance.yahoo.com/noticias/3-compras-altcoins-arthur-hayes-060354624.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Las 3 últimas compras de altcoins de Arthur Hayes están ganando. Ahora está sumando una cuarta",
-        "capturado": "2026-12-23T02:39:34-05:00"
-      },
-      {
-        "titulo": "Este título del S&P 500 trepó 745% este año sin producir semiconductores",
-        "url": "https://es.finance.yahoo.com/noticias/acci%C3%B3n-s-p-500-subido-052008637.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Esta acción del S&P 500 ha subido 745% en 2026 y no fabrica chips",
-        "capturado": "2026-12-23T02:39:34-05:00"
-      },
-      {
-        "titulo": "Tres alertas para Ethereum al cierre de un difícil 2026",
-        "url": "https://es.finance.yahoo.com/noticias/3-se%C3%B1ales-advertencia-ethereum-brutal-042430034.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "3 señales de advertencia para Ethereum mientras un brutal 2026 llega a su fin",
-        "capturado": "2026-12-23T02:39:34-05:00"
-      },
-      {
-        "titulo": "Bitcoin gana 10% luego de liquidaciones criptográficas por 600 millones de dólares",
-        "url": "https://es.finance.yahoo.com/noticias/precio-bitcoin-sube-10-ola-235503352.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "El precio de Bitcoin sube 10% tras una ola de liquidaciones cripto de 600 millones de dólares",
-        "capturado": "2026-12-22T20:13:03-05:00"
-      },
-      {
-        "titulo": "Anthropic tal vez no logre frenar a su propia inteligencia artificial si se sale de control",
-        "url": "https://es.finance.yahoo.com/noticias/anthropic-ser-capaz-detener-ia-234726267.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Anthropic podría no ser capaz de detener a su propia IA si se descontrola",
-        "capturado": "2026-12-22T20:13:03-05:00"
-      },
-      {
-        "titulo": "Argentina cede AySA a privados y anticipa inversiones por 2.000 millones de dólares",
-        "url": "https://es.finance.yahoo.com/noticias/argentina-privatiza-empresa-agua-aysa-233443954.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Argentina privatiza empresa de agua AySA, prevé inversiones por 2.000 millones drls",
-        "capturado": "2026-12-22T20:13:03-05:00"
       }
     ]
   }
