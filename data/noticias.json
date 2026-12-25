@@ -1,9 +1,17 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-24T16:02:54-05:00",
-  "nuevos_en_esta_corrida": 8,
+  "actualizado": "2026-12-24T20:33:03-05:00",
+  "nuevos_en_esta_corrida": 1,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "El peor temor para el bitcóin: la vuelta de Satoshi y un dilema de 52 mil millones de dólares",
+        "url": "https://es.finance.yahoo.com/noticias/peor-pesadilla-bitcoin-regreso-satoshi-003053414.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "La peor pesadilla de Bitcoin: el regreso de Satoshi y una paradoja de 52 mil millones de dólares",
+        "capturado": "2026-12-24T20:33:03-05:00"
+      },
       {
         "titulo": "El mercado de Bitcoin en la dark web rusa alcanza una valoración de 480 millones de dólares",
         "url": "https://es.finance.yahoo.com/noticias/econom%C3%ADa-bitcoin-dark-web-rusia-193909194.html",
@@ -474,14 +482,6 @@
         "resumen": "",
         "medio": "MT Newswires",
         "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses caen a medida que aumentan los temores sobre el comercio de chips de IA y la confianza del consumidor flaquea.",
-        "capturado": "2026-12-22T15:58:45-05:00"
-      },
-      {
-        "titulo": "ETF descienden al caer los títulos de EE. UU. pasada la mitad del día",
-        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-bajan-medida-181021113.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Los fondos cotizados en bolsa bajan a medida que las acciones estadounidenses caen después del mediodía.",
         "capturado": "2026-12-22T15:58:45-05:00"
       }
     ]
