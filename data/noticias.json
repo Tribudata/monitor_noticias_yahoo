@@ -1,9 +1,49 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-25T20:30:21-05:00",
-  "nuevos_en_esta_corrida": 1,
+  "actualizado": "2026-12-26T03:13:29-05:00",
+  "nuevos_en_esta_corrida": 5,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "El dólar de la IA presiona al euro y evalúan retorno a la paridad en 2027",
+        "url": "https://es.finance.yahoo.com/noticias/d%C3%B3lar-ia-presiona-euro-volver-051850951.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "El 'dólar de la IA' presiona al euro: ¿podría volver la paridad en 2027?",
+        "capturado": "2026-12-26T03:13:29-05:00"
+      },
+      {
+        "titulo": "Descargue gratis la app que rediseña Windows 11 para usar 87% menos RAM",
+        "url": "https://es-us.noticias.yahoo.com/descarga-gratis-programa-reconstruye-interfaz-184257672.html",
+        "resumen": "",
+        "medio": "Tarreo",
+        "titulo_fuente": "Descarga gratis el programa que reconstruye la interfaz de Windows 11 para que gaste 87% menos RAM y encuentre archivos 185 veces más rápido",
+        "capturado": "2026-12-26T03:13:29-05:00"
+      },
+      {
+        "titulo": "Elon Musk celebró Navidad jugando Path of Exile 2 tras venganza a su jefe",
+        "url": "https://es-us.noticias.yahoo.com/elon-musk-pas%C3%B3-nochebuena-jugando-175521451.html",
+        "resumen": "",
+        "medio": "Tarreo",
+        "titulo_fuente": "Elon Musk pasó Nochebuena jugando Path of Exile 2 desnudo y a puñetazos para vengarse del jefe que lo humilló y lo hizo abandonar un stream",
+        "capturado": "2026-12-26T03:13:29-05:00"
+      },
+      {
+        "titulo": "NVIDIA busca alquilar sus GPU de IA en lugar de venderlas a jugadores",
+        "url": "https://es-us.noticias.yahoo.com/nvidia-alquilar-gpu-ia-venderlas-171845592.html",
+        "resumen": "",
+        "medio": "Tarreo",
+        "titulo_fuente": "NVIDIA quiere alquilar sus GPU de IA en vez de venderlas, y las tarjetas gráficas para jugadores perderían aún más prioridad",
+        "capturado": "2026-12-26T03:13:29-05:00"
+      },
+      {
+        "titulo": "Obtenga gratis y para siempre el juego Deathloop para PC",
+        "url": "https://es-us.noticias.yahoo.com/canjea-gratis-deathloop-pc-qu%C3%A9datelo-165733410.html",
+        "resumen": "",
+        "medio": "Tarreo",
+        "titulo_fuente": "Canjea gratis Deathloop para PC y quédatelo para siempre",
+        "capturado": "2026-12-26T03:13:29-05:00"
+      },
       {
         "titulo": "Razones por las que Wall Street anticipa un alza del 56% en títulos de SpaceX hacia 2027",
         "url": "https://es.finance.yahoo.com/noticias/wall-street-predice-rally-56-210437941.html",
@@ -443,46 +483,6 @@
         "medio": "Bloomberg",
         "titulo_fuente": "Netflix busca convertir el éxito de Las guerreras k-pop en un imperio comercial",
         "capturado": "2026-12-23T16:06:09-05:00"
-      },
-      {
-        "titulo": "Exministro de Economía de Bolsonaro es imputado por un supuesto fraude en criptomonedas",
-        "url": "https://es.finance.yahoo.com/noticias/exministro-econom%C3%ADa-bolsonaro-acusado-presunto-171539664.html",
-        "resumen": "",
-        "medio": "Bloomberg",
-        "titulo_fuente": "Exministro de Economía de Bolsonaro es acusado por un presunto fraude con criptomonedas",
-        "capturado": "2026-12-23T16:06:09-05:00"
-      },
-      {
-        "titulo": "Blindaje financiero para Argentina impulsa activos argentinos",
-        "url": "https://es.finance.yahoo.com/noticias/blindaje-financiero-argentina-impulsa-activos-144723818.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Blindaje financiero para Argentina impulsa activos argentinos",
-        "capturado": "2026-12-23T10:32:18-05:00"
-      },
-      {
-        "titulo": "Expansión del PIB estadounidense en el tercer trimestre sigue sin modificaciones en 4,3%",
-        "url": "https://es.finance.yahoo.com/noticias/crecimiento-pib-eeuu-tercer-trimestre-144004141.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Crecimiento del PIB de EEUU en el tercer trimestre se mantiene sin revisiones en 4,3%",
-        "capturado": "2026-12-23T10:32:18-05:00"
-      },
-      {
-        "titulo": "Gafas inteligentes de Meta podrían ser prohibidas en Países Bajos por peligros de privacidad",
-        "url": "https://es.finance.yahoo.com/noticias/gafas-inteligentes-meta-enfrentar-prohibici%C3%B3n-143741658.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Gafas inteligentes de Meta podrían enfrentar prohibición en Países Bajos por riesgos sobre privacidad",
-        "capturado": "2026-12-23T10:32:18-05:00"
-      },
-      {
-        "titulo": "Alza de precios de alimentos ubica la inflación anual de Brasil sobre el 5% a mitad de diciembre",
-        "url": "https://es.finance.yahoo.com/noticias/inflaci%C3%B3n-anual-brasil-supera-5-143139720.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Inflación anual de Brasil supera el 5% a mediados de diciembre por aumento de precios de los alimentos",
-        "capturado": "2026-12-23T10:32:18-05:00"
       }
     ]
   }
