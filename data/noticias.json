@@ -1,9 +1,57 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-26T03:13:29-05:00",
-  "nuevos_en_esta_corrida": 5,
+  "actualizado": "2026-12-26T10:04:17-05:00",
+  "nuevos_en_esta_corrida": 6,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Michael Dell recibe galardón al director ejecutivo del año y título del previo vencedor baja un 47 por ciento",
+        "url": "https://es.finance.yahoo.com/noticias/michael-dell-gana-premio-ceo-133256685.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Michael Dell gana el premio a CEO del año. La acción del último ganador cayó 47%",
+        "capturado": "2026-12-26T10:04:17-05:00"
+      },
+      {
+        "titulo": "Interés abierto de XRP aumenta en 80 millones de dólares y analizan si se avecina un alza de cotización",
+        "url": "https://es.finance.yahoo.com/noticias/inter%C3%A9s-abierto-xrp-sube-80-131941273.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "El interés abierto de XRP sube en 80 millones de dólares. ¿Se aproxima un rally en el precio?",
+        "capturado": "2026-12-26T10:04:17-05:00"
+      },
+      {
+        "titulo": "Binance migrará perfiles de clientes hacia Bután ante dudas vigentes sobre permisos regulatorios",
+        "url": "https://es.finance.yahoo.com/noticias/binance-trasladar%C3%A1-cuentas-usuarios-but%C3%A1n-123659141.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Binance trasladará cuentas de usuarios a Bután mientras persisten dudas sobre licencias",
+        "capturado": "2026-12-26T10:04:17-05:00"
+      },
+      {
+        "titulo": "Kazajistán pone en marcha tres grandes vías para potenciar el intercambio comercial entre China y Europa",
+        "url": "https://es.finance.yahoo.com/noticias/kazajist%C3%A1n-lanza-3-autopistas-reforzar-110429214.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Kazajistán lanza 3 grandes autopistas para reforzar el comercio China‑Europa",
+        "capturado": "2026-12-26T10:04:17-05:00"
+      },
+      {
+        "titulo": "Efecto enero: motivos por los cuales los títulos de Robinhood, Reddit y DoorDash lograrían repuntar",
+        "url": "https://es.finance.yahoo.com/noticias/efecto-enero-acciones-robinhood-reddit-100007806.html",
+        "resumen": "",
+        "medio": "Benzinga Espana",
+        "titulo_fuente": "Efecto enero: por qué las acciones de Robinhood, Reddit y DoorDash podrían rebotar",
+        "capturado": "2026-12-26T10:04:17-05:00"
+      },
+      {
+        "titulo": "Arthur Hayes pronostica alza en Bitcoin previa a derrumbe similar al de 2008",
+        "url": "https://es.finance.yahoo.com/noticias/arthur-hayes-predice-rally-bitcoin-092301323.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Arthur Hayes predice un rally de Bitcoin antes de una caída al estilo de 2008",
+        "capturado": "2026-12-26T10:04:17-05:00"
+      },
       {
         "titulo": "El dólar de la IA presiona al euro y evalúan retorno a la paridad en 2027",
         "url": "https://es.finance.yahoo.com/noticias/d%C3%B3lar-ia-presiona-euro-volver-051850951.html",
@@ -434,54 +482,6 @@
         "resumen": "",
         "medio": "BeInCrypto",
         "titulo_fuente": "Shiba Inu completa el primer pago sin comisiones de gas por 402 dólares en la red Shibarium",
-        "capturado": "2026-12-23T16:06:09-05:00"
-      },
-      {
-        "titulo": "Standard Chartered roza el top 5 de entidades cripto durante despido de 7.000 trabajadores",
-        "url": "https://es.finance.yahoo.com/noticias/standard-chartered-acerca-top-5-185238516.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Standard Chartered se acerca al top 5 de bancos cripto en medio de recorte de 7.000 puestos de trabajo",
-        "capturado": "2026-12-23T16:06:09-05:00"
-      },
-      {
-        "titulo": "Tras lío Nvidia, Trump debe sancionar, vetar o pasar por alto límites a venta de chips IA",
-        "url": "https://es.finance.yahoo.com/noticias/esc%C3%A1ndalo-nvidia-trump-firmar-vetar-184733398.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Tras escándalo Nvidia, Trump debe firmar, vetar o ignorar restricciones a exportación chips de IA",
-        "capturado": "2026-12-23T16:06:09-05:00"
-      },
-      {
-        "titulo": "Bolsas de EE. UU. trepan al evaluar baja de inflación y roces comerciales de IA con China",
-        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-suben-184442126.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses suben mientras los mercados sopesan la desaceleración de la inflación de noviembre frente a las tensiones comerciales en el sector de la IA con China.",
-        "capturado": "2026-12-23T16:06:09-05:00"
-      },
-      {
-        "titulo": "Los ETF avanzan cuando los títulos valores de EE. UU. repuntan pasada la meridiana",
-        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-suben-medida-181130451.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Los fondos cotizados en bolsa suben a medida que las acciones estadounidenses repuntan después del mediodía.",
-        "capturado": "2026-12-23T16:06:09-05:00"
-      },
-      {
-        "titulo": "Trump pone en duda los límites a microchips y China analiza medidas de respuesta",
-        "url": "https://es.finance.yahoo.com/noticias/trump-expresa-dudas-restricciones-chips-175221745.html",
-        "resumen": "",
-        "medio": "Bloomberg",
-        "titulo_fuente": "Trump expresa dudas sobre las restricciones a chips mientras China evalúa represalias",
-        "capturado": "2026-12-23T16:06:09-05:00"
-      },
-      {
-        "titulo": "Netflix quiere transformar el triunfo de Las guerreras k-pop en un emporio de ventas",
-        "url": "https://es.finance.yahoo.com/noticias/netflix-busca-convertir-%C3%A9xito-guerreras-171814698.html",
-        "resumen": "",
-        "medio": "Bloomberg",
-        "titulo_fuente": "Netflix busca convertir el éxito de Las guerreras k-pop en un imperio comercial",
         "capturado": "2026-12-23T16:06:09-05:00"
       }
     ]
