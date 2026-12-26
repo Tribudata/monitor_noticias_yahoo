@@ -1,9 +1,25 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-26T10:04:17-05:00",
-  "nuevos_en_esta_corrida": 6,
+  "actualizado": "2026-12-26T14:33:12-05:00",
+  "nuevos_en_esta_corrida": 2,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Cinco proyecciones positivas para Hyperliquid rumbo al año 2027",
+        "url": "https://es.finance.yahoo.com/noticias/5-desarrollos-alcistas-hyperliquid-cara-190209333.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "5 desarrollos alcistas para Hyperliquid de cara a 2027",
+        "capturado": "2026-12-26T14:33:12-05:00"
+      },
+      {
+        "titulo": "Nvidia choca contra sus compradores al tiempo que su valor baja 41 por ciento",
+        "url": "https://es.finance.yahoo.com/noticias/nvidia-enfrenta-clientes-acci%C3%B3n-cae-151349039.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Nvidia enfrenta a sus propios clientes mientras su acción cae 41% desde el máximo",
+        "capturado": "2026-12-26T14:33:12-05:00"
+      },
       {
         "titulo": "Michael Dell recibe galardón al director ejecutivo del año y título del previo vencedor baja un 47 por ciento",
         "url": "https://es.finance.yahoo.com/noticias/michael-dell-gana-premio-ceo-133256685.html",
@@ -467,22 +483,6 @@
         "medio": "MT Newswires",
         "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses suben mientras la administración Trump extiende la tregua comercial con China por 6 meses para evitar perturbaciones económicas.",
         "capturado": "2026-12-23T20:41:33-05:00"
-      },
-      {
-        "titulo": "Catherine Pollard al frente de la ONU por dos meses por bloqueo para elegir nuevo jefe",
-        "url": "https://es.finance.yahoo.com/noticias/catherine-pollard-dirigir%C3%A1-onu-meses-204723903.html",
-        "resumen": "",
-        "medio": "Bloomberg",
-        "titulo_fuente": "Catherine Pollard dirigirá la ONU durante dos meses ante el bloqueo para elegir un nuevo líder",
-        "capturado": "2026-12-23T20:41:33-05:00"
-      },
-      {
-        "titulo": "Shiba Inu efectúa la primera transferencia sin coste de gas por 402 dólares en Shibarium",
-        "url": "https://es.finance.yahoo.com/noticias/shiba-inu-completa-pago-comisiones-201742228.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Shiba Inu completa el primer pago sin comisiones de gas por 402 dólares en la red Shibarium",
-        "capturado": "2026-12-23T16:06:09-05:00"
       }
     ]
   }
