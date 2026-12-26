@@ -1,9 +1,17 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-26T14:33:12-05:00",
-  "nuevos_en_esta_corrida": 2,
+  "actualizado": "2026-12-26T18:24:36-05:00",
+  "nuevos_en_esta_corrida": 1,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Juzgado ambiental chileno dispone prolongar suspensión de yacimiento cuprífero de Anglo American a 15 de enero",
+        "url": "https://es.finance.yahoo.com/noticias/tribunal-ambiental-chile-ordena-extender-222540562.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Tribunal ambiental de Chile ordena extender paralización de mina de cobre de Anglo American hasta 15 de enero",
+        "capturado": "2026-12-26T18:24:36-05:00"
+      },
       {
         "titulo": "Cinco proyecciones positivas para Hyperliquid rumbo al año 2027",
         "url": "https://es.finance.yahoo.com/noticias/5-desarrollos-alcistas-hyperliquid-cara-190209333.html",
@@ -474,14 +482,6 @@
         "resumen": "",
         "medio": "BeInCrypto",
         "titulo_fuente": "El Tesoro de Estados Unidos aclara el camino estatal para los emisores de stablecoins bajo la ley GENIUS",
-        "capturado": "2026-12-23T20:41:33-05:00"
-      },
-      {
-        "titulo": "Bolsas de EE UU al alza tras prórroga de seis meses a tregua comercial con China por Trump",
-        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-suben-215459828.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses suben mientras la administración Trump extiende la tregua comercial con China por 6 meses para evitar perturbaciones económicas.",
         "capturado": "2026-12-23T20:41:33-05:00"
       }
     ]
