@@ -1,9 +1,17 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-25T16:26:28-05:00",
-  "nuevos_en_esta_corrida": 4,
+  "actualizado": "2026-12-25T20:30:21-05:00",
+  "nuevos_en_esta_corrida": 1,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Razones por las que Wall Street anticipa un alza del 56% en títulos de SpaceX hacia 2027",
+        "url": "https://es.finance.yahoo.com/noticias/wall-street-predice-rally-56-210437941.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Por qué Wall Street predice un rally del 56% para las acciones de SpaceX en 2027",
+        "capturado": "2026-12-25T20:30:21-05:00"
+      },
       {
         "titulo": "Cinco títulos valores registran tradicionalmente alzas tras la festividad navideña",
         "url": "https://es.finance.yahoo.com/noticias/5-acciones-hist%C3%B3ricamente-rally-navidad-163257630.html",
@@ -474,14 +482,6 @@
         "resumen": "",
         "medio": "Reuters",
         "titulo_fuente": "Inflación anual de Brasil supera el 5% a mediados de diciembre por aumento de precios de los alimentos",
-        "capturado": "2026-12-23T10:32:18-05:00"
-      },
-      {
-        "titulo": "Bienes de capital subyacentes de EE UU descienden de forma imprevista en noviembre",
-        "url": "https://es.finance.yahoo.com/noticias/bienes-capital-subyacentes-eeuu-caen-141838386.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Bienes de capital subyacentes de EEUU caen inesperadamente en noviembre",
         "capturado": "2026-12-23T10:32:18-05:00"
       }
     ]
