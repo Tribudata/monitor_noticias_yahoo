@@ -1,9 +1,57 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-27T11:48:34-05:00",
-  "nuevos_en_esta_corrida": 8,
+  "actualizado": "2026-12-27T16:15:14-05:00",
+  "nuevos_en_esta_corrida": 6,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Inversionistas de Ethereum sufrieron pérdidas por un Hi que afirman no haber mandado",
+        "url": "https://es.finance.yahoo.com/noticias/usuarios-ethereum-perdieron-dinero-hi-203000239.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Usuarios de Ethereum perdieron dinero por un “Hi” que dicen nunca haber enviado",
+        "capturado": "2026-12-27T16:15:14-05:00"
+      },
+      {
+        "titulo": "Aplicará China nuevos aranceles a Estados Unidos tras el fallo de la pesquisa comercial",
+        "url": "https://es.finance.yahoo.com/noticias/china-impondr%C3%A1-aranceles-estados-unidos-195824124.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "¿China impondrá nuevos aranceles a Estados Unidos tras el veredicto de la investigación comercial?",
+        "capturado": "2026-12-27T16:15:14-05:00"
+      },
+      {
+        "titulo": "SK hynix afianzó su dominio en memoria IA y surge la duda sobre adquirir sus títulos",
+        "url": "https://es.finance.yahoo.com/noticias/sk-hynix-acaba-reforzar-liderazgo-190000980.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "SK hynix acaba de reforzar su liderazgo en memoria IA. ¿Es una acción para comprar?",
+        "capturado": "2026-12-27T16:15:14-05:00"
+      },
+      {
+        "titulo": "Hackeo a VodafoneThree al tiempo que el Reino Unido avanza hacia su peor año digital",
+        "url": "https://es.finance.yahoo.com/noticias/ciberataque-vodafonethree-reino-unido-encamina-180242475.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Ciberataque a VodafoneThree mientras el Reino Unido se encamina a su peor año de ciberataques",
+        "capturado": "2026-12-27T16:15:14-05:00"
+      },
+      {
+        "titulo": "Clientes de Binance y OKX afrontan nuevas normativas tributarias cripto en 79 naciones",
+        "url": "https://es.finance.yahoo.com/noticias/usuarios-binance-okx-enfrentan-reglas-172415581.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Usuarios de Binance y OKX enfrentan nuevas reglas fiscales cripto en 79 países",
+        "capturado": "2026-12-27T16:15:14-05:00"
+      },
+      {
+        "titulo": "Charles Schwab aconseja a los accionistas de la bolsa prever menor rendimiento en 2027",
+        "url": "https://es.finance.yahoo.com/noticias/charles-schwab-advierte-inversores-mercado-163658022.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Charles Schwab advierte a los inversores del mercado de valores que esperen menos en 2027",
+        "capturado": "2026-12-27T16:15:14-05:00"
+      },
       {
         "titulo": "Haití margina a un exmandatario del listado de aspirantes para las votaciones presidenciales de 2027",
         "url": "https://es.finance.yahoo.com/noticias/hait%C3%AD-excluye-expresidente-lista-candidatos-161226410.html",
@@ -434,54 +482,6 @@
         "resumen": "",
         "medio": "MT Newswires",
         "titulo_fuente": "Actualización: Los futuros de las acciones estadounidenses suben tras la tregua comercial entre Estados Unidos y China.",
-        "capturado": "2026-12-24T10:50:23-05:00"
-      },
-      {
-        "titulo": "Países Bajos vende de gafas inteligentes de Meta queda prohibida por incumplir privacidad",
-        "url": "https://es.finance.yahoo.com/noticias/pa%C3%ADses-bajos-proh%C3%ADbe-venta-lentes-133759457.html",
-        "resumen": "",
-        "medio": "Bloomberg",
-        "titulo_fuente": "Países Bajos prohíbe la venta de lentes inteligentes de Meta por violar la privacidad",
-        "capturado": "2026-12-24T10:50:23-05:00"
-      },
-      {
-        "titulo": "ETF y futuros de acciones muestran leves alzas antes de abrir el mercado el jueves por semana corta de feriado",
-        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-futuros-renta-132645693.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Los fondos cotizados en bolsa y los futuros de renta variable registran ligeras subidas antes de la apertura del mercado el jueves, en medio de una semana más corta debido al feriado.",
-        "capturado": "2026-12-24T10:50:23-05:00"
-      },
-      {
-        "titulo": "Alza en futuros de acciones de EE UU tras acuerdo comercial entre ese país y China",
-        "url": "https://es.finance.yahoo.com/noticias/futuros-acciones-estadounidenses-suben-tregua-131617529.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Los futuros de las acciones estadounidenses suben tras la tregua comercial entre Estados Unidos y China.",
-        "capturado": "2026-12-24T10:50:23-05:00"
-      },
-      {
-        "titulo": "El Niño encarece la papa en Perú y afecta la gastronomía local",
-        "url": "https://es.finance.yahoo.com/noticias/per%C3%BA-ni%C3%B1o-encarece-papa-golpea-130046028.html",
-        "resumen": "",
-        "medio": "Bloomberg",
-        "titulo_fuente": "En Perú, El Niño encarece la papa y golpea la gastronomía local",
-        "capturado": "2026-12-24T10:50:23-05:00"
-      },
-      {
-        "titulo": "Aumentan los hurtos de cartas Pokémon en Estados Unidos y Japón",
-        "url": "https://es.finance.yahoo.com/noticias/robos-cartas-pok%C3%A9mon-aumentando-estados-124911159.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Los robos de cartas Pokémon están aumentando en Estados Unidos y Japón",
-        "capturado": "2026-12-24T10:50:23-05:00"
-      },
-      {
-        "titulo": "Altman pide una agencia federal para vigilar los riesgos y el desarrollo de la IA",
-        "url": "https://es.finance.yahoo.com/noticias/altman-pide-washington-regulador-ia-115743969.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Altman reclama una agencia federal para controlar los riesgos de la IA y supervisar su desarrollo",
         "capturado": "2026-12-24T10:50:23-05:00"
       }
     ]
