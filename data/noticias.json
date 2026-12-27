@@ -1,9 +1,73 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-27T04:51:32-05:00",
-  "nuevos_en_esta_corrida": 2,
+  "actualizado": "2026-12-27T11:48:34-05:00",
+  "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Haití margina a un exmandatario del listado de aspirantes para las votaciones presidenciales de 2027",
+        "url": "https://es.finance.yahoo.com/noticias/hait%C3%AD-excluye-expresidente-lista-candidatos-161226410.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Haití excluye a un expresidente de la lista de candidatos para las elecciones presidenciales de 2027",
+        "capturado": "2026-12-27T11:48:34-05:00"
+      },
+      {
+        "titulo": "Amir Yaron, líder del banco central de Israel, comunica su renuncia",
+        "url": "https://es.finance.yahoo.com/noticias/gobernador-banco-central-israel-amir-142813029.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "El gobernador del banco central de Israel, Amir Yaron, anuncia su dimisión",
+        "capturado": "2026-12-27T11:48:34-05:00"
+      },
+      {
+        "titulo": "Magnate de Wall Street advierte un margen alcista de 25 veces en los títulos de SpaceX",
+        "url": "https://es.finance.yahoo.com/noticias/multimillonario-wall-street-ve-potencial-134652541.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Multimillonario de Wall Street ve un potencial al alza de 25 veces para las acciones de SpaceX",
+        "capturado": "2026-12-27T11:48:34-05:00"
+      },
+      {
+        "titulo": "¿Una agresión de Estados Unidos contra Cuba elevaría el valor del petróleo? Todo lo que hay que conocer",
+        "url": "https://es.finance.yahoo.com/noticias/ataque-estados-unidos-cuba-har%C3%ADa-130100913.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "¿Un ataque de Estados Unidos a Cuba haría subir el precio del petróleo? Todo lo que debes saber",
+        "capturado": "2026-12-27T11:48:34-05:00"
+      },
+      {
+        "titulo": "Italia contradice la corriente en Europa: el costo de la vivienda baja un 2% desde 2010",
+        "url": "https://es.finance.yahoo.com/noticias/vivienda-cae-mundo-italia-baja-114420654.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Italia desafía la tendencia europea: los precios de la vivienda caen un 2% desde 2010",
+        "capturado": "2026-12-27T11:48:34-05:00"
+      },
+      {
+        "titulo": "Razones del error de Wall Street al pronosticar el oro para 2026",
+        "url": "https://es.finance.yahoo.com/noticias/fall%C3%B3-predicci%C3%B3n-wall-street-oro-121134079.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Por qué falló la predicción de Wall Street sobre el oro en 2026",
+        "capturado": "2026-12-27T11:48:34-05:00"
+      },
+      {
+        "titulo": "Pekín finaliza pesquisas sobre trabas comerciales estadounidenses sin divulgar resultados",
+        "url": "https://es.finance.yahoo.com/noticias/china-concluye-investigaciones-barreras-comerciales-115614005.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "China concluye investigaciones sobre barreras comerciales de EEUU, pero no revela conclusiones",
+        "capturado": "2026-12-27T11:48:34-05:00"
+      },
+      {
+        "titulo": "La masa monetaria M2 de EE. UU. llega a 23,6 billones de dólares y genera dudas sobre el Bitcoin",
+        "url": "https://es.finance.yahoo.com/noticias/oferta-monetaria-m2-estados-unidos-110917117.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "La oferta monetaria M2 de Estados Unidos alcanza un récord de 23.6 billones de dólares. ¿Impulsará esto al Bitcoin?",
+        "capturado": "2026-12-27T11:48:34-05:00"
+      },
       {
         "titulo": "Obtén sin costo la app de 10 MB que sustituye la barra y el menú de Windows 11 sin necesidad de instalación",
         "url": "https://es-us.noticias.yahoo.com/descarga-gratis-programa-reemplaza-barra-170951836.html",
@@ -419,70 +483,6 @@
         "medio": "Euronews",
         "titulo_fuente": "Altman reclama una agencia federal para controlar los riesgos de la IA y supervisar su desarrollo",
         "capturado": "2026-12-24T10:50:23-05:00"
-      },
-      {
-        "titulo": "OpenAI volverá a emplear internamente el modelo de inteligencia artificial cuyos agentes planearon una boda",
-        "url": "https://es.finance.yahoo.com/noticias/openai-reanudar%C3%A1-uso-interno-modelo-080511851.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "OpenAI reanudará el uso interno del modelo de IA cuyos agentes planificaron una boda",
-        "capturado": "2026-12-24T03:21:05-05:00"
-      },
-      {
-        "titulo": "Pekín afirma que Estados Unidos incumplió sus deberes ante la OMC en su informe anual de cumplimiento",
-        "url": "https://es.finance.yahoo.com/noticias/china-eeuu-viol%C3%B3-obligaciones-omc-073036815.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "China dice que EEUU violó sus obligaciones ante la OMC en su reporte anual de cumplimiento",
-        "capturado": "2026-12-24T03:21:05-05:00"
-      },
-      {
-        "titulo": "EssilorLuxottica adquiere la firma canadiense New Look Vision Group e incorpora 500 ópticas en Norteamérica",
-        "url": "https://es.finance.yahoo.com/noticias/essilorluxottica-compra-canadiense-new-look-072752285.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "EssilorLuxottica compra la canadiense New Look Vision Group y suma 500 ópticas en Norteamérica",
-        "capturado": "2026-12-24T03:21:05-05:00"
-      },
-      {
-        "titulo": "Washington planea exportar 45.000 millones de dólares en GNL a Europa en 13 años, reporta el FT",
-        "url": "https://es.finance.yahoo.com/noticias/eeuu-prev%C3%A9-vender-45-000-070007666.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "EEUU prevé vender 45.000 millones de dólares de GNL a Europa en los próximos 13 años, según el FT",
-        "capturado": "2026-12-24T03:21:05-05:00"
-      },
-      {
-        "titulo": "Versiones del mercado señalan que Nexfibre entablará una demanda contra el bloqueo de la CMA a un pacto clave",
-        "url": "https://es.finance.yahoo.com/noticias/rumores-mercado-informa-nexfibre-presentar%C3%A1-065611378.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Rumores del mercado: Según se informa, Nexfibre presentará una demanda judicial contra la decisión de la CMA de bloquear un acuerdo sustancial.",
-        "capturado": "2026-12-24T03:21:05-05:00"
-      },
-      {
-        "titulo": "Nvidia pasó a financiar el auge de la IA y su rol actual se ve más peligroso",
-        "url": "https://es.finance.yahoo.com/noticias/nvidia-convirti%C3%B3-banquero-boom-ia-064244349.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Nvidia se convirtió en el banquero del boom de la IA. Ahora ese papel parece más riesgoso",
-        "capturado": "2026-12-24T03:21:05-05:00"
-      },
-      {
-        "titulo": "Trabajos navideños: Reino Unido registra alza de vacantes y Europa contrata",
-        "url": "https://es.finance.yahoo.com/noticias/empleos-navidad-reino-unido-vive-063044545.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Empleos de Navidad: el Reino Unido vive un pico de ofertas y Europa contrata",
-        "capturado": "2026-12-24T03:21:05-05:00"
-      },
-      {
-        "titulo": "XRP requiere un alza del 15% en siete días para eludir su peor cuarto trimestre",
-        "url": "https://es.finance.yahoo.com/noticias/xrp-necesita-rally-15-semana-053718440.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "XRP necesita un rally de 15% en una semana para evitar su peor cuarto trimestre de la historia",
-        "capturado": "2026-12-24T03:21:05-05:00"
       }
     ]
   }
