@@ -1,9 +1,25 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-26T21:43:29-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-27T04:51:32-05:00",
+  "nuevos_en_esta_corrida": 2,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Obtén sin costo la app de 10 MB que sustituye la barra y el menú de Windows 11 sin necesidad de instalación",
+        "url": "https://es-us.noticias.yahoo.com/descarga-gratis-programa-reemplaza-barra-170951836.html",
+        "resumen": "",
+        "medio": "Tarreo",
+        "titulo_fuente": "Descarga gratis el programa que reemplaza la barra de tareas y el menú Inicio de Windows 11 con un solo archivo de 10 MB y sin instalar nada",
+        "capturado": "2026-12-27T04:51:32-05:00"
+      },
+      {
+        "titulo": "Consigue gratis la versión para PC de GTA 6 sin emulador, apta para NVIDIA de 8 GB y que pasa a 42 FPS en la urbe",
+        "url": "https://es-us.noticias.yahoo.com/descarga-gratis-port-gta-6-162425352.html",
+        "resumen": "",
+        "medio": "Tarreo",
+        "titulo_fuente": "Descarga gratis el port de GTA 6 para PC que corre sin emulador, funciona desde tarjetas NVIDIA de 8 GB y sube de 30 a 42 FPS en plena ciudad",
+        "capturado": "2026-12-27T04:51:32-05:00"
+      },
       {
         "titulo": "Juzgado ambiental chileno dispone prolongar suspensión de yacimiento cuprífero de Anglo American a 15 de enero",
         "url": "https://es.finance.yahoo.com/noticias/tribunal-ambiental-chile-ordena-extender-222540562.html",
@@ -467,22 +483,6 @@
         "medio": "BeInCrypto",
         "titulo_fuente": "XRP necesita un rally de 15% en una semana para evitar su peor cuarto trimestre de la historia",
         "capturado": "2026-12-24T03:21:05-05:00"
-      },
-      {
-        "titulo": "El peor diciembre taiwanés en 26 años advertiría dificultades a Nvidia",
-        "url": "https://es.finance.yahoo.com/noticias/peor-diciembre-taiw%C3%A1n-26-a%C3%B1os-003133764.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "El peor diciembre de Taiwán en 26 años podría señalar problemas para Nvidia",
-        "capturado": "2026-12-23T20:41:33-05:00"
-      },
-      {
-        "titulo": "El Tesoro estadounidense define ruta estatal para emisores de stablecoins con ley GENIUS",
-        "url": "https://es.finance.yahoo.com/noticias/tesoro-estados-unidos-aclara-camino-001921544.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "El Tesoro de Estados Unidos aclara el camino estatal para los emisores de stablecoins bajo la ley GENIUS",
-        "capturado": "2026-12-23T20:41:33-05:00"
       }
     ]
   }
