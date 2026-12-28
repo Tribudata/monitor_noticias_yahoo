@@ -1,9 +1,57 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-27T16:15:14-05:00",
+  "actualizado": "2026-12-27T20:28:45-05:00",
   "nuevos_en_esta_corrida": 6,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Un socio de Nvidia adopta una medida que lograría elevar el título de NVDA en 2027",
+        "url": "https://es.finance.yahoo.com/noticias/proveedor-nvidia-acaba-tomar-decisi%C3%B3n-233000043.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Un proveedor de Nvidia acaba de tomar una decisión que podría impulsar la acción de NVDA en 2027",
+        "capturado": "2026-12-27T20:28:45-05:00"
+      },
+      {
+        "titulo": "El repunte navideño del S&P 500 muestra un detalle molesto idéntico al de 2008",
+        "url": "https://es.finance.yahoo.com/noticias/rally-navide%C3%B1o-s-p-500-230000854.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "El rally navideño del S&P 500 comparte un rasgo incómodo con 2008",
+        "capturado": "2026-12-27T20:28:45-05:00"
+      },
+      {
+        "titulo": "La exigencia hacia Cerebras expone un peligro contable de 36 mil millones de dólares en IA para las big tech",
+        "url": "https://es.finance.yahoo.com/noticias/demanda-cerebras-pone-evidencia-riesgo-220000306.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "La demanda de Cerebras pone en evidencia un riesgo contable de 36 mil millones de dólares en IA para las grandes tecnológicas",
+        "capturado": "2026-12-27T20:28:45-05:00"
+      },
+      {
+        "titulo": "El S&P 500 logró la totalidad de sus réditos de 2026 cuando la mayor parte de los inversionistas reposaba",
+        "url": "https://es.finance.yahoo.com/noticias/s-p-500-obtuvo-ganancias-215318206.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "El S&P 500 obtuvo todas sus ganancias de 2026 mientras la mayoría de los inversores dormía",
+        "capturado": "2026-12-27T20:28:45-05:00"
+      },
+      {
+        "titulo": "De qué manera una ofensiva china en Taiwán impactaría los valores de EE. UU. ante la alerta de la Casa Blanca",
+        "url": "https://es.finance.yahoo.com/noticias/ataque-chino-taiw%C3%A1n-afectar-acciones-214500441.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Cómo un ataque chino a Taiwán podría afectar a las acciones estadounidenses mientras la Casa Blanca da la alarma",
+        "capturado": "2026-12-27T20:28:45-05:00"
+      },
+      {
+        "titulo": "Cinco sucesos capaces de impactar a Bitcoin, las acciones y el oro en el cierre de 2026",
+        "url": "https://es.finance.yahoo.com/noticias/5-eventos-mover-bitcoin-oro-210000351.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "5 eventos que podrían mover a Bitcoin, el oro y las acciones en la última semana de 2026",
+        "capturado": "2026-12-27T20:28:45-05:00"
+      },
       {
         "titulo": "Inversionistas de Ethereum sufrieron pérdidas por un Hi que afirman no haber mandado",
         "url": "https://es.finance.yahoo.com/noticias/usuarios-ethereum-perdieron-dinero-hi-203000239.html",
@@ -435,54 +483,6 @@
         "medio": "MT Newswires",
         "titulo_fuente": "Los fondos cotizados en bolsa suben a medida que las acciones estadounidenses se aprecian antes del fin de semana festivo",
         "capturado": "2026-12-24T16:02:54-05:00"
-      },
-      {
-        "titulo": "Pactado en 7.250 millones de dólares, el arreglo de Bayer por el Roundup afronta apelaciones",
-        "url": "https://es.finance.yahoo.com/noticias/acuerdo-bayer-7-250-million-165155312.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Acuerdo Bayer por 7.250 million dlrs por Roundup enfrenta apelaciones de pacientes con cáncer de EEUU",
-        "capturado": "2026-12-24T16:02:54-05:00"
-      },
-      {
-        "titulo": "Temporal en Nueva York causa la suspensión de salidas y anula más de 100 vuelos",
-        "url": "https://es.finance.yahoo.com/noticias/tormenta-york-obliga-suspender-despegues-164217313.html",
-        "resumen": "",
-        "medio": "Bloomberg",
-        "titulo_fuente": "Tormenta en Nueva York obliga a suspender despegues y deja más de 100 vuelos cancelados",
-        "capturado": "2026-12-24T16:02:54-05:00"
-      },
-      {
-        "titulo": "Imperial Brands accede a discutir su traspaso por US$38.300 millones a Altria y Japan Tobacco",
-        "url": "https://es.finance.yahoo.com/noticias/imperial-brands-acepta-negociar-venta-152910061.html",
-        "resumen": "",
-        "medio": "Bloomberg",
-        "titulo_fuente": "Imperial Brands acepta negociar su venta por US$38.300 millones a Altria y Japan Tobacco",
-        "capturado": "2026-12-24T16:02:54-05:00"
-      },
-      {
-        "titulo": "Especialistas sostienen que el aviso de recesión en los bonos basura sería una falsa alarma",
-        "url": "https://es.finance.yahoo.com/noticias/analistas-afirman-se%C3%B1al-recesi%C3%B3n-bonos-151424468.html",
-        "resumen": "",
-        "medio": "Bloomberg",
-        "titulo_fuente": "Analistas afirman que la señal de recesión en los bonos basura sería una falsa alarma",
-        "capturado": "2026-12-24T16:02:54-05:00"
-      },
-      {
-        "titulo": "Grandes inversores de Bitcoin vuelven a comprar y queda la duda de si Wall Street hará lo mismo",
-        "url": "https://es.finance.yahoo.com/noticias/holders-bitcoin-comprando-seguir%C3%A1-wall-144146491.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Grandes holders de Bitcoin están comprando de nuevo. ¿Seguirá Wall Street?",
-        "capturado": "2026-12-24T10:50:23-05:00"
-      },
-      {
-        "titulo": "Alza en futuros de acciones de EE UU tras acuerdo comercial entre ese país y China",
-        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-futuros-acciones-estadounidenses-suben-134829418.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Actualización: Los futuros de las acciones estadounidenses suben tras la tregua comercial entre Estados Unidos y China.",
-        "capturado": "2026-12-24T10:50:23-05:00"
       }
     ]
   }
