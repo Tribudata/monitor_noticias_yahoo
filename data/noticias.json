@@ -1,9 +1,73 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-28T03:45:01-05:00",
+  "actualizado": "2026-12-28T14:48:12-05:00",
   "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Grandes tecnológicas hunden la bolsa de EE. UU. mientras Trump facilita el dominio de los semiconductores",
+        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-tecnol%C3%B3gicas-caer-%C3%ADndices-burs%C3%A1tiles-184304821.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Actualización: Las grandes tecnológicas hacen caer los índices bursátiles estadounidenses mientras Trump allana el camino para el control de los chips.",
+        "capturado": "2026-12-28T14:48:12-05:00"
+      },
+      {
+        "titulo": "Los fondos cotizados descienden al retroceder los títulos estadounidenses pasada la mitad del día",
+        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-bajan-medida-181017455.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Los fondos cotizados en bolsa bajan a medida que las acciones estadounidenses caen después del mediodía.",
+        "capturado": "2026-12-28T14:48:12-05:00"
+      },
+      {
+        "titulo": "Los accionistas de AMD hallarían una opción bastante más económica hacia el año 2027",
+        "url": "https://es.finance.yahoo.com/noticias/inversores-acciones-amd-alternativa-barata-175932689.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Los inversores en acciones de AMD podrían tener una alternativa mucho más barata en 2027",
+        "capturado": "2026-12-28T14:48:12-05:00"
+      },
+      {
+        "titulo": "Wall Street desciende y la divisa estadounidense sube tras la ofensiva de EE. UU. a drones y misiles cubanos",
+        "url": "https://es.finance.yahoo.com/noticias/wall-street-cae-d%C3%B3lar-sube-144648217.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Wall Street cae y el dólar sube tras los ataques de EE.UU. al programa de drones y misiles de Cuba",
+        "capturado": "2026-12-28T14:48:12-05:00"
+      },
+      {
+        "titulo": "Ciberataques con inteligencia artificial elevan drásticamente los capitales en ciberseguridad",
+        "url": "https://es.finance.yahoo.com/noticias/europa-ia-3-empresas-ciberseguridad-152925102.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Los ciberataques impulsados por IA disparan las inversiones en seguridad informática",
+        "capturado": "2026-12-28T14:48:12-05:00"
+      },
+      {
+        "titulo": "Hacker de Coinbase ensayó en Kraken y KuCoin previo al hurto de 87,5 millones de dólares",
+        "url": "https://es.finance.yahoo.com/noticias/hacker-coinbase-prob%C3%B3-kraken-kucoin-171817047.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Hacker de Coinbase probó Kraken y KuCoin antes de robo de 87.5 millones de dólares",
+        "capturado": "2026-12-28T14:48:12-05:00"
+      },
+      {
+        "titulo": "Cancillería de Argentina manifiesta respaldo a la autonomía ciudadana en Cuba",
+        "url": "https://es.finance.yahoo.com/noticias/gobierno-argentino-afirma-apoyo-libertad-170120037.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Gobierno argentino afirma \"apoyo a la libertad del pueblo cubano\": Cancillería",
+        "capturado": "2026-12-28T14:48:12-05:00"
+      },
+      {
+        "titulo": "Aparición de derrames tóxicos evidencia peligros de la actividad minera en Chile",
+        "url": "https://es.finance.yahoo.com/noticias/derrames-t%C3%B3xicos-exponen-riesgos-miner%C3%ADa-165407353.html",
+        "resumen": "",
+        "medio": "Bloomberg",
+        "titulo_fuente": "Derrames tóxicos exponen los riesgos de la minería en Chile",
+        "capturado": "2026-12-28T14:48:12-05:00"
+      },
       {
         "titulo": "Singapur imputa a Megaspeed en medio del escándalo por desvío de chips de Nvidia hacia China",
         "url": "https://es.finance.yahoo.com/noticias/singapur-presenta-cargos-penales-megaspeed-083827542.html",
@@ -419,70 +483,6 @@
         "medio": "BeInCrypto",
         "titulo_fuente": "Starknet (STRK) sube 18% en Navidad, superando a todas las demás monedas del top 100",
         "capturado": "2026-12-25T11:16:16-05:00"
-      },
-      {
-        "titulo": "Las entidades bancarias de la India sufren ataques. ¿Quién asume el costo de los fondos sustraídos?",
-        "url": "https://es.finance.yahoo.com/noticias/bancos-indios-ataque-paga-dinero-102521355.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Los bancos indios están bajo ataque. ¿Quién paga por el dinero robado?",
-        "capturado": "2026-12-25T11:16:16-05:00"
-      },
-      {
-        "titulo": "Japón avala un gasto histórico respaldado por ingresos, aunque continúan las amenazas fiscales",
-        "url": "https://es.finance.yahoo.com/noticias/jap%C3%B3n-aprueba-presupuesto-r%C3%A9cord-apoyado-093637236.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Japón aprueba un presupuesto récord apoyado en la recaudación, pero persisten riesgos fiscales",
-        "capturado": "2026-12-25T11:16:16-05:00"
-      },
-      {
-        "titulo": "Inflación de la eurozona cayó para Navidad 2026 en Europa, pero energía sube 18,1% y comida fresca 5,1%",
-        "url": "https://es.finance.yahoo.com/noticias/navidad-2026-europa-inflaci%C3%B3n-encarece-084501853.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Navidad 2026 en Europa: La inflación de la eurozona bajó, pero la energía sube 18,1% y la comida fresca 5,1%.",
-        "capturado": "2026-12-25T11:16:16-05:00"
-      },
-      {
-        "titulo": "La persona más rica en cripto varía según la fuente que realice el cálculo",
-        "url": "https://es.finance.yahoo.com/noticias/persona-rica-cripto-respuesta-depende-090000090.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "¿Quién es la persona más rica en cripto? La respuesta depende de quién cuente",
-        "capturado": "2026-12-25T11:16:16-05:00"
-      },
-      {
-        "titulo": "Un estratega de Wall Street avisa que el S&P 500 descendería un 15% hasta el piso de marzo",
-        "url": "https://es.finance.yahoo.com/noticias/s-p-500-caer-15-080000743.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "El S&P 500 podría caer un 15% hasta su mínimo de marzo, advierte un estratega de Wall Street",
-        "capturado": "2026-12-25T03:38:23-05:00"
-      },
-      {
-        "titulo": "Bitcoin vuelve a 50 000 dólares por el rally navideño y apunta a una meta de 56 000 dólares",
-        "url": "https://es.finance.yahoo.com/noticias/bitcoin-recupera-50-000-d%C3%B3lares-075917672.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Bitcoin recupera los 50 000 dólares en el esperado rally de Santa: ¿serán 56 000 dólares el próximo objetivo?",
-        "capturado": "2026-12-25T03:38:23-05:00"
-      },
-      {
-        "titulo": "Bitcoin está por realizar un evento inédito y se duda si el 2027 podrá arreglarlo",
-        "url": "https://es.finance.yahoo.com/noticias/bitcoin-punto-2027-solucionarlo-070727375.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Bitcoin está a punto de hacer algo que nunca ha hecho. ¿Podrá 2027 solucionarlo?",
-        "capturado": "2026-12-25T03:38:23-05:00"
-      },
-      {
-        "titulo": "Cena navideña en Europa: cuáles artículos incrementan su valor y cuáles disminuyen",
-        "url": "https://es.finance.yahoo.com/noticias/comida-navidad-europa-productos-suben-060848105.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "La comida de Navidad en Europa: qué productos suben de precio y cuáles bajan",
-        "capturado": "2026-12-25T03:38:23-05:00"
       }
     ]
   }
