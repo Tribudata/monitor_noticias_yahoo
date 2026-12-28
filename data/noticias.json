@@ -1,9 +1,73 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-27T20:28:45-05:00",
-  "nuevos_en_esta_corrida": 6,
+  "actualizado": "2026-12-28T03:45:01-05:00",
+  "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Singapur imputa a Megaspeed en medio del escándalo por desvío de chips de Nvidia hacia China",
+        "url": "https://es.finance.yahoo.com/noticias/singapur-presenta-cargos-penales-megaspeed-083827542.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Singapur presenta cargos penales contra Megaspeed en pleno escándalo por el desvío de chips de Nvidia a China",
+        "capturado": "2026-12-28T03:45:01-05:00"
+      },
+      {
+        "titulo": "Motivos por los cuales los mineros de Bitcoin impulsan el alza del 49% en la cotización de Starknet",
+        "url": "https://es.finance.yahoo.com/noticias/mineros-bitcoin-centro-rally-49-080942738.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Por qué los mineros de Bitcoin están en el centro del rally del 49% en el precio de Starknet",
+        "capturado": "2026-12-28T03:45:01-05:00"
+      },
+      {
+        "titulo": "Petróleo, Bitcoin y oro responden a las acciones tomadas por Trump frente a Cuba",
+        "url": "https://es.finance.yahoo.com/noticias/mercados-petr%C3%B3leo-bitcoin-oro-reaccionan-080257376.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Los mercados de petróleo, Bitcoin y oro reaccionan mientras Trump toma medidas contra Cuba",
+        "capturado": "2026-12-28T03:45:01-05:00"
+      },
+      {
+        "titulo": "Empleo en Alemania continuará sin repunte hasta 2027, afirma la directora de la agencia laboral",
+        "url": "https://es.finance.yahoo.com/noticias/mercado-laboral-alem%C3%A1n-seguir%C3%A1-an%C3%A9mico-070603447.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "El mercado laboral alemán seguirá \"anémico\" en 2027, según la directora de la oficina de empleo",
+        "capturado": "2026-12-28T03:45:01-05:00"
+      },
+      {
+        "titulo": "Ministerio público singapurense procesa a Megaspeed por asunto de semiconductores de Nvidia",
+        "url": "https://es.finance.yahoo.com/noticias/fiscal%C3%ADa-singapur-imputa-megaspeed-caso-070448889.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "La fiscalía de Singapur imputa a Megaspeed en un caso relacionado con los chips de Nvidia",
+        "capturado": "2026-12-28T03:45:01-05:00"
+      },
+      {
+        "titulo": "Reglas explicadas de si la comunidad de XRP puede quemar el depósito en garantía de Ripple sin Ripple",
+        "url": "https://es.finance.yahoo.com/noticias/comunidad-xrp-quemar-escrow-ripple-062829119.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "¿Puede la comunidad de XRP quemar el escrow de Ripple sin Ripple? Las reglas, explicadas",
+        "capturado": "2026-12-28T03:45:01-05:00"
+      },
+      {
+        "titulo": "Seis grandes incógnitas políticas para 2027 que inquietan a los inversores, desde Trump hasta Meloni",
+        "url": "https://es.finance.yahoo.com/noticias/elecciones-batallas-pol%C3%ADticas-sacudir-mercados-051512392.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "De Trump a Meloni: las 6 grandes incógnitas políticas de 2027 que preocupan a los inversores",
+        "capturado": "2026-12-28T03:45:01-05:00"
+      },
+      {
+        "titulo": "Donald Trump catalogado como el adversario más peligroso de Estados Unidos y no se trata de una nación",
+        "url": "https://es.finance.yahoo.com/noticias/donald-trump-nombrado-enemigo-peligroso-052719463.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Donald Trump nombrado el enemigo más peligroso de Estados Unidos. No es un país",
+        "capturado": "2026-12-28T03:45:01-05:00"
+      },
       {
         "titulo": "Un socio de Nvidia adopta una medida que lograría elevar el título de NVDA en 2027",
         "url": "https://es.finance.yahoo.com/noticias/proveedor-nvidia-acaba-tomar-decisi%C3%B3n-233000043.html",
@@ -419,70 +483,6 @@
         "medio": "Euronews",
         "titulo_fuente": "La comida de Navidad en Europa: qué productos suben de precio y cuáles bajan",
         "capturado": "2026-12-25T03:38:23-05:00"
-      },
-      {
-        "titulo": "Dos analistas buscan opciones de inversión fuera de la inteligencia artificial para 2027",
-        "url": "https://es.finance.yahoo.com/noticias/expertos-mercado-buscan-oportunidades-all%C3%A1-055639225.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Dos expertos del mercado buscan oportunidades más allá de los ganadores de IA para elegir acciones en 2027",
-        "capturado": "2026-12-25T03:38:23-05:00"
-      },
-      {
-        "titulo": "Comportamiento del Bitcoin tras finalizar un ciclo alcista prolongado del Índice del Dólar",
-        "url": "https://es.finance.yahoo.com/noticias/pasa-bitcoin-termina-larga-racha-042413098.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "¿Qué pasa con Bitcoin después de que termina una larga racha del Índice del Dólar?",
-        "capturado": "2026-12-25T03:38:23-05:00"
-      },
-      {
-        "titulo": "El título de Google logró repuntar tras cada año negativo histórico Logrará hacerlo en 2027",
-        "url": "https://es.finance.yahoo.com/noticias/acci%C3%B3n-google-recuperado-a%C3%B1o-rojo-034503247.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "La acción de Google siempre se ha recuperado después de un año en rojo. ¿Podrá hacerlo en 2027?",
-        "capturado": "2026-12-25T03:38:23-05:00"
-      },
-      {
-        "titulo": "El peor temor para el bitcóin: la vuelta de Satoshi y un dilema de 52 mil millones de dólares",
-        "url": "https://es.finance.yahoo.com/noticias/peor-pesadilla-bitcoin-regreso-satoshi-003053414.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "La peor pesadilla de Bitcoin: el regreso de Satoshi y una paradoja de 52 mil millones de dólares",
-        "capturado": "2026-12-24T20:33:03-05:00"
-      },
-      {
-        "titulo": "El mercado de Bitcoin en la dark web rusa alcanza una valoración de 480 millones de dólares",
-        "url": "https://es.finance.yahoo.com/noticias/econom%C3%ADa-bitcoin-dark-web-rusia-193909194.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Dentro de la economía de Bitcoin en la dark web de Rusia, valorada en 480 millones de dólares",
-        "capturado": "2026-12-24T16:02:54-05:00"
-      },
-      {
-        "titulo": "Trump firmará ley para limitar chips de IA a China a pesar de advertencias de represalias",
-        "url": "https://es.finance.yahoo.com/noticias/trump-promulgar%C3%A1-proyecto-ley-endurecer-190303441.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Trump promulgará proyecto de ley para endurecer restricciones chips IA a China pese amenaza represalias",
-        "capturado": "2026-12-24T16:02:54-05:00"
-      },
-      {
-        "titulo": "Bolsas de EE UU suben por prórroga de tregua comercial con China que anima el alza navideña",
-        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-cierran-181839995.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses cierran al alza gracias a la extensión de la tregua comercial con China, que impulsa el repunte navideño.",
-        "capturado": "2026-12-24T16:02:54-05:00"
-      },
-      {
-        "titulo": "Fondos cotizados trepan mientras papeles norteamericanos ganan valor previo al fin de semana festivo",
-        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-suben-medida-171208304.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Los fondos cotizados en bolsa suben a medida que las acciones estadounidenses se aprecian antes del fin de semana festivo",
-        "capturado": "2026-12-24T16:02:54-05:00"
       }
     ]
   }
