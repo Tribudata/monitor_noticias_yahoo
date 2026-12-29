@@ -1,9 +1,73 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-28T14:48:12-05:00",
+  "actualizado": "2026-12-28T21:46:16-05:00",
   "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "American Airlines frena viajes a Cuba hasta el 1 de enero por ofensiva de EE UU",
+        "url": "https://es.finance.yahoo.com/noticias/american-airlines-suspende-vuelos-cuba-005131122.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "American Airlines suspende los vuelos a Cuba hasta el 1 de enero tras los ataques de EEUU",
+        "capturado": "2026-12-28T21:46:16-05:00"
+      },
+      {
+        "titulo": "Podrían los títulos de tierras raras ser el próximo gran foco de IA en 2027",
+        "url": "https://es.finance.yahoo.com/noticias/acciones-tierras-raras-convertirse-pr%C3%B3xima-231133440.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "¿Podrían las acciones de tierras raras convertirse en la próxima gran oportunidad de IA en 2027?",
+        "capturado": "2026-12-28T21:46:16-05:00"
+      },
+      {
+        "titulo": "Bolsas de EE UU caen por volatilidad tecnológica tras ley de chips firmada por Trump",
+        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-inestabilidad-tecnol%C3%B3gicas-caer-%C3%ADndices-215828574.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Actualización: La inestabilidad de las grandes tecnológicas hace caer los índices bursátiles estadounidenses después de que Trump accediera a la legislación de control de chips.",
+        "capturado": "2026-12-28T21:46:16-05:00"
+      },
+      {
+        "titulo": "Moody's sube calificación soberana de Azerbaiyán a Baa2, su cota máxima postindependencia",
+        "url": "https://es.finance.yahoo.com/noticias/moodys-eleva-nota-soberana-azerbaiy%C3%A1n-195520628.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Moody's eleva la nota soberana de Azerbaiyán a Baa2, su nivel más alto desde la independencia",
+        "capturado": "2026-12-28T21:46:16-05:00"
+      },
+      {
+        "titulo": "Progenitor de Justin Sun enajena 223 millones en papeles de Tron con una condición para terceros",
+        "url": "https://es.finance.yahoo.com/noticias/padre-justin-sun-vende-223-210000918.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "El padre de Justin Sun vende 223 millones de dólares en acciones de Tron, pero hay una condición para los demás",
+        "capturado": "2026-12-28T21:46:16-05:00"
+      },
+      {
+        "titulo": "Especialistas dudan que los vehículos aéreos cubanos constituyeran un gran peligro para Estados Unidos",
+        "url": "https://es.finance.yahoo.com/noticias/expertos-cuestionan-drones-cubanos-representaran-195810426.html",
+        "resumen": "",
+        "medio": "Bloomberg",
+        "titulo_fuente": "Expertos cuestionan que los drones cubanos representaran una amenaza grave para EE.UU.",
+        "capturado": "2026-12-28T21:46:16-05:00"
+      },
+      {
+        "titulo": "Peter Schiff pronostica una catástrofe para MicroStrategy luego de su reciente movimiento con Bitcoin",
+        "url": "https://es.finance.yahoo.com/noticias/peter-schiff-ve-desastre-camino-195153371.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Peter Schiff ve un desastre en camino para MicroStrategy tras su última jugada con Bitcoin",
+        "capturado": "2026-12-28T21:46:16-05:00"
+      },
+      {
+        "titulo": "Frente a las ofensivas de Trump contra Cuba, quién detenta el mando en La Habana",
+        "url": "https://es.finance.yahoo.com/noticias/ataques-trump-cuba-ejerce-poder-192427235.html",
+        "resumen": "",
+        "medio": "Bloomberg",
+        "titulo_fuente": "Tras los ataques de Trump a Cuba, ¿quién ejerce el poder en La Habana?",
+        "capturado": "2026-12-28T21:46:16-05:00"
+      },
       {
         "titulo": "Grandes tecnológicas hunden la bolsa de EE. UU. mientras Trump facilita el dominio de los semiconductores",
         "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-tecnol%C3%B3gicas-caer-%C3%ADndices-burs%C3%A1tiles-184304821.html",
@@ -419,70 +483,6 @@
         "medio": "Tarreo",
         "titulo_fuente": "Canjea gratis Deathloop para PC y quédatelo para siempre",
         "capturado": "2026-12-26T03:13:29-05:00"
-      },
-      {
-        "titulo": "Razones por las que Wall Street anticipa un alza del 56% en títulos de SpaceX hacia 2027",
-        "url": "https://es.finance.yahoo.com/noticias/wall-street-predice-rally-56-210437941.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Por qué Wall Street predice un rally del 56% para las acciones de SpaceX en 2027",
-        "capturado": "2026-12-25T20:30:21-05:00"
-      },
-      {
-        "titulo": "Cinco títulos valores registran tradicionalmente alzas tras la festividad navideña",
-        "url": "https://es.finance.yahoo.com/noticias/5-acciones-hist%C3%B3ricamente-rally-navidad-163257630.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "5 acciones que históricamente tienen un rally después de Navidad",
-        "capturado": "2026-12-25T16:26:28-05:00"
-      },
-      {
-        "titulo": "Ataque informático al manejo de maletas de Iberia revela información y genera alarma",
-        "url": "https://es.finance.yahoo.com/noticias/ciberataque-sistema-equipajes-iberia-expone-162512689.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Un ciberataque al sistema de equipajes de Iberia expone datos personales y dispara la alerta por fraudes",
-        "capturado": "2026-12-25T16:26:28-05:00"
-      },
-      {
-        "titulo": "Discos compactos reviven al tiempo que jóvenes adquieren melodías sin reproducirlas",
-        "url": "https://es.finance.yahoo.com/noticias/cd-resurgen-generaci%C3%B3n-z-compra-162240268.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Los CD resurgen mientras la \"generación Z\" compra música que quizá nunca reproduzca",
-        "capturado": "2026-12-25T16:26:28-05:00"
-      },
-      {
-        "titulo": "Vulneran Coinbase en Navidad y el perjuicio superaría las utilidades del tercer trimestre",
-        "url": "https://es.finance.yahoo.com/noticias/hackean-coinbase-navidad-p%C3%A9rdida-superar-160237150.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Hackean Coinbase en Navidad; la pérdida podría superar las ganancias del tercer trimestre",
-        "capturado": "2026-12-25T16:26:28-05:00"
-      },
-      {
-        "titulo": "El paro de domiciliarios en España afecta a Glovo, Uber Eats y Just Eat en Navidad y pone en riesgo Año Nuevo",
-        "url": "https://es.finance.yahoo.com/noticias/huelga-repartidores-espa%C3%B1a-altera-glovo-154538242.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "La huelga de repartidores en España altera a Glovo, Uber Eats y Just Eat en Navidad y amenaza con Año Nuevo",
-        "capturado": "2026-12-25T11:16:16-05:00"
-      },
-      {
-        "titulo": "Los inmuebles de alta gama incrementarán en 2027 en toda Europa excepto en zonas como Londres",
-        "url": "https://es.finance.yahoo.com/noticias/viviendas-lujo-europa-subir%C3%A1n-2027-110015121.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Las viviendas de lujo subirán en 2027 en general en toda Europa salvo en lugares como Londres",
-        "capturado": "2026-12-25T11:16:16-05:00"
-      },
-      {
-        "titulo": "Starknet incrementa 18% en Navidad y supera al resto de las criptomonedas del top 100",
-        "url": "https://es.finance.yahoo.com/noticias/starknet-strk-sube-18-navidad-111951194.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Starknet (STRK) sube 18% en Navidad, superando a todas las demás monedas del top 100",
-        "capturado": "2026-12-25T11:16:16-05:00"
       }
     ]
   }
