@@ -1,9 +1,73 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-28T21:46:16-05:00",
+  "actualizado": "2026-12-29T05:29:11-05:00",
   "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Kingdom Holding recauda 2.100 millones de dólares con venta parcial de acciones globales de tech, minería y banca",
+        "url": "https://es.finance.yahoo.com/noticias/empresa-saud%C3%AD-kingdom-holding-recauda-095335032.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "La empresa saudí Kingdom Holding recauda 2.100 millones de dólares mediante la venta parcial de acciones de empresas tecnológicas, mineras y bancarias globales.",
+        "capturado": "2026-12-29T05:29:11-05:00"
+      },
+      {
+        "titulo": "Estados Unidos extiende pesquisa sobre puertas de Tesla a 3,7 millones de automotores",
+        "url": "https://es.finance.yahoo.com/noticias/eeuu-ampl%C3%ADa-investigaci%C3%B3n-puertas-tesla-095309764.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "EEUU amplía la investigación sobre las puertas de Tesla a 3,7 millones de vehículos",
+        "capturado": "2026-12-29T05:29:11-05:00"
+      },
+      {
+        "titulo": "Petróleo aumenta por nueva inquietud de abastecimiento tras atentados a buques tanque en Ormuz",
+        "url": "https://es.finance.yahoo.com/noticias/crudo-sube-renovada-preocupaci%C3%B3n-suministro-094800930.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Crudo sube por renovada preocupación sobre suministro tras ataques a petroleros en Ormuz",
+        "capturado": "2026-12-29T05:29:11-05:00"
+      },
+      {
+        "titulo": "Kazajistán empieza a traspasar el Bitcoin extraído hacia sus arcas estatales de criptoactivos",
+        "url": "https://es.finance.yahoo.com/noticias/kazajist%C3%A1n-comienza-enviar-bitcoin-minado-091909623.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Kazajistán comienza a enviar el Bitcoin minado a su reserva estatal de criptomonedas",
+        "capturado": "2026-12-29T05:29:11-05:00"
+      },
+      {
+        "titulo": "El costo de vida en la eurozona descendió, pero la energía trepa 18,1% y los alimentos frescos 5,1%",
+        "url": "https://es.finance.yahoo.com/noticias/navidad-2026-europa-inflaci%C3%B3n-encarece-084501853.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "La inflación de la eurozona bajó, pero la energía sube 18,1% y la comida fresca 5,1%",
+        "capturado": "2026-12-29T05:29:11-05:00"
+      },
+      {
+        "titulo": "Subió la cena navideña este año y cuáles productos festivos valen más en Europa",
+        "url": "https://es.finance.yahoo.com/noticias/comida-navidad-europa-productos-suben-060848105.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "¿La cena de Navidad es más cara este año? ¿Qué alimentos festivos cuestan más en Europa?",
+        "capturado": "2026-12-29T05:29:11-05:00"
+      },
+      {
+        "titulo": "Adquirir casa en 2027: naciones de la zona euro con créditos hipotecarios altos y bajos",
+        "url": "https://es.finance.yahoo.com/noticias/comprar-vivienda-2027-pa%C3%ADses-eurozona-084418385.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Comprar una vivienda en 2027: los países de la eurozona con las hipotecas más caras y más baratas",
+        "capturado": "2026-12-29T05:29:11-05:00"
+      },
+      {
+        "titulo": "Pekín compra 700.000 t de soja estadounidense y se aproxima a su meta anual",
+        "url": "https://es.finance.yahoo.com/noticias/china-adquiere-700-000-toneladas-084244080.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "China adquiere 700.000 toneladas de soja de EEUU, acercándose a su compromiso anual",
+        "capturado": "2026-12-29T05:29:11-05:00"
+      },
       {
         "titulo": "American Airlines frena viajes a Cuba hasta el 1 de enero por ofensiva de EE UU",
         "url": "https://es.finance.yahoo.com/noticias/american-airlines-suspende-vuelos-cuba-005131122.html",
@@ -419,70 +483,6 @@
         "medio": "BeInCrypto",
         "titulo_fuente": "Binance trasladará cuentas de usuarios a Bután mientras persisten dudas sobre licencias",
         "capturado": "2026-12-26T10:04:17-05:00"
-      },
-      {
-        "titulo": "Kazajistán pone en marcha tres grandes vías para potenciar el intercambio comercial entre China y Europa",
-        "url": "https://es.finance.yahoo.com/noticias/kazajist%C3%A1n-lanza-3-autopistas-reforzar-110429214.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Kazajistán lanza 3 grandes autopistas para reforzar el comercio China‑Europa",
-        "capturado": "2026-12-26T10:04:17-05:00"
-      },
-      {
-        "titulo": "Efecto enero: motivos por los cuales los títulos de Robinhood, Reddit y DoorDash lograrían repuntar",
-        "url": "https://es.finance.yahoo.com/noticias/efecto-enero-acciones-robinhood-reddit-100007806.html",
-        "resumen": "",
-        "medio": "Benzinga Espana",
-        "titulo_fuente": "Efecto enero: por qué las acciones de Robinhood, Reddit y DoorDash podrían rebotar",
-        "capturado": "2026-12-26T10:04:17-05:00"
-      },
-      {
-        "titulo": "Arthur Hayes pronostica alza en Bitcoin previa a derrumbe similar al de 2008",
-        "url": "https://es.finance.yahoo.com/noticias/arthur-hayes-predice-rally-bitcoin-092301323.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Arthur Hayes predice un rally de Bitcoin antes de una caída al estilo de 2008",
-        "capturado": "2026-12-26T10:04:17-05:00"
-      },
-      {
-        "titulo": "El dólar de la IA presiona al euro y evalúan retorno a la paridad en 2027",
-        "url": "https://es.finance.yahoo.com/noticias/d%C3%B3lar-ia-presiona-euro-volver-051850951.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "El 'dólar de la IA' presiona al euro: ¿podría volver la paridad en 2027?",
-        "capturado": "2026-12-26T03:13:29-05:00"
-      },
-      {
-        "titulo": "Descargue gratis la app que rediseña Windows 11 para usar 87% menos RAM",
-        "url": "https://es-us.noticias.yahoo.com/descarga-gratis-programa-reconstruye-interfaz-184257672.html",
-        "resumen": "",
-        "medio": "Tarreo",
-        "titulo_fuente": "Descarga gratis el programa que reconstruye la interfaz de Windows 11 para que gaste 87% menos RAM y encuentre archivos 185 veces más rápido",
-        "capturado": "2026-12-26T03:13:29-05:00"
-      },
-      {
-        "titulo": "Elon Musk celebró Navidad jugando Path of Exile 2 tras venganza a su jefe",
-        "url": "https://es-us.noticias.yahoo.com/elon-musk-pas%C3%B3-nochebuena-jugando-175521451.html",
-        "resumen": "",
-        "medio": "Tarreo",
-        "titulo_fuente": "Elon Musk pasó Nochebuena jugando Path of Exile 2 desnudo y a puñetazos para vengarse del jefe que lo humilló y lo hizo abandonar un stream",
-        "capturado": "2026-12-26T03:13:29-05:00"
-      },
-      {
-        "titulo": "NVIDIA busca alquilar sus GPU de IA en lugar de venderlas a jugadores",
-        "url": "https://es-us.noticias.yahoo.com/nvidia-alquilar-gpu-ia-venderlas-171845592.html",
-        "resumen": "",
-        "medio": "Tarreo",
-        "titulo_fuente": "NVIDIA quiere alquilar sus GPU de IA en vez de venderlas, y las tarjetas gráficas para jugadores perderían aún más prioridad",
-        "capturado": "2026-12-26T03:13:29-05:00"
-      },
-      {
-        "titulo": "Obtenga gratis y para siempre el juego Deathloop para PC",
-        "url": "https://es-us.noticias.yahoo.com/canjea-gratis-deathloop-pc-qu%C3%A9datelo-165733410.html",
-        "resumen": "",
-        "medio": "Tarreo",
-        "titulo_fuente": "Canjea gratis Deathloop para PC y quédatelo para siempre",
-        "capturado": "2026-12-26T03:13:29-05:00"
       }
     ]
   }
