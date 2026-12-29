@@ -1,9 +1,73 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-29T05:29:11-05:00",
+  "actualizado": "2026-12-29T13:15:00-05:00",
   "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "ETFs caen mientras papeles de EE. UU. retroceden pasada la una de la tarde",
+        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-bajan-medida-180840600.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Los fondos cotizados en bolsa bajan a medida que las acciones estadounidenses caen después del mediodía.",
+        "capturado": "2026-12-29T13:15:00-05:00"
+      },
+      {
+        "titulo": "Aporte de IA y ganancias empresariales impulsan alza de un dígito en bolsas de EE. UU. este 2026",
+        "url": "https://es.finance.yahoo.com/noticias/inversi%C3%B3n-ia-beneficios-corporativos-contribuyen-175904836.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "La inversión en IA y los beneficios corporativos contribuyen a que los principales índices bursátiles estadounidenses registren ganancias de un solo dígito en 2026.",
+        "capturado": "2026-12-29T13:15:00-05:00"
+      },
+      {
+        "titulo": "Musk y Altman figuran entre líderes de inteligencia artificial que asistirán al Congreso estadounidense",
+        "url": "https://es.finance.yahoo.com/noticias/musk-altman-jefes-sector-ia-174527313.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Musk y Altman, entre los jefes del sector de la IA que comparecerán en el Congreso de EEUU",
+        "capturado": "2026-12-29T13:15:00-05:00"
+      },
+      {
+        "titulo": "Magistrado estadounidense frena futuros perpetuos accionarios de Coinbase y Kalshi a semanas de su estreno",
+        "url": "https://es.finance.yahoo.com/noticias/juez-ee-uu-bloquea-perpetuos-173049948.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Juez de EE. UU. bloquea los perpetuos de acciones de Coinbase y Kalshi semanas después de su lanzamiento",
+        "capturado": "2026-12-29T13:15:00-05:00"
+      },
+      {
+        "titulo": "Clientes de Claude anulan indignados, mas accionistas de Anthropic conservan sus posiciones",
+        "url": "https://es.finance.yahoo.com/noticias/usuarios-claude-cancelando-enojados-inversores-170713041.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Usuarios de Claude están cancelando enojados, pero los inversores de Anthropic no están vendiendo",
+        "capturado": "2026-12-29T13:15:00-05:00"
+      },
+      {
+        "titulo": "El repunte del valor de Bitcoin se ve intenso, pero los antecedentes indican que el auge real tardará meses",
+        "url": "https://es.finance.yahoo.com/noticias/rebote-precio-bitcoin-fuerte-historia-170000727.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "El rebote del precio de Bitcoin parece fuerte, pero la historia sugiere que el verdadero rally está a meses de distancia",
+        "capturado": "2026-12-29T13:15:00-05:00"
+      },
+      {
+        "titulo": "Musk, Altman y más jerarcas tecnológicos asistirán al Congreso por la protección de la inteligencia artificial",
+        "url": "https://es.finance.yahoo.com/noticias/musk-altman-l%C3%ADderes-tecnol%C3%B3gicos-comparecer%C3%A1n-161339981.html",
+        "resumen": "",
+        "medio": "Bloomberg",
+        "titulo_fuente": "Musk, Altman y otros líderes tecnológicos comparecerán ante el Congreso por seguridad de IA",
+        "capturado": "2026-12-29T13:15:00-05:00"
+      },
+      {
+        "titulo": "La deuda global baja previo a minutas de la FOMC. Por qué el criptoactivo no acompaña el movimiento",
+        "url": "https://es.finance.yahoo.com/noticias/bonos-globales-caen-actas-fomc-161249631.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Los bonos globales caen antes de las actas de la FOMC. ¿Por qué Bitcoin no sigue la tendencia?",
+        "capturado": "2026-12-29T13:15:00-05:00"
+      },
       {
         "titulo": "Kingdom Holding recauda 2.100 millones de dólares con venta parcial de acciones globales de tech, minería y banca",
         "url": "https://es.finance.yahoo.com/noticias/empresa-saud%C3%AD-kingdom-holding-recauda-095335032.html",
@@ -419,70 +483,6 @@
         "medio": "BeInCrypto",
         "titulo_fuente": "La oferta monetaria M2 de Estados Unidos alcanza un récord de 23.6 billones de dólares. ¿Impulsará esto al Bitcoin?",
         "capturado": "2026-12-27T11:48:34-05:00"
-      },
-      {
-        "titulo": "Obtén sin costo la app de 10 MB que sustituye la barra y el menú de Windows 11 sin necesidad de instalación",
-        "url": "https://es-us.noticias.yahoo.com/descarga-gratis-programa-reemplaza-barra-170951836.html",
-        "resumen": "",
-        "medio": "Tarreo",
-        "titulo_fuente": "Descarga gratis el programa que reemplaza la barra de tareas y el menú Inicio de Windows 11 con un solo archivo de 10 MB y sin instalar nada",
-        "capturado": "2026-12-27T04:51:32-05:00"
-      },
-      {
-        "titulo": "Consigue gratis la versión para PC de GTA 6 sin emulador, apta para NVIDIA de 8 GB y que pasa a 42 FPS en la urbe",
-        "url": "https://es-us.noticias.yahoo.com/descarga-gratis-port-gta-6-162425352.html",
-        "resumen": "",
-        "medio": "Tarreo",
-        "titulo_fuente": "Descarga gratis el port de GTA 6 para PC que corre sin emulador, funciona desde tarjetas NVIDIA de 8 GB y sube de 30 a 42 FPS en plena ciudad",
-        "capturado": "2026-12-27T04:51:32-05:00"
-      },
-      {
-        "titulo": "Juzgado ambiental chileno dispone prolongar suspensión de yacimiento cuprífero de Anglo American a 15 de enero",
-        "url": "https://es.finance.yahoo.com/noticias/tribunal-ambiental-chile-ordena-extender-222540562.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Tribunal ambiental de Chile ordena extender paralización de mina de cobre de Anglo American hasta 15 de enero",
-        "capturado": "2026-12-26T18:24:36-05:00"
-      },
-      {
-        "titulo": "Cinco proyecciones positivas para Hyperliquid rumbo al año 2027",
-        "url": "https://es.finance.yahoo.com/noticias/5-desarrollos-alcistas-hyperliquid-cara-190209333.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "5 desarrollos alcistas para Hyperliquid de cara a 2027",
-        "capturado": "2026-12-26T14:33:12-05:00"
-      },
-      {
-        "titulo": "Nvidia choca contra sus compradores al tiempo que su valor baja 41 por ciento",
-        "url": "https://es.finance.yahoo.com/noticias/nvidia-enfrenta-clientes-acci%C3%B3n-cae-151349039.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Nvidia enfrenta a sus propios clientes mientras su acción cae 41% desde el máximo",
-        "capturado": "2026-12-26T14:33:12-05:00"
-      },
-      {
-        "titulo": "Michael Dell recibe galardón al director ejecutivo del año y título del previo vencedor baja un 47 por ciento",
-        "url": "https://es.finance.yahoo.com/noticias/michael-dell-gana-premio-ceo-133256685.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Michael Dell gana el premio a CEO del año. La acción del último ganador cayó 47%",
-        "capturado": "2026-12-26T10:04:17-05:00"
-      },
-      {
-        "titulo": "Interés abierto de XRP aumenta en 80 millones de dólares y analizan si se avecina un alza de cotización",
-        "url": "https://es.finance.yahoo.com/noticias/inter%C3%A9s-abierto-xrp-sube-80-131941273.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "El interés abierto de XRP sube en 80 millones de dólares. ¿Se aproxima un rally en el precio?",
-        "capturado": "2026-12-26T10:04:17-05:00"
-      },
-      {
-        "titulo": "Binance migrará perfiles de clientes hacia Bután ante dudas vigentes sobre permisos regulatorios",
-        "url": "https://es.finance.yahoo.com/noticias/binance-trasladar%C3%A1-cuentas-usuarios-but%C3%A1n-123659141.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Binance trasladará cuentas de usuarios a Bután mientras persisten dudas sobre licencias",
-        "capturado": "2026-12-26T10:04:17-05:00"
       }
     ]
   }
