@@ -1,9 +1,65 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-29T13:15:00-05:00",
-  "nuevos_en_esta_corrida": 8,
+  "actualizado": "2026-12-29T18:51:40-05:00",
+  "nuevos_en_esta_corrida": 7,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Zcash y Ethereum adoptan protecciones cuánticas distintas tras alerta de Estados Unidos",
+        "url": "https://es.finance.yahoo.com/noticias/zcash-ethereum-eligen-defensas-cu%C3%A1nticas-220339838.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Zcash y Ethereum eligen defensas cuánticas muy diferentes tras advertencia de Estados Unidos",
+        "capturado": "2026-12-29T18:51:40-05:00"
+      },
+      {
+        "titulo": "Bolsas de EE. UU. retroceden por baja en fabricantes de chips, menor volumen y altos bonos",
+        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-caen-214833948.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses caen debido a la debilidad de los fabricantes de chips en medio de bajos volúmenes de negociación y mayores rendimientos de los bonos del Tesoro.",
+        "capturado": "2026-12-29T18:51:40-05:00"
+      },
+      {
+        "titulo": "Estados Unidos sufre masivo rechazo en la ONU por Cuba y solo Colombia lo apoya total",
+        "url": "https://es.finance.yahoo.com/noticias/ee-uu-enfrenta-amplio-rechazo-172202892.html",
+        "resumen": "",
+        "medio": "Bloomberg",
+        "titulo_fuente": "EE.UU. enfrenta amplio rechazo en la ONU por Cuba y solo Colombia lo respalda sin reservas",
+        "capturado": "2026-12-29T18:51:40-05:00"
+      },
+      {
+        "titulo": "Ventas externas de soja brasileña subirían 4,8% al terminar 2026 según Anec",
+        "url": "https://es.finance.yahoo.com/noticias/exportaciones-soja-brasil-cerrar%C3%ADan-2026-193424792.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Exportaciones de soja de Brasil cerrarían 2026 con alza del 4,8%: Anec",
+        "capturado": "2026-12-29T18:51:40-05:00"
+      },
+      {
+        "titulo": "Bolsas de EE. UU. caen ante debilidad tecnológica, bajo volumen de transacciones y altos bonos",
+        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-caen-183240819.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses caen mientras las grandes tecnológicas flaquean en medio de bajos volúmenes de negociación y mayores rendimientos de los bonos del Tesoro.",
+        "capturado": "2026-12-29T18:51:40-05:00"
+      },
+      {
+        "titulo": "Decisión judicial altera proyecto de Hyperliquid para la región y deja un resultado imprevisto",
+        "url": "https://es.finance.yahoo.com/noticias/juez-sacude-plan-hyperliquid-am%C3%A9rica-182852334.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Un juez sacude el plan de Hyperliquid para América, pero hay un beneficio inesperado",
+        "capturado": "2026-12-29T18:51:40-05:00"
+      },
+      {
+        "titulo": "Brasil se corona campeón global en el hackathon de Solana y obtiene cerca de 1 millón de dólares",
+        "url": "https://es.finance.yahoo.com/noticias/brasil-gana-t%C3%ADtulo-mundial-hackathon-180751651.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Brasil gana el título mundial en el hackathon de Solana y asegura cerca de 1 millón de dólares",
+        "capturado": "2026-12-29T18:51:40-05:00"
+      },
       {
         "titulo": "ETFs caen mientras papeles de EE. UU. retroceden pasada la una de la tarde",
         "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-bajan-medida-180840600.html",
@@ -426,62 +482,6 @@
         "resumen": "",
         "medio": "Reuters",
         "titulo_fuente": "Haití excluye a un expresidente de la lista de candidatos para las elecciones presidenciales de 2027",
-        "capturado": "2026-12-27T11:48:34-05:00"
-      },
-      {
-        "titulo": "Amir Yaron, líder del banco central de Israel, comunica su renuncia",
-        "url": "https://es.finance.yahoo.com/noticias/gobernador-banco-central-israel-amir-142813029.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "El gobernador del banco central de Israel, Amir Yaron, anuncia su dimisión",
-        "capturado": "2026-12-27T11:48:34-05:00"
-      },
-      {
-        "titulo": "Magnate de Wall Street advierte un margen alcista de 25 veces en los títulos de SpaceX",
-        "url": "https://es.finance.yahoo.com/noticias/multimillonario-wall-street-ve-potencial-134652541.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Multimillonario de Wall Street ve un potencial al alza de 25 veces para las acciones de SpaceX",
-        "capturado": "2026-12-27T11:48:34-05:00"
-      },
-      {
-        "titulo": "¿Una agresión de Estados Unidos contra Cuba elevaría el valor del petróleo? Todo lo que hay que conocer",
-        "url": "https://es.finance.yahoo.com/noticias/ataque-estados-unidos-cuba-har%C3%ADa-130100913.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "¿Un ataque de Estados Unidos a Cuba haría subir el precio del petróleo? Todo lo que debes saber",
-        "capturado": "2026-12-27T11:48:34-05:00"
-      },
-      {
-        "titulo": "Italia contradice la corriente en Europa: el costo de la vivienda baja un 2% desde 2010",
-        "url": "https://es.finance.yahoo.com/noticias/vivienda-cae-mundo-italia-baja-114420654.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Italia desafía la tendencia europea: los precios de la vivienda caen un 2% desde 2010",
-        "capturado": "2026-12-27T11:48:34-05:00"
-      },
-      {
-        "titulo": "Razones del error de Wall Street al pronosticar el oro para 2026",
-        "url": "https://es.finance.yahoo.com/noticias/fall%C3%B3-predicci%C3%B3n-wall-street-oro-121134079.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Por qué falló la predicción de Wall Street sobre el oro en 2026",
-        "capturado": "2026-12-27T11:48:34-05:00"
-      },
-      {
-        "titulo": "Pekín finaliza pesquisas sobre trabas comerciales estadounidenses sin divulgar resultados",
-        "url": "https://es.finance.yahoo.com/noticias/china-concluye-investigaciones-barreras-comerciales-115614005.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "China concluye investigaciones sobre barreras comerciales de EEUU, pero no revela conclusiones",
-        "capturado": "2026-12-27T11:48:34-05:00"
-      },
-      {
-        "titulo": "La masa monetaria M2 de EE. UU. llega a 23,6 billones de dólares y genera dudas sobre el Bitcoin",
-        "url": "https://es.finance.yahoo.com/noticias/oferta-monetaria-m2-estados-unidos-110917117.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "La oferta monetaria M2 de Estados Unidos alcanza un récord de 23.6 billones de dólares. ¿Impulsará esto al Bitcoin?",
         "capturado": "2026-12-27T11:48:34-05:00"
       }
     ]
