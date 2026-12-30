@@ -1,9 +1,65 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-30T08:01:26-05:00",
-  "nuevos_en_esta_corrida": 8,
+  "actualizado": "2026-12-30T15:22:22-05:00",
+  "nuevos_en_esta_corrida": 7,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "El banco central estadounidense advierte en actas un riesgo económico diferente a la inflación",
+        "url": "https://es.finance.yahoo.com/noticias/minutas-fed-se%C3%B1alan-peligro-econom%C3%ADa-190827505.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Las minutas de la Fed señalan un peligro para la economía de Estados Unidos que no es la inflación",
+        "capturado": "2026-12-30T15:22:22-05:00"
+      },
+      {
+        "titulo": "Bolsas de EE. UU. retroceden al evaluar el mercado indicios opuestos de Washington y La Habana",
+        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-caen-184945649.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses caen mientras los mercados sopesan las señales divergentes procedentes de Washington y La Habana.",
+        "capturado": "2026-12-30T15:22:22-05:00"
+      },
+      {
+        "titulo": "Cuba admite que ofensiva de EE. UU. golpeó base militar pero descarta respuesta armada",
+        "url": "https://es.finance.yahoo.com/noticias/cuba-reconoce-ataque-ee-uu-182846012.html",
+        "resumen": "",
+        "medio": "Bloomberg",
+        "titulo_fuente": "Cuba reconoce que ataque de EE.UU. alcanzó una instalación militar, pero niega poder contraatacar",
+        "capturado": "2026-12-30T15:22:22-05:00"
+      },
+      {
+        "titulo": "ETFs descienden conforme la bolsa norteamericana retrocede pasada la mitad de la jornada",
+        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-bajan-medida-180916560.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Los fondos cotizados en bolsa bajan a medida que las acciones estadounidenses caen después del mediodía.",
+        "capturado": "2026-12-30T15:22:22-05:00"
+      },
+      {
+        "titulo": "NYT: SpaceX empleó ocultamente inteligencia artificial de Anthropic para capacitar a Grok",
+        "url": "https://es.finance.yahoo.com/noticias/spacex-utiliz%C3%B3-secreto-ia-anthropic-172858173.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "SpaceX utilizó en secreto la IA de Anthropic para entrenar a Grok: NYT",
+        "capturado": "2026-12-30T15:22:22-05:00"
+      },
+      {
+        "titulo": "Japón da luz verde a un gasto militar histórico de 77,3 mil millones de euros",
+        "url": "https://es.finance.yahoo.com/noticias/jap%C3%B3n-aprueba-presupuesto-r%C3%A9cord-defensa-172149922.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Japón aprueba un presupuesto récord de Defensa de 77,3 mil millones de euros",
+        "capturado": "2026-12-30T15:22:22-05:00"
+      },
+      {
+        "titulo": "El comportamiento de las acciones y el Bitcoin ante el mensaje de paz de Trump sobre Ucrania",
+        "url": "https://es.finance.yahoo.com/noticias/reaccionaron-acciones-bitcoin-se%C3%B1al-paz-170108872.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Cómo reaccionaron las acciones y Bitcoin a la señal de paz de Trump sobre Ucrania",
+        "capturado": "2026-12-30T15:22:22-05:00"
+      },
       {
         "titulo": "Detalles de la norma europea contra la deforestación y su impacto en el cacao y el café",
         "url": "https://es.finance.yahoo.com/noticias/consiste-ley-europea-deforestaci%C3%B3n-afectar%C3%A1-124316190.html",
@@ -427,62 +483,6 @@
         "medio": "BeInCrypto",
         "titulo_fuente": "Por qué los mineros de Bitcoin están en el centro del rally del 49% en el precio de Starknet",
         "capturado": "2026-12-28T03:45:01-05:00"
-      },
-      {
-        "titulo": "Petróleo, Bitcoin y oro responden a las acciones tomadas por Trump frente a Cuba",
-        "url": "https://es.finance.yahoo.com/noticias/mercados-petr%C3%B3leo-bitcoin-oro-reaccionan-080257376.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Los mercados de petróleo, Bitcoin y oro reaccionan mientras Trump toma medidas contra Cuba",
-        "capturado": "2026-12-28T03:45:01-05:00"
-      },
-      {
-        "titulo": "Empleo en Alemania continuará sin repunte hasta 2027, afirma la directora de la agencia laboral",
-        "url": "https://es.finance.yahoo.com/noticias/mercado-laboral-alem%C3%A1n-seguir%C3%A1-an%C3%A9mico-070603447.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "El mercado laboral alemán seguirá \"anémico\" en 2027, según la directora de la oficina de empleo",
-        "capturado": "2026-12-28T03:45:01-05:00"
-      },
-      {
-        "titulo": "Ministerio público singapurense procesa a Megaspeed por asunto de semiconductores de Nvidia",
-        "url": "https://es.finance.yahoo.com/noticias/fiscal%C3%ADa-singapur-imputa-megaspeed-caso-070448889.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "La fiscalía de Singapur imputa a Megaspeed en un caso relacionado con los chips de Nvidia",
-        "capturado": "2026-12-28T03:45:01-05:00"
-      },
-      {
-        "titulo": "Reglas explicadas de si la comunidad de XRP puede quemar el depósito en garantía de Ripple sin Ripple",
-        "url": "https://es.finance.yahoo.com/noticias/comunidad-xrp-quemar-escrow-ripple-062829119.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "¿Puede la comunidad de XRP quemar el escrow de Ripple sin Ripple? Las reglas, explicadas",
-        "capturado": "2026-12-28T03:45:01-05:00"
-      },
-      {
-        "titulo": "Seis grandes incógnitas políticas para 2027 que inquietan a los inversores, desde Trump hasta Meloni",
-        "url": "https://es.finance.yahoo.com/noticias/elecciones-batallas-pol%C3%ADticas-sacudir-mercados-051512392.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "De Trump a Meloni: las 6 grandes incógnitas políticas de 2027 que preocupan a los inversores",
-        "capturado": "2026-12-28T03:45:01-05:00"
-      },
-      {
-        "titulo": "Donald Trump catalogado como el adversario más peligroso de Estados Unidos y no se trata de una nación",
-        "url": "https://es.finance.yahoo.com/noticias/donald-trump-nombrado-enemigo-peligroso-052719463.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Donald Trump nombrado el enemigo más peligroso de Estados Unidos. No es un país",
-        "capturado": "2026-12-28T03:45:01-05:00"
-      },
-      {
-        "titulo": "Un socio de Nvidia adopta una medida que lograría elevar el título de NVDA en 2027",
-        "url": "https://es.finance.yahoo.com/noticias/proveedor-nvidia-acaba-tomar-decisi%C3%B3n-233000043.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Un proveedor de Nvidia acaba de tomar una decisión que podría impulsar la acción de NVDA en 2027",
-        "capturado": "2026-12-27T20:28:45-05:00"
       }
     ]
   }
