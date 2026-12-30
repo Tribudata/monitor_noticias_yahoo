@@ -1,9 +1,41 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-29T18:51:40-05:00",
-  "nuevos_en_esta_corrida": 7,
+  "actualizado": "2026-12-30T00:10:28-05:00",
+  "nuevos_en_esta_corrida": 4,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Directivos de Microsoft inquietos con la IA y duda sobre si los accionistas deben alarmarse",
+        "url": "https://es.finance.yahoo.com/noticias/l%C3%ADderes-microsoft-preocupados-ia-deber%C3%ADan-042838439.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Los propios líderes de Microsoft están preocupados por la IA. ¿Deberían preocuparse los inversores en acciones?",
+        "capturado": "2026-12-30T00:10:28-05:00"
+      },
+      {
+        "titulo": "Arthur Hayes tilda de malos negocios a Anthropic y OpenAI aunque no shortea",
+        "url": "https://es.finance.yahoo.com/noticias/arthur-hayes-llama-anthropic-openai-015441316.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Arthur Hayes llama a Anthropic y OpenAI “malos negocios”, pero no apostará en su contra",
+        "capturado": "2026-12-30T00:10:28-05:00"
+      },
+      {
+        "titulo": "Oro lograría compras por 5 mil millones en enero y analizan si frena su caída",
+        "url": "https://es.finance.yahoo.com/noticias/oro-recibir-ola-compras-5-012806512.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "El oro podría recibir una ola de compras de 5 mil millones de dólares en enero. ¿Terminará esto con el desplome?",
+        "capturado": "2026-12-30T00:10:28-05:00"
+      },
+      {
+        "titulo": "Apoyo dispar para Trump en la región tras ofensiva contra Cuba",
+        "url": "https://es.finance.yahoo.com/noticias/trump-respaldo-desigual-aliados-regionales-204259854.html",
+        "resumen": "",
+        "medio": "Bloomberg",
+        "titulo_fuente": "Trump encuentra un respaldo desigual entre sus aliados regionales tras el ataque a Cuba",
+        "capturado": "2026-12-30T00:10:28-05:00"
+      },
       {
         "titulo": "Zcash y Ethereum adoptan protecciones cuánticas distintas tras alerta de Estados Unidos",
         "url": "https://es.finance.yahoo.com/noticias/zcash-ethereum-eligen-defensas-cu%C3%A1nticas-220339838.html",
@@ -451,38 +483,6 @@
         "medio": "BeInCrypto",
         "titulo_fuente": "SK hynix acaba de reforzar su liderazgo en memoria IA. ¿Es una acción para comprar?",
         "capturado": "2026-12-27T16:15:14-05:00"
-      },
-      {
-        "titulo": "Hackeo a VodafoneThree al tiempo que el Reino Unido avanza hacia su peor año digital",
-        "url": "https://es.finance.yahoo.com/noticias/ciberataque-vodafonethree-reino-unido-encamina-180242475.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Ciberataque a VodafoneThree mientras el Reino Unido se encamina a su peor año de ciberataques",
-        "capturado": "2026-12-27T16:15:14-05:00"
-      },
-      {
-        "titulo": "Clientes de Binance y OKX afrontan nuevas normativas tributarias cripto en 79 naciones",
-        "url": "https://es.finance.yahoo.com/noticias/usuarios-binance-okx-enfrentan-reglas-172415581.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Usuarios de Binance y OKX enfrentan nuevas reglas fiscales cripto en 79 países",
-        "capturado": "2026-12-27T16:15:14-05:00"
-      },
-      {
-        "titulo": "Charles Schwab aconseja a los accionistas de la bolsa prever menor rendimiento en 2027",
-        "url": "https://es.finance.yahoo.com/noticias/charles-schwab-advierte-inversores-mercado-163658022.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Charles Schwab advierte a los inversores del mercado de valores que esperen menos en 2027",
-        "capturado": "2026-12-27T16:15:14-05:00"
-      },
-      {
-        "titulo": "Haití margina a un exmandatario del listado de aspirantes para las votaciones presidenciales de 2027",
-        "url": "https://es.finance.yahoo.com/noticias/hait%C3%AD-excluye-expresidente-lista-candidatos-161226410.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Haití excluye a un expresidente de la lista de candidatos para las elecciones presidenciales de 2027",
-        "capturado": "2026-12-27T11:48:34-05:00"
       }
     ]
   }
