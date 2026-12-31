@@ -1,9 +1,73 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-31T11:38:47-05:00",
-  "nuevos_en_esta_corrida": 7,
+  "actualizado": "2026-12-31T17:28:46-05:00",
+  "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Wall Street retrocede por el incremento de disputas comerciales y nuevos peligros en Oriente Medio",
+        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-caen-212916209.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses caen ante la escalada de las tensiones comerciales y el resurgimiento de los riesgos en Oriente Medio.",
+        "capturado": "2026-12-31T17:28:46-05:00"
+      },
+      {
+        "titulo": "Bolsas de Estados Unidos finalizan la semana con pérdidas por tensiones geopolíticas y tasas",
+        "url": "https://es.finance.yahoo.com/noticias/%C3%ADndices-burs%C3%A1tiles-estadounidenses-cierran-baja-212454407.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Los índices bursátiles estadounidenses cierran a la baja esta semana debido al aumento de los riesgos geopolíticos y la preocupación por los tipos de interés.",
+        "capturado": "2026-12-31T17:28:46-05:00"
+      },
+      {
+        "titulo": "Títulos de Nvidia terminan su peor periodo desde 2022 con alerta de 95 dólares",
+        "url": "https://es.finance.yahoo.com/noticias/acciones-nvidia-cierran-peor-a%C3%B1o-210040534.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Las acciones de Nvidia cierran su peor año desde 2022 con una advertencia de 95 dólares",
+        "capturado": "2026-12-31T17:28:46-05:00"
+      },
+      {
+        "titulo": "Papeles de Anthropic ceden 144 mil millones de dólares tras controversia por privacidad de Claude",
+        "url": "https://es.finance.yahoo.com/noticias/acciones-anthropic-pierden-144-mil-194231508.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Las acciones de Anthropic pierden 144 mil millones de dólares en medio del escándalo de privacidad de Claude",
+        "capturado": "2026-12-31T17:28:46-05:00"
+      },
+      {
+        "titulo": "Mercados anticipan tres incrementos de tasas de la Fed a junio por mayores presiones de precios",
+        "url": "https://es.finance.yahoo.com/noticias/operadores-ven-alzas-tasas-fed-191609027.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Operadores ven tres alzas de tasas de la Fed de aquí a junio, ante aumento de riesgos inflacionarios",
+        "capturado": "2026-12-31T17:28:46-05:00"
+      },
+      {
+        "titulo": "Nueva hora: Las bolsas de EE. UU. bajan y el crudo sube por tensiones políticas globales",
+        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-caen-174904258.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses caen mientras los precios del petróleo se disparan debido a preocupaciones geopolíticas.",
+        "capturado": "2026-12-31T17:28:46-05:00"
+      },
+      {
+        "titulo": "Las reservas petroleras estratégicas norteamericanas llegan cerca de un tope legal",
+        "url": "https://es.finance.yahoo.com/noticias/reserva-estrat%C3%A9gica-petr%C3%B3leo-estados-unidos-172421111.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "La reserva estratégica de petróleo de Estados Unidos se acerca a un límite legal",
+        "capturado": "2026-12-31T17:28:46-05:00"
+      },
+      {
+        "titulo": "Fallece Gene Yoon, el industrial asiático que transformó a Fila en potencia global textil",
+        "url": "https://es.finance.yahoo.com/noticias/muere-gene-yoon-empresario-convirti%C3%B3-165624002.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Muere Gene Yoon, el empresario surcoreano que convirtió Fila en un gigante mundial de la ropa deportiva",
+        "capturado": "2026-12-31T17:28:46-05:00"
+      },
       {
         "titulo": "Dos rachas récord emiten una señal clave para Bitcoin de cara al año 2027",
         "url": "https://es.finance.yahoo.com/noticias/rachas-r%C3%A9cord-enviando-se%C3%B1al-crucial-150401616.html",
@@ -419,70 +483,6 @@
         "medio": "MT Newswires",
         "titulo_fuente": "La empresa saudí Kingdom Holding recauda 2.100 millones de dólares mediante la venta parcial de acciones de empresas tecnológicas, mineras y bancarias globales.",
         "capturado": "2026-12-29T05:29:11-05:00"
-      },
-      {
-        "titulo": "Estados Unidos extiende pesquisa sobre puertas de Tesla a 3,7 millones de automotores",
-        "url": "https://es.finance.yahoo.com/noticias/eeuu-ampl%C3%ADa-investigaci%C3%B3n-puertas-tesla-095309764.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "EEUU amplía la investigación sobre las puertas de Tesla a 3,7 millones de vehículos",
-        "capturado": "2026-12-29T05:29:11-05:00"
-      },
-      {
-        "titulo": "Petróleo aumenta por nueva inquietud de abastecimiento tras atentados a buques tanque en Ormuz",
-        "url": "https://es.finance.yahoo.com/noticias/crudo-sube-renovada-preocupaci%C3%B3n-suministro-094800930.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Crudo sube por renovada preocupación sobre suministro tras ataques a petroleros en Ormuz",
-        "capturado": "2026-12-29T05:29:11-05:00"
-      },
-      {
-        "titulo": "Kazajistán empieza a traspasar el Bitcoin extraído hacia sus arcas estatales de criptoactivos",
-        "url": "https://es.finance.yahoo.com/noticias/kazajist%C3%A1n-comienza-enviar-bitcoin-minado-091909623.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Kazajistán comienza a enviar el Bitcoin minado a su reserva estatal de criptomonedas",
-        "capturado": "2026-12-29T05:29:11-05:00"
-      },
-      {
-        "titulo": "El costo de vida en la eurozona descendió, pero la energía trepa 18,1% y los alimentos frescos 5,1%",
-        "url": "https://es.finance.yahoo.com/noticias/navidad-2026-europa-inflaci%C3%B3n-encarece-084501853.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "La inflación de la eurozona bajó, pero la energía sube 18,1% y la comida fresca 5,1%",
-        "capturado": "2026-12-29T05:29:11-05:00"
-      },
-      {
-        "titulo": "Subió la cena navideña este año y cuáles productos festivos valen más en Europa",
-        "url": "https://es.finance.yahoo.com/noticias/comida-navidad-europa-productos-suben-060848105.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "¿La cena de Navidad es más cara este año? ¿Qué alimentos festivos cuestan más en Europa?",
-        "capturado": "2026-12-29T05:29:11-05:00"
-      },
-      {
-        "titulo": "Adquirir casa en 2027: naciones de la zona euro con créditos hipotecarios altos y bajos",
-        "url": "https://es.finance.yahoo.com/noticias/comprar-vivienda-2027-pa%C3%ADses-eurozona-084418385.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Comprar una vivienda en 2027: los países de la eurozona con las hipotecas más caras y más baratas",
-        "capturado": "2026-12-29T05:29:11-05:00"
-      },
-      {
-        "titulo": "Pekín compra 700.000 t de soja estadounidense y se aproxima a su meta anual",
-        "url": "https://es.finance.yahoo.com/noticias/china-adquiere-700-000-toneladas-084244080.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "China adquiere 700.000 toneladas de soja de EEUU, acercándose a su compromiso anual",
-        "capturado": "2026-12-29T05:29:11-05:00"
-      },
-      {
-        "titulo": "American Airlines frena viajes a Cuba hasta el 1 de enero por ofensiva de EE UU",
-        "url": "https://es.finance.yahoo.com/noticias/american-airlines-suspende-vuelos-cuba-005131122.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "American Airlines suspende los vuelos a Cuba hasta el 1 de enero tras los ataques de EEUU",
-        "capturado": "2026-12-28T21:46:16-05:00"
       }
     ]
   }
