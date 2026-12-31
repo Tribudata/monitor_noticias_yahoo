@@ -1,9 +1,25 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-30T15:22:22-05:00",
-  "nuevos_en_esta_corrida": 7,
+  "actualizado": "2026-12-30T20:13:21-05:00",
+  "nuevos_en_esta_corrida": 2,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Wall Street baja tres jornadas seguidas tras minuta de la Fed con postura más dura",
+        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-caen-214738272.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses caen por tercer día consecutivo tras las actas de la reunión de la Reserva Federal, que mostraron un tono más restrictivo.",
+        "capturado": "2026-12-30T20:13:21-05:00"
+      },
+      {
+        "titulo": "Inversionistas de Zcash pondrían en peligro su alza hasta mil dólares",
+        "url": "https://es.finance.yahoo.com/noticias/holders-zcash-poniendo-riesgo-rally-213050736.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Los holders de Zcash podrían estar poniendo en riesgo su rally de 1.000 dólares",
+        "capturado": "2026-12-30T20:13:21-05:00"
+      },
       {
         "titulo": "El banco central estadounidense advierte en actas un riesgo económico diferente a la inflación",
         "url": "https://es.finance.yahoo.com/noticias/minutas-fed-se%C3%B1alan-peligro-econom%C3%ADa-190827505.html",
@@ -467,22 +483,6 @@
         "medio": "Bloomberg",
         "titulo_fuente": "Derrames tóxicos exponen los riesgos de la minería en Chile",
         "capturado": "2026-12-28T14:48:12-05:00"
-      },
-      {
-        "titulo": "Singapur imputa a Megaspeed en medio del escándalo por desvío de chips de Nvidia hacia China",
-        "url": "https://es.finance.yahoo.com/noticias/singapur-presenta-cargos-penales-megaspeed-083827542.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Singapur presenta cargos penales contra Megaspeed en pleno escándalo por el desvío de chips de Nvidia a China",
-        "capturado": "2026-12-28T03:45:01-05:00"
-      },
-      {
-        "titulo": "Motivos por los cuales los mineros de Bitcoin impulsan el alza del 49% en la cotización de Starknet",
-        "url": "https://es.finance.yahoo.com/noticias/mineros-bitcoin-centro-rally-49-080942738.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Por qué los mineros de Bitcoin están en el centro del rally del 49% en el precio de Starknet",
-        "capturado": "2026-12-28T03:45:01-05:00"
       }
     ]
   }
