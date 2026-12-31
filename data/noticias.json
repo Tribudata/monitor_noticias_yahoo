@@ -1,9 +1,73 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-30T20:13:21-05:00",
-  "nuevos_en_esta_corrida": 2,
+  "actualizado": "2026-12-31T03:21:54-05:00",
+  "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Trump promulga norma que veta carros de China como mínimo hasta 2042",
+        "url": "https://es.finance.yahoo.com/noticias/trump-firma-ley-prohibir-autom%C3%B3viles-072354545.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Trump firma una ley para prohibir los automóviles chinos al menos hasta 2042",
+        "capturado": "2026-12-31T03:21:54-05:00"
+      },
+      {
+        "titulo": "Descubre los 3 principales ganadores cripto de 2026 y los 3 que más cayeron",
+        "url": "https://es.finance.yahoo.com/noticias/conoce-3-mayores-ganadores-cripto-072140603.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Conoce a los 3 mayores ganadores cripto de 2026 y a los 3 que más se desplomaron",
+        "capturado": "2026-12-31T03:21:54-05:00"
+      },
+      {
+        "titulo": "Trump fija arancel de 15 por ciento al cobre refinado importado desde el 1 de enero",
+        "url": "https://es.finance.yahoo.com/noticias/trump-impone-arancel-15-importaciones-064034351.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Trump impone un arancel del 15% a las importaciones de cobre refinado a partir del 1 de enero",
+        "capturado": "2026-12-31T03:21:54-05:00"
+      },
+      {
+        "titulo": "Arbitrum repunta, no obstante 3 indicadores on-chain lucen débiles",
+        "url": "https://es.finance.yahoo.com/noticias/arbitrum-rebotando-3-se%C3%B1ales-on-062947314.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Arbitrum está rebotando, pero 3 señales on-chain parecen débiles",
+        "capturado": "2026-12-31T03:21:54-05:00"
+      },
+      {
+        "titulo": "La IA, las tasas de interés y los comicios franceses guiarán los mercados en 2027",
+        "url": "https://es.finance.yahoo.com/noticias/ia-subidas-tipos-elecciones-francia-051847205.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "La IA, los tipos de interés y las elecciones francesas marcarán los mercados en 2027",
+        "capturado": "2026-12-31T03:21:54-05:00"
+      },
+      {
+        "titulo": "Existe un elemento que frena el retorno del comercio de aranceles sobre el cobre",
+        "url": "https://es.finance.yahoo.com/noticias/vuelto-comercio-aranceles-cobre-factor-060000386.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "¿Ha vuelto el comercio de aranceles sobre el cobre? Hay un factor que lo impide",
+        "capturado": "2026-12-31T03:21:54-05:00"
+      },
+      {
+        "titulo": "Upbit añade dos memecoins y una trepa 25% en pocos minutos",
+        "url": "https://es.finance.yahoo.com/noticias/upbit-lista-2-memecoins-sube-050240368.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Upbit lista 2 memecoins y una sube 25% en minutos",
+        "capturado": "2026-12-31T03:21:54-05:00"
+      },
+      {
+        "titulo": "Especulación bursátil apunta a que Airbus tocaría la base de su meta de entrega de aeronaves para 2026",
+        "url": "https://es.finance.yahoo.com/noticias/rumores-mercado-airbus-alcanzar%C3%A1-l%C3%ADmite-050102069.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Rumores del mercado: se dice que Airbus alcanzará el límite inferior de sus previsiones de entrega de aviones para el ejercicio fiscal 2026",
+        "capturado": "2026-12-31T03:21:54-05:00"
+      },
       {
         "titulo": "Wall Street baja tres jornadas seguidas tras minuta de la Fed con postura más dura",
         "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-caen-214738272.html",
@@ -419,70 +483,6 @@
         "medio": "Bloomberg",
         "titulo_fuente": "Tras los ataques de Trump a Cuba, ¿quién ejerce el poder en La Habana?",
         "capturado": "2026-12-28T21:46:16-05:00"
-      },
-      {
-        "titulo": "Grandes tecnológicas hunden la bolsa de EE. UU. mientras Trump facilita el dominio de los semiconductores",
-        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-tecnol%C3%B3gicas-caer-%C3%ADndices-burs%C3%A1tiles-184304821.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Actualización: Las grandes tecnológicas hacen caer los índices bursátiles estadounidenses mientras Trump allana el camino para el control de los chips.",
-        "capturado": "2026-12-28T14:48:12-05:00"
-      },
-      {
-        "titulo": "Los fondos cotizados descienden al retroceder los títulos estadounidenses pasada la mitad del día",
-        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-bajan-medida-181017455.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Los fondos cotizados en bolsa bajan a medida que las acciones estadounidenses caen después del mediodía.",
-        "capturado": "2026-12-28T14:48:12-05:00"
-      },
-      {
-        "titulo": "Los accionistas de AMD hallarían una opción bastante más económica hacia el año 2027",
-        "url": "https://es.finance.yahoo.com/noticias/inversores-acciones-amd-alternativa-barata-175932689.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Los inversores en acciones de AMD podrían tener una alternativa mucho más barata en 2027",
-        "capturado": "2026-12-28T14:48:12-05:00"
-      },
-      {
-        "titulo": "Wall Street desciende y la divisa estadounidense sube tras la ofensiva de EE. UU. a drones y misiles cubanos",
-        "url": "https://es.finance.yahoo.com/noticias/wall-street-cae-d%C3%B3lar-sube-144648217.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Wall Street cae y el dólar sube tras los ataques de EE.UU. al programa de drones y misiles de Cuba",
-        "capturado": "2026-12-28T14:48:12-05:00"
-      },
-      {
-        "titulo": "Ciberataques con inteligencia artificial elevan drásticamente los capitales en ciberseguridad",
-        "url": "https://es.finance.yahoo.com/noticias/europa-ia-3-empresas-ciberseguridad-152925102.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Los ciberataques impulsados por IA disparan las inversiones en seguridad informática",
-        "capturado": "2026-12-28T14:48:12-05:00"
-      },
-      {
-        "titulo": "Hacker de Coinbase ensayó en Kraken y KuCoin previo al hurto de 87,5 millones de dólares",
-        "url": "https://es.finance.yahoo.com/noticias/hacker-coinbase-prob%C3%B3-kraken-kucoin-171817047.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Hacker de Coinbase probó Kraken y KuCoin antes de robo de 87.5 millones de dólares",
-        "capturado": "2026-12-28T14:48:12-05:00"
-      },
-      {
-        "titulo": "Cancillería de Argentina manifiesta respaldo a la autonomía ciudadana en Cuba",
-        "url": "https://es.finance.yahoo.com/noticias/gobierno-argentino-afirma-apoyo-libertad-170120037.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Gobierno argentino afirma \"apoyo a la libertad del pueblo cubano\": Cancillería",
-        "capturado": "2026-12-28T14:48:12-05:00"
-      },
-      {
-        "titulo": "Aparición de derrames tóxicos evidencia peligros de la actividad minera en Chile",
-        "url": "https://es.finance.yahoo.com/noticias/derrames-t%C3%B3xicos-exponen-riesgos-miner%C3%ADa-165407353.html",
-        "resumen": "",
-        "medio": "Bloomberg",
-        "titulo_fuente": "Derrames tóxicos exponen los riesgos de la minería en Chile",
-        "capturado": "2026-12-28T14:48:12-05:00"
       }
     ]
   }
