@@ -1,9 +1,65 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-31T03:21:54-05:00",
-  "nuevos_en_esta_corrida": 8,
+  "actualizado": "2026-12-31T11:38:47-05:00",
+  "nuevos_en_esta_corrida": 7,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Dos rachas récord emiten una señal clave para Bitcoin de cara al año 2027",
+        "url": "https://es.finance.yahoo.com/noticias/rachas-r%C3%A9cord-enviando-se%C3%B1al-crucial-150401616.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Dos rachas récord están enviando una señal crucial para Bitcoin en 2027",
+        "capturado": "2026-12-31T11:38:47-05:00"
+      },
+      {
+        "titulo": "Tres títulos automotores estadounidenses en la mira por veto de 15 años de Trump a vehículos chinos",
+        "url": "https://es.finance.yahoo.com/noticias/3-acciones-automotrices-ee-uu-145228504.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "3 acciones automotrices de EE. UU. para observar tras la prohibición de 15 años a los autos chinos de Trump",
+        "capturado": "2026-12-31T11:38:47-05:00"
+      },
+      {
+        "titulo": "Europa supera la crisis y supera a Wall Street con posible alza de bolsas en 2027",
+        "url": "https://es.finance.yahoo.com/noticias/bancos-l%C3%ADderes-prev%C3%A9n-subidas-bolsas-132037672.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Europa desafía la crisis y bate a Wall Street: ¿Hasta dónde pueden subir las Bolsas europeas en 2027?",
+        "capturado": "2026-12-31T11:38:47-05:00"
+      },
+      {
+        "titulo": "Piden a inversionistas mirar más allá de la IA en 2027 por impacto de tasas altas en consumidores",
+        "url": "https://es.finance.yahoo.com/noticias/insta-inversores-ir-all%C3%A1-comercio-134523425.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Se insta a los inversores a ir más allá del comercio basado en IA en 2027, ya que es probable que una política monetaria restrictiva perjudique a los consumidores.",
+        "capturado": "2026-12-31T11:38:47-05:00"
+      },
+      {
+        "titulo": "Títulos de mineras de cobre repuntan tras comunicado de Trump sobre gravámenes",
+        "url": "https://es.finance.yahoo.com/noticias/acciones-mineras-cobre-suben-anuncio-133533850.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Acciones de mineras de cobre suben tras anuncio de Trump sobre aranceles",
+        "capturado": "2026-12-31T11:38:47-05:00"
+      },
+      {
+        "titulo": "ETFs y futuros de acciones caen antes de abrir el mercado el jueves por el alza del crudo",
+        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-futuros-renta-132457137.html",
+        "resumen": "",
+        "medio": "MT Newswires",
+        "titulo_fuente": "Los fondos cotizados en bolsa y los futuros de renta variable bajan antes de la apertura del mercado el jueves en medio del repunte del petróleo.",
+        "capturado": "2026-12-31T11:38:47-05:00"
+      },
+      {
+        "titulo": "Trump fija un gravamen del 15% al cobre refinado y encarece el metal globalmente",
+        "url": "https://es.finance.yahoo.com/noticias/trump-impone-arancel-15-cobre-103155114.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Trump impone un arancel del 15% al cobre refinado y encarece el metal a nivel mundial",
+        "capturado": "2026-12-31T11:38:47-05:00"
+      },
       {
         "titulo": "Trump promulga norma que veta carros de China como mínimo hasta 2042",
         "url": "https://es.finance.yahoo.com/noticias/trump-firma-ley-prohibir-autom%C3%B3viles-072354545.html",
@@ -426,62 +482,6 @@
         "resumen": "",
         "medio": "Reuters",
         "titulo_fuente": "American Airlines suspende los vuelos a Cuba hasta el 1 de enero tras los ataques de EEUU",
-        "capturado": "2026-12-28T21:46:16-05:00"
-      },
-      {
-        "titulo": "Podrían los títulos de tierras raras ser el próximo gran foco de IA en 2027",
-        "url": "https://es.finance.yahoo.com/noticias/acciones-tierras-raras-convertirse-pr%C3%B3xima-231133440.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "¿Podrían las acciones de tierras raras convertirse en la próxima gran oportunidad de IA en 2027?",
-        "capturado": "2026-12-28T21:46:16-05:00"
-      },
-      {
-        "titulo": "Bolsas de EE UU caen por volatilidad tecnológica tras ley de chips firmada por Trump",
-        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-inestabilidad-tecnol%C3%B3gicas-caer-%C3%ADndices-215828574.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Actualización: La inestabilidad de las grandes tecnológicas hace caer los índices bursátiles estadounidenses después de que Trump accediera a la legislación de control de chips.",
-        "capturado": "2026-12-28T21:46:16-05:00"
-      },
-      {
-        "titulo": "Moody's sube calificación soberana de Azerbaiyán a Baa2, su cota máxima postindependencia",
-        "url": "https://es.finance.yahoo.com/noticias/moodys-eleva-nota-soberana-azerbaiy%C3%A1n-195520628.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Moody's eleva la nota soberana de Azerbaiyán a Baa2, su nivel más alto desde la independencia",
-        "capturado": "2026-12-28T21:46:16-05:00"
-      },
-      {
-        "titulo": "Progenitor de Justin Sun enajena 223 millones en papeles de Tron con una condición para terceros",
-        "url": "https://es.finance.yahoo.com/noticias/padre-justin-sun-vende-223-210000918.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "El padre de Justin Sun vende 223 millones de dólares en acciones de Tron, pero hay una condición para los demás",
-        "capturado": "2026-12-28T21:46:16-05:00"
-      },
-      {
-        "titulo": "Especialistas dudan que los vehículos aéreos cubanos constituyeran un gran peligro para Estados Unidos",
-        "url": "https://es.finance.yahoo.com/noticias/expertos-cuestionan-drones-cubanos-representaran-195810426.html",
-        "resumen": "",
-        "medio": "Bloomberg",
-        "titulo_fuente": "Expertos cuestionan que los drones cubanos representaran una amenaza grave para EE.UU.",
-        "capturado": "2026-12-28T21:46:16-05:00"
-      },
-      {
-        "titulo": "Peter Schiff pronostica una catástrofe para MicroStrategy luego de su reciente movimiento con Bitcoin",
-        "url": "https://es.finance.yahoo.com/noticias/peter-schiff-ve-desastre-camino-195153371.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Peter Schiff ve un desastre en camino para MicroStrategy tras su última jugada con Bitcoin",
-        "capturado": "2026-12-28T21:46:16-05:00"
-      },
-      {
-        "titulo": "Frente a las ofensivas de Trump contra Cuba, quién detenta el mando en La Habana",
-        "url": "https://es.finance.yahoo.com/noticias/ataques-trump-cuba-ejerce-poder-192427235.html",
-        "resumen": "",
-        "medio": "Bloomberg",
-        "titulo_fuente": "Tras los ataques de Trump a Cuba, ¿quién ejerce el poder en La Habana?",
         "capturado": "2026-12-28T21:46:16-05:00"
       }
     ]
