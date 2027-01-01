@@ -1,9 +1,25 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-31T17:28:46-05:00",
-  "nuevos_en_esta_corrida": 8,
+  "actualizado": "2026-12-31T22:06:25-05:00",
+  "nuevos_en_esta_corrida": 2,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "El reciente ensayo financiero de MicroStrategy pone en peligro los títulos de MSTR",
+        "url": "https://es.finance.yahoo.com/noticias/experimento-financiero-microstrategy-pone-riesgo-012552832.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "El nuevo experimento financiero de MicroStrategy pone en riesgo las acciones de MSTR",
+        "capturado": "2026-12-31T22:06:25-05:00"
+      },
+      {
+        "titulo": "Estados Unidos aumenta los gravámenes a los autos de Canadá y agranda la disputa comercial",
+        "url": "https://es.finance.yahoo.com/noticias/eeuu-eleva-aranceles-autom%C3%B3viles-canadienses-000055562.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "EEUU eleva los aranceles a los automóviles canadienses y profundiza la guerra comercial",
+        "capturado": "2026-12-31T22:06:25-05:00"
+      },
       {
         "titulo": "Wall Street retrocede por el incremento de disputas comerciales y nuevos peligros en Oriente Medio",
         "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-caen-212916209.html",
@@ -467,22 +483,6 @@
         "medio": "Bloomberg",
         "titulo_fuente": "Musk, Altman y otros líderes tecnológicos comparecerán ante el Congreso por seguridad de IA",
         "capturado": "2026-12-29T13:15:00-05:00"
-      },
-      {
-        "titulo": "La deuda global baja previo a minutas de la FOMC. Por qué el criptoactivo no acompaña el movimiento",
-        "url": "https://es.finance.yahoo.com/noticias/bonos-globales-caen-actas-fomc-161249631.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Los bonos globales caen antes de las actas de la FOMC. ¿Por qué Bitcoin no sigue la tendencia?",
-        "capturado": "2026-12-29T13:15:00-05:00"
-      },
-      {
-        "titulo": "Kingdom Holding recauda 2.100 millones de dólares con venta parcial de acciones globales de tech, minería y banca",
-        "url": "https://es.finance.yahoo.com/noticias/empresa-saud%C3%AD-kingdom-holding-recauda-095335032.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "La empresa saudí Kingdom Holding recauda 2.100 millones de dólares mediante la venta parcial de acciones de empresas tecnológicas, mineras y bancarias globales.",
-        "capturado": "2026-12-29T05:29:11-05:00"
       }
     ]
   }
