@@ -1,9 +1,73 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2026-12-31T22:06:25-05:00",
-  "nuevos_en_esta_corrida": 2,
+  "actualizado": "2027-01-01T06:40:00-05:00",
+  "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Tether dará la próxima señal sobre la permanencia de los compradores de oro tokenizado en 2027",
+        "url": "https://es.finance.yahoo.com/noticias/quedar%C3%A1n-compradores-oro-tokenizado-2027-103658115.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "¿Se quedarán los compradores de oro tokenizado en 2027? La próxima pista viene de Tether",
+        "capturado": "2027-01-01T06:40:00-05:00"
+      },
+      {
+        "titulo": "El segundo trimestre de 2027 será crucial para bonos e inflación al evaluar el retorno a renta fija",
+        "url": "https://es.finance.yahoo.com/noticias/hora-volver-renta-fija-trimestre-052056909.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "¿Hora de volver a la renta fija? El segundo trimestre de 2027 se perfila clave para los bonos y la inflación",
+        "capturado": "2027-01-01T06:40:00-05:00"
+      },
+      {
+        "titulo": "Tres barreras frenarían el boom de inversión en IA en 2027, según economista de Apollo",
+        "url": "https://es.finance.yahoo.com/noticias/economista-apollo-advierte-3-obst%C3%A1culos-092216960.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "El economista de Apollo advierte que 3 obstáculos podrían frenar el auge del gasto en IA en 2027",
+        "capturado": "2027-01-01T06:40:00-05:00"
+      },
+      {
+        "titulo": "Mercados podrían repuntar en 2027 impulsados por el oro y el cobre debido al efecto enero",
+        "url": "https://es.finance.yahoo.com/noticias/efecto-enero-oro-cobre-impulsar-080832165.html",
+        "resumen": "",
+        "medio": "Euronews",
+        "titulo_fuente": "Efecto enero: El oro y el cobre podrían impulsar a los mercados en 2027",
+        "capturado": "2027-01-01T06:40:00-05:00"
+      },
+      {
+        "titulo": "Grandes inversores compran los restos de Ethereum tras caer 46 por ciento en 2026",
+        "url": "https://es.finance.yahoo.com/noticias/ethereum-perdi%C3%B3-46-2026-ballenas-081524116.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Ethereum perdió el 46% en 2026. Las ballenas ahora están comprando los restos",
+        "capturado": "2027-01-01T06:40:00-05:00"
+      },
+      {
+        "titulo": "El ETF más destacado de 2026 subió un 4300% a pesar de la salida de inversionistas",
+        "url": "https://es.finance.yahoo.com/noticias/etf-2026-dispar%C3%B3-4-300-072617168.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "El mejor ETF de 2026 se disparó un 4.300%, incluso cuando los inversores se iban.",
+        "capturado": "2027-01-01T06:40:00-05:00"
+      },
+      {
+        "titulo": "Cuatro fechas clave para seguir a Bitcoin y Ethereum en enero de 2027",
+        "url": "https://es.finance.yahoo.com/noticias/bitcoin-ethereum-enero-2027-4-055755814.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Bitcoin y Ethereum en enero de 2027: 4 fechas clave a seguir",
+        "capturado": "2027-01-01T06:40:00-05:00"
+      },
+      {
+        "titulo": "Franklin Crypto afirma que la IA lograría descifrar el viejo enigma de Bitcoin en 2027",
+        "url": "https://es.finance.yahoo.com/noticias/ia-resolver-misterio-antiguo-bitcoin-044716040.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "¿La IA podría resolver el misterio más antiguo de Bitcoin en 2027? Franklin Crypto dice que sí",
+        "capturado": "2027-01-01T06:40:00-05:00"
+      },
       {
         "titulo": "El reciente ensayo financiero de MicroStrategy pone en peligro los títulos de MSTR",
         "url": "https://es.finance.yahoo.com/noticias/experimento-financiero-microstrategy-pone-riesgo-012552832.html",
@@ -419,70 +483,6 @@
         "medio": "BeInCrypto",
         "titulo_fuente": "Un juez sacude el plan de Hyperliquid para América, pero hay un beneficio inesperado",
         "capturado": "2026-12-29T18:51:40-05:00"
-      },
-      {
-        "titulo": "Brasil se corona campeón global en el hackathon de Solana y obtiene cerca de 1 millón de dólares",
-        "url": "https://es.finance.yahoo.com/noticias/brasil-gana-t%C3%ADtulo-mundial-hackathon-180751651.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Brasil gana el título mundial en el hackathon de Solana y asegura cerca de 1 millón de dólares",
-        "capturado": "2026-12-29T18:51:40-05:00"
-      },
-      {
-        "titulo": "ETFs caen mientras papeles de EE. UU. retroceden pasada la una de la tarde",
-        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-bajan-medida-180840600.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Los fondos cotizados en bolsa bajan a medida que las acciones estadounidenses caen después del mediodía.",
-        "capturado": "2026-12-29T13:15:00-05:00"
-      },
-      {
-        "titulo": "Aporte de IA y ganancias empresariales impulsan alza de un dígito en bolsas de EE. UU. este 2026",
-        "url": "https://es.finance.yahoo.com/noticias/inversi%C3%B3n-ia-beneficios-corporativos-contribuyen-175904836.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "La inversión en IA y los beneficios corporativos contribuyen a que los principales índices bursátiles estadounidenses registren ganancias de un solo dígito en 2026.",
-        "capturado": "2026-12-29T13:15:00-05:00"
-      },
-      {
-        "titulo": "Musk y Altman figuran entre líderes de inteligencia artificial que asistirán al Congreso estadounidense",
-        "url": "https://es.finance.yahoo.com/noticias/musk-altman-jefes-sector-ia-174527313.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Musk y Altman, entre los jefes del sector de la IA que comparecerán en el Congreso de EEUU",
-        "capturado": "2026-12-29T13:15:00-05:00"
-      },
-      {
-        "titulo": "Magistrado estadounidense frena futuros perpetuos accionarios de Coinbase y Kalshi a semanas de su estreno",
-        "url": "https://es.finance.yahoo.com/noticias/juez-ee-uu-bloquea-perpetuos-173049948.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Juez de EE. UU. bloquea los perpetuos de acciones de Coinbase y Kalshi semanas después de su lanzamiento",
-        "capturado": "2026-12-29T13:15:00-05:00"
-      },
-      {
-        "titulo": "Clientes de Claude anulan indignados, mas accionistas de Anthropic conservan sus posiciones",
-        "url": "https://es.finance.yahoo.com/noticias/usuarios-claude-cancelando-enojados-inversores-170713041.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Usuarios de Claude están cancelando enojados, pero los inversores de Anthropic no están vendiendo",
-        "capturado": "2026-12-29T13:15:00-05:00"
-      },
-      {
-        "titulo": "El repunte del valor de Bitcoin se ve intenso, pero los antecedentes indican que el auge real tardará meses",
-        "url": "https://es.finance.yahoo.com/noticias/rebote-precio-bitcoin-fuerte-historia-170000727.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "El rebote del precio de Bitcoin parece fuerte, pero la historia sugiere que el verdadero rally está a meses de distancia",
-        "capturado": "2026-12-29T13:15:00-05:00"
-      },
-      {
-        "titulo": "Musk, Altman y más jerarcas tecnológicos asistirán al Congreso por la protección de la inteligencia artificial",
-        "url": "https://es.finance.yahoo.com/noticias/musk-altman-l%C3%ADderes-tecnol%C3%B3gicos-comparecer%C3%A1n-161339981.html",
-        "resumen": "",
-        "medio": "Bloomberg",
-        "titulo_fuente": "Musk, Altman y otros líderes tecnológicos comparecerán ante el Congreso por seguridad de IA",
-        "capturado": "2026-12-29T13:15:00-05:00"
       }
     ]
   }
