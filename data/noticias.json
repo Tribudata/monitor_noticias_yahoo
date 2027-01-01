@@ -1,9 +1,73 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2027-01-01T06:40:00-05:00",
+  "actualizado": "2027-01-01T14:29:42-05:00",
   "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Razones por las cuales la liberación de 752 millones de dólares en XRP por Ripple demoró cerca de 12 horas",
+        "url": "https://es.finance.yahoo.com/noticias/desbloqueo-752-millones-d%C3%B3lares-xrp-184723584.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Por qué el desbloqueo de 752 millones de dólares en XRP por parte de Ripple tardó casi 12 horas",
+        "capturado": "2027-01-01T14:29:42-05:00"
+      },
+      {
+        "titulo": "La comercialización de automóviles nuevos en Colombia llega a un nivel máximo histórico en 2026",
+        "url": "https://es.finance.yahoo.com/noticias/venta-veh%C3%ADculos-colombia-alcanza-cifra-161934001.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Venta de vehículos nuevos en Colombia alcanza cifra récord en 2026",
+        "capturado": "2027-01-01T14:29:42-05:00"
+      },
+      {
+        "titulo": "Motivos por los cuales los ciudadanos de EE UU no aprovecharon el repunte accionario europeo en 2026",
+        "url": "https://es.finance.yahoo.com/noticias/estadounidenses-perdieron-rally-mercado-acciones-160326547.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Por qué los estadounidenses se perdieron el rally del mercado de acciones europeo en 2026",
+        "capturado": "2027-01-01T14:29:42-05:00"
+      },
+      {
+        "titulo": "Perú finaliza 2026 con un IPC de 7,46%, la tasa superior desde 2022",
+        "url": "https://es.finance.yahoo.com/noticias/per%C3%BA-cierra-2026-inflaci%C3%B3n-7-145813363.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Perú cierra 2026 con inflación de 7,46%, la más alta desde el 2022",
+        "capturado": "2027-01-01T14:29:42-05:00"
+      },
+      {
+        "titulo": "Anthropic evaluará sus métodos de información y conexiones con contratistas tras los sucesos",
+        "url": "https://es.finance.yahoo.com/noticias/anthropic-revisar%C3%A1-pr%C3%A1cticas-datos-v%C3%ADnculos-145149128.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Anthropic revisará sus prácticas de datos y sus vínculos con proveedores tras incidentes",
+        "capturado": "2027-01-01T14:29:42-05:00"
+      },
+      {
+        "titulo": "Binance Wallet y Relay difieren acerca de los pasos a seguir por los usuarios tras el robo de 10,9 millones de dólares",
+        "url": "https://es.finance.yahoo.com/noticias/binance-wallet-relay-discrepan-usuarios-122316052.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Binance Wallet y Relay discrepan sobre qué deben hacer los usuarios después del hack de 10.9 millones de dólares",
+        "capturado": "2027-01-01T14:29:42-05:00"
+      },
+      {
+        "titulo": "Pekín anuncia respuestas ante la norma de Estados Unidos que veto los carros chinos",
+        "url": "https://es.finance.yahoo.com/noticias/pek%C3%ADn-promete-contramedidas-ley-eeuu-122150753.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Pekín promete contramedidas por la ley de EEUU que prohíbe los automóviles chinos",
+        "capturado": "2027-01-01T14:29:42-05:00"
+      },
+      {
+        "titulo": "Dos reportes indican el mes exacto para la recuperación de Bitcoin",
+        "url": "https://es.finance.yahoo.com/noticias/cu%C3%A1ndo-recuperar%C3%A1-bitcoin-informes-se%C3%B1alan-115024076.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "¿Cuándo se recuperará Bitcoin? Dos informes señalan el mismo mes",
+        "capturado": "2027-01-01T14:29:42-05:00"
+      },
       {
         "titulo": "Tether dará la próxima señal sobre la permanencia de los compradores de oro tokenizado en 2027",
         "url": "https://es.finance.yahoo.com/noticias/quedar%C3%A1n-compradores-oro-tokenizado-2027-103658115.html",
@@ -419,70 +483,6 @@
         "medio": "BeInCrypto",
         "titulo_fuente": "Arthur Hayes llama a Anthropic y OpenAI “malos negocios”, pero no apostará en su contra",
         "capturado": "2026-12-30T00:10:28-05:00"
-      },
-      {
-        "titulo": "Oro lograría compras por 5 mil millones en enero y analizan si frena su caída",
-        "url": "https://es.finance.yahoo.com/noticias/oro-recibir-ola-compras-5-012806512.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "El oro podría recibir una ola de compras de 5 mil millones de dólares en enero. ¿Terminará esto con el desplome?",
-        "capturado": "2026-12-30T00:10:28-05:00"
-      },
-      {
-        "titulo": "Apoyo dispar para Trump en la región tras ofensiva contra Cuba",
-        "url": "https://es.finance.yahoo.com/noticias/trump-respaldo-desigual-aliados-regionales-204259854.html",
-        "resumen": "",
-        "medio": "Bloomberg",
-        "titulo_fuente": "Trump encuentra un respaldo desigual entre sus aliados regionales tras el ataque a Cuba",
-        "capturado": "2026-12-30T00:10:28-05:00"
-      },
-      {
-        "titulo": "Zcash y Ethereum adoptan protecciones cuánticas distintas tras alerta de Estados Unidos",
-        "url": "https://es.finance.yahoo.com/noticias/zcash-ethereum-eligen-defensas-cu%C3%A1nticas-220339838.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Zcash y Ethereum eligen defensas cuánticas muy diferentes tras advertencia de Estados Unidos",
-        "capturado": "2026-12-29T18:51:40-05:00"
-      },
-      {
-        "titulo": "Bolsas de EE. UU. retroceden por baja en fabricantes de chips, menor volumen y altos bonos",
-        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-caen-214833948.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses caen debido a la debilidad de los fabricantes de chips en medio de bajos volúmenes de negociación y mayores rendimientos de los bonos del Tesoro.",
-        "capturado": "2026-12-29T18:51:40-05:00"
-      },
-      {
-        "titulo": "Estados Unidos sufre masivo rechazo en la ONU por Cuba y solo Colombia lo apoya total",
-        "url": "https://es.finance.yahoo.com/noticias/ee-uu-enfrenta-amplio-rechazo-172202892.html",
-        "resumen": "",
-        "medio": "Bloomberg",
-        "titulo_fuente": "EE.UU. enfrenta amplio rechazo en la ONU por Cuba y solo Colombia lo respalda sin reservas",
-        "capturado": "2026-12-29T18:51:40-05:00"
-      },
-      {
-        "titulo": "Ventas externas de soja brasileña subirían 4,8% al terminar 2026 según Anec",
-        "url": "https://es.finance.yahoo.com/noticias/exportaciones-soja-brasil-cerrar%C3%ADan-2026-193424792.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "Exportaciones de soja de Brasil cerrarían 2026 con alza del 4,8%: Anec",
-        "capturado": "2026-12-29T18:51:40-05:00"
-      },
-      {
-        "titulo": "Bolsas de EE. UU. caen ante debilidad tecnológica, bajo volumen de transacciones y altos bonos",
-        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-caen-183240819.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses caen mientras las grandes tecnológicas flaquean en medio de bajos volúmenes de negociación y mayores rendimientos de los bonos del Tesoro.",
-        "capturado": "2026-12-29T18:51:40-05:00"
-      },
-      {
-        "titulo": "Decisión judicial altera proyecto de Hyperliquid para la región y deja un resultado imprevisto",
-        "url": "https://es.finance.yahoo.com/noticias/juez-sacude-plan-hyperliquid-am%C3%A9rica-182852334.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Un juez sacude el plan de Hyperliquid para América, pero hay un beneficio inesperado",
-        "capturado": "2026-12-29T18:51:40-05:00"
       }
     ]
   }
