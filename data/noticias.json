@@ -1,9 +1,41 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2027-01-01T14:29:42-05:00",
-  "nuevos_en_esta_corrida": 8,
+  "actualizado": "2027-01-01T19:54:12-05:00",
+  "nuevos_en_esta_corrida": 4,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Bombardeos de EE UU e Israel sobre Irán frenan el repunte de Año Nuevo del bitcóin",
+        "url": "https://es.finance.yahoo.com/noticias/ataques-estados-unidos-israel-ir%C3%A1n-233623572.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Ataques de Estados Unidos e Israel contra Irán eliminan la recuperación de Año Nuevo de Bitcoin",
+        "capturado": "2027-01-01T19:54:12-05:00"
+      },
+      {
+        "titulo": "La hegemonía de USDT exhibe una pauta ausente desde la caída de FTX",
+        "url": "https://es.finance.yahoo.com/noticias/dominancia-usdt-muestra-se%C3%B1al-vista-221902808.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "La dominancia de USDT muestra una señal no vista desde el colapso de FTX",
+        "capturado": "2027-01-01T19:54:12-05:00"
+      },
+      {
+        "titulo": "Binance lanza alerta de seguridad grave destinada a dueños de iPhone",
+        "url": "https://es.finance.yahoo.com/noticias/binance-emite-advertencia-seguridad-cr%C3%ADtica-191922914.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Binance emite advertencia de seguridad crítica para usuarios de iPhone",
+        "capturado": "2027-01-01T19:54:12-05:00"
+      },
+      {
+        "titulo": "Acciones de Tesla vivieron su peor año desde 2022 pese al alza en ventas Por qué",
+        "url": "https://es.finance.yahoo.com/noticias/acciones-tesla-tuvieron-peor-a%C3%B1o-190851663.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Las acciones de Tesla tuvieron su peor año desde 2022, a pesar del aumento en ventas. ¿Por qué?",
+        "capturado": "2027-01-01T19:54:12-05:00"
+      },
       {
         "titulo": "Razones por las cuales la liberación de 752 millones de dólares en XRP por Ripple demoró cerca de 12 horas",
         "url": "https://es.finance.yahoo.com/noticias/desbloqueo-752-millones-d%C3%B3lares-xrp-184723584.html",
@@ -451,38 +483,6 @@
         "medio": "BeInCrypto",
         "titulo_fuente": "Los traders de Kalshi perdieron un estimado de 1.4 mil millones de dólares en parlays en 2026",
         "capturado": "2026-12-30T08:01:26-05:00"
-      },
-      {
-        "titulo": "Bulgaria duplica su valor en bolsa este 2026 y multiplica por 12 las utilidades de Wall Street",
-        "url": "https://es.finance.yahoo.com/noticias/bolsa-bulgaria-supera-wall-street-094959779.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "La sorpresa bursátil de 2026: Bulgaria casi duplica su valor y multiplica por 12 las ganancias de Wall Street",
-        "capturado": "2026-12-30T08:01:26-05:00"
-      },
-      {
-        "titulo": "Analistas proyectan Bitcoin a 100,000 dólares mas apostadores muestran escepticismo",
-        "url": "https://es.finance.yahoo.com/noticias/analistas-ven-bitcoin-100-000-090819312.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Algunos analistas ven a Bitcoin en 100,000 dólares, pero los apostadores no están convencidos",
-        "capturado": "2026-12-30T08:01:26-05:00"
-      },
-      {
-        "titulo": "Directivos de Microsoft inquietos con la IA y duda sobre si los accionistas deben alarmarse",
-        "url": "https://es.finance.yahoo.com/noticias/l%C3%ADderes-microsoft-preocupados-ia-deber%C3%ADan-042838439.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Los propios líderes de Microsoft están preocupados por la IA. ¿Deberían preocuparse los inversores en acciones?",
-        "capturado": "2026-12-30T00:10:28-05:00"
-      },
-      {
-        "titulo": "Arthur Hayes tilda de malos negocios a Anthropic y OpenAI aunque no shortea",
-        "url": "https://es.finance.yahoo.com/noticias/arthur-hayes-llama-anthropic-openai-015441316.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Arthur Hayes llama a Anthropic y OpenAI “malos negocios”, pero no apostará en su contra",
-        "capturado": "2026-12-30T00:10:28-05:00"
       }
     ]
   }
