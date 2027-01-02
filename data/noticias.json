@@ -1,9 +1,57 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2027-01-02T02:32:16-05:00",
-  "nuevos_en_esta_corrida": 3,
+  "actualizado": "2027-01-02T10:07:19-05:00",
+  "nuevos_en_esta_corrida": 6,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "Trader de Polymarket gana 40.930 dólares apostando a que el alto el fuego entre Israel e Irán se rompería",
+        "url": "https://es.finance.yahoo.com/noticias/trader-polymarket-gana-40-930-143000179.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "Trader de Polymarket gana 40.930 dólares apostando a que el alto el fuego entre Israel e Irán se rompería",
+        "capturado": "2027-01-02T10:07:19-05:00"
+      },
+      {
+        "titulo": "La venta de ETF spot de Bitcoin cae un 75%. ¿Se avecina un respiro?",
+        "url": "https://es.finance.yahoo.com/noticias/venta-etf-spot-bitcoin-cae-132319736.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "La venta de ETF spot de Bitcoin cae un 75%. ¿Se avecina un respiro?",
+        "capturado": "2027-01-02T10:07:19-05:00"
+      },
+      {
+        "titulo": "Puertos de Oriente Medio ordenan a buques dejar la zona tras amenazas de Irán de nuevos ataques",
+        "url": "https://es.finance.yahoo.com/noticias/puertos-oriente-medio-ordenan-buques-122209747.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Puertos de Oriente Medio ordenan a buques dejar la zona tras amenazas de Irán de nuevos ataques",
+        "capturado": "2027-01-02T10:07:19-05:00"
+      },
+      {
+        "titulo": "El transporte aéreo de Oriente Medio sufre un caos tras la reanudación de la guerra",
+        "url": "https://es.finance.yahoo.com/noticias/transporte-a%C3%A9reo-oriente-medio-sufre-110636214.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "El transporte aéreo de Oriente Medio sufre un caos tras la reanudación de la guerra",
+        "capturado": "2027-01-02T10:07:19-05:00"
+      },
+      {
+        "titulo": "Ciberseguridad: transformar la estrategia o perecer",
+        "url": "https://es.finance.yahoo.com/noticias/ciberseguridad-transformar-estrategia-perecer-063000249.html",
+        "resumen": "",
+        "medio": "Estrategias de inversión",
+        "titulo_fuente": "Ciberseguridad: transformar la estrategia o perecer",
+        "capturado": "2027-01-02T10:07:19-05:00"
+      },
+      {
+        "titulo": "Proyecciones de la economía global en 2027",
+        "url": "https://es.finance.yahoo.com/noticias/perspectivas-econom%C3%ADa-mundial-2027-050000540.html",
+        "resumen": "",
+        "medio": "Estrategias de inversión",
+        "titulo_fuente": "Perspectivas de la economía mundial en 2027",
+        "capturado": "2027-01-02T10:07:19-05:00"
+      },
       {
         "titulo": "EE UU limita el ingreso de China a chips de inteligencia artificial luego del caso Nvidia",
         "url": "https://es.finance.yahoo.com/noticias/estados-unidos-restringe-acceso-china-072228481.html",
@@ -435,54 +483,6 @@
         "medio": "MT Newswires",
         "titulo_fuente": "Los fondos cotizados en bolsa bajan a medida que las acciones estadounidenses caen después del mediodía.",
         "capturado": "2026-12-30T15:22:22-05:00"
-      },
-      {
-        "titulo": "NYT: SpaceX empleó ocultamente inteligencia artificial de Anthropic para capacitar a Grok",
-        "url": "https://es.finance.yahoo.com/noticias/spacex-utiliz%C3%B3-secreto-ia-anthropic-172858173.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "SpaceX utilizó en secreto la IA de Anthropic para entrenar a Grok: NYT",
-        "capturado": "2026-12-30T15:22:22-05:00"
-      },
-      {
-        "titulo": "Japón da luz verde a un gasto militar histórico de 77,3 mil millones de euros",
-        "url": "https://es.finance.yahoo.com/noticias/jap%C3%B3n-aprueba-presupuesto-r%C3%A9cord-defensa-172149922.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Japón aprueba un presupuesto récord de Defensa de 77,3 mil millones de euros",
-        "capturado": "2026-12-30T15:22:22-05:00"
-      },
-      {
-        "titulo": "El comportamiento de las acciones y el Bitcoin ante el mensaje de paz de Trump sobre Ucrania",
-        "url": "https://es.finance.yahoo.com/noticias/reaccionaron-acciones-bitcoin-se%C3%B1al-paz-170108872.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Cómo reaccionaron las acciones y Bitcoin a la señal de paz de Trump sobre Ucrania",
-        "capturado": "2026-12-30T15:22:22-05:00"
-      },
-      {
-        "titulo": "Detalles de la norma europea contra la deforestación y su impacto en el cacao y el café",
-        "url": "https://es.finance.yahoo.com/noticias/consiste-ley-europea-deforestaci%C3%B3n-afectar%C3%A1-124316190.html",
-        "resumen": "",
-        "medio": "Reuters",
-        "titulo_fuente": "¿En qué consiste la ley europea contra la deforestación y cómo afectará al café y al cacao?",
-        "capturado": "2026-12-30T08:01:26-05:00"
-      },
-      {
-        "titulo": "Polémica en Gucci por grabación filtrada donde su alta directiva acepta haber engañado compradores",
-        "url": "https://es.finance.yahoo.com/noticias/gucci-pide-disculpas-filtrarse-v%C3%ADdeos-114029880.html",
-        "resumen": "",
-        "medio": "Euronews",
-        "titulo_fuente": "Escándalo en Gucci: un vídeo filtrado muestra a su consejera delegada admitiendo haber \"engañado\" a clientes",
-        "capturado": "2026-12-30T08:01:26-05:00"
-      },
-      {
-        "titulo": "India contesta a la postura de Elon Musk sobre Ambani y abre la puerta a SpaceX",
-        "url": "https://es.finance.yahoo.com/noticias/india-responde-afirmaci%C3%B3n-ambani-elon-115430540.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "India responde a la afirmación de Ambani de Elon Musk. ¿SpaceX finalmente está lista para beneficiarse?",
-        "capturado": "2026-12-30T08:01:26-05:00"
       }
     ]
   }
