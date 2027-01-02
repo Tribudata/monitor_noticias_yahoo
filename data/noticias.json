@@ -1,9 +1,33 @@
 {
   "fuente": "https://es.finance.yahoo.com/",
-  "actualizado": "2027-01-01T19:54:12-05:00",
-  "nuevos_en_esta_corrida": 4,
+  "actualizado": "2027-01-02T02:32:16-05:00",
+  "nuevos_en_esta_corrida": 3,
   "secciones": {
     "Portada": [
+      {
+        "titulo": "EE UU limita el ingreso de China a chips de inteligencia artificial luego del caso Nvidia",
+        "url": "https://es.finance.yahoo.com/noticias/estados-unidos-restringe-acceso-china-072228481.html",
+        "resumen": "",
+        "medio": "Reuters",
+        "titulo_fuente": "Estados Unidos restringe el acceso de China a los chips de IA tras el escándalo de Nvidia",
+        "capturado": "2027-01-02T02:32:16-05:00"
+      },
+      {
+        "titulo": "Provocará la Fed el estallido de la burbuja de IA? Tom Lee prevé otro desenlace",
+        "url": "https://es.finance.yahoo.com/noticias/fed-har%C3%A1-estallar-burbuja-ia-043242891.html",
+        "resumen": "",
+        "medio": "BeInCrypto",
+        "titulo_fuente": "¿La Fed hará estallar la burbuja de la IA? Tom Lee apuesta por un final diferente",
+        "capturado": "2027-01-02T02:32:16-05:00"
+      },
+      {
+        "titulo": "Obtén sin costo el software que eleva hasta 17% los FPS en tarjetas NVIDIA y AMD viejas",
+        "url": "https://es-us.noticias.yahoo.com/descarga-gratis-programa-sube-17-165448721.html",
+        "resumen": "",
+        "medio": "Tarreo",
+        "titulo_fuente": "Descarga gratis el programa que sube hasta un 17% los FPS en GPUs antiguas de NVIDIA y AMD, desde la GTX 1060 hasta la RTX 2080 Ti",
+        "capturado": "2027-01-02T02:32:16-05:00"
+      },
       {
         "titulo": "Bombardeos de EE UU e Israel sobre Irán frenan el repunte de Año Nuevo del bitcóin",
         "url": "https://es.finance.yahoo.com/noticias/ataques-estados-unidos-israel-ir%C3%A1n-233623572.html",
@@ -458,30 +482,6 @@
         "resumen": "",
         "medio": "BeInCrypto",
         "titulo_fuente": "India responde a la afirmación de Ambani de Elon Musk. ¿SpaceX finalmente está lista para beneficiarse?",
-        "capturado": "2026-12-30T08:01:26-05:00"
-      },
-      {
-        "titulo": "Cotización del crudo y minutas de la Fed frenan a Wall Street; alzas en Europa y Asia",
-        "url": "https://es.finance.yahoo.com/noticias/precios-petr%C3%B3leo-actas-reserva-federal-111510711.html",
-        "resumen": "",
-        "medio": "MT Newswires",
-        "titulo_fuente": "Los precios del petróleo y las actas de la Reserva Federal limitan las ganancias en Wall Street antes de la apertura; Asia y Europa registran subidas.",
-        "capturado": "2026-12-30T08:01:26-05:00"
-      },
-      {
-        "titulo": "Debate sobre si el S&P 500 subiría sin recortes de tasas hacia 2027",
-        "url": "https://es.finance.yahoo.com/noticias/s-p-500-rally-recorte-105024321.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "¿Puede el S&P 500 tener un rally sin un recorte de tasas en 2027? Argumentos a favor y en contra",
-        "capturado": "2026-12-30T08:01:26-05:00"
-      },
-      {
-        "titulo": "Aproximadamente 1.4 mil millones de dólares perdieron los traders de Kalshi en parlays durante 2026",
-        "url": "https://es.finance.yahoo.com/noticias/traders-kalshi-perdieron-estimado-1-100000944.html",
-        "resumen": "",
-        "medio": "BeInCrypto",
-        "titulo_fuente": "Los traders de Kalshi perdieron un estimado de 1.4 mil millones de dólares en parlays en 2026",
         "capturado": "2026-12-30T08:01:26-05:00"
       }
     ]
